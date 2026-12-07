@@ -73,6 +73,25 @@ conferência, aqui, é quase sempre **curadoria manual**, não adaptador. Adapta
 agregador (Luma, Meetup, Sympla, Codecon, GDG, CNCF, devopsdays) e para quem publica CFP em
 Sessionize.
 
+## Mapas que continuam este documento
+
+Este arquivo mede o que o findtech lista. Três levantamentos fecharam o mapa das fontes:
+
+- `source-map-conferencias.md` — as 17 conferências delas que não temos, com próxima edição,
+  sinal estruturado e veredito; só duas pagam adaptador (`vetornortesummit.com.br` e o
+  `usergroups.databricks.com`, que é o mesmo Bevy do `gdg.ts`).
+- `source-map-plataformas.md` — API ou feed de 16 plataformas; recomenda `dev.events`
+  (JSON-LD `EducationEvent`, 13 conferências BR futuras) e `Even3` (5.068 eventos futuros via
+  sitemap, 979 candidatos tech, JSON-LD por página); descarta Eventbrite, Doity, BluTicket,
+  Ticket360, Ingresse, Konfhub e Ticketmaster por não exporem catálogo legível.
+- `source-map-calendarios.md` — sites e calendários comunitários; `feed` para dev.events,
+  devopsdays (YAML com offset), SBC (API do The Events Calendar, 15 eventos de 2027) e
+  Meetup por grupo (`.ics`); o resto é watchlist de curadoria.
+
+O que nenhum deles tem: `.ics` por evento com fuso e `LOCATION` completo, RSS recortado por
+país, e um vocabulário comum de status/taxonomia. É onde o palco é melhor que todas as fontes
+que ele consome.
+
 ## O que fazer com isto
 
 1. **Workflow de colheita semanal que abre PR** (`run.ts --source all --write` numa branch,
