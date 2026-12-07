@@ -34,6 +34,22 @@ divulga, frontin, gdg, guild, luma, meetup, sessionize, sympla.
 | **confs.tech** | JSON aberto no GitHub: `raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/<ano>/<tópico>.json` (25 tópicos, campo `country`) | nenhuma | Repositório público; licença não checada nesta rodada — **não verificado** | Não | 2026+2027 somam **695 conferências e exatamente 1 no Brasil** (GITEX AI LATAM, São Paulo, 2027-03-16) | `reject` (cobertura BR ≈ 0) |
 | **codamos.com.br** | Virou blog Astro (`sitemap-index.xml` só de artigos); `/eventos` e `/chamadas` → 404 | — | `robots.txt` permissivo | Era o diretório de CFPs BR — hoje não existe mais | 0 | `reject` |
 
+## Medição depois do adapter pronto: o Even3 vale como fila de curadoria, não como descoberta
+
+Rodado contra as 5.068 URLs futuras em 2026-12-07, com o adapter em produção:
+
+- 106 slugs passavam pelo filtro de palavra-chave.
+- Um veto de ruído (segurança do paciente, direito, pedra angular, Mobile Legends, rádio web,
+  fisioterapia) cortou 13 — todos falsos positivos reais. Sobraram 93.
+- Amostra de 18 dos 93: **3 eram eventos de comunidade dev** (um web realmente de frontend, um
+  demoday de agente de IA, um workshop de IA na pesquisa). O resto era segurança do trabalho,
+  CLP industrial, IA para pedagogia, energias renováveis, implantologia.
+
+Conclusão: a fonte tem conteúdo, mas **densidade baixa** — não é fonte de descoberta como
+Luma, Meetup, dev.events ou SBC. Fica como fila de curadoria: rodar em `--dry-run`, olhar a
+lista e escolher, nunca `--write --source all` às cegas. O veto de ruído ficou no código porque
+13 falsos positivos por rodada é ruído que o curador paga em toda execução.
+
 ## Recomendação (ranqueada)
 
 1. **1º — `dev.events` (adapter).** 13 conferências brasileiras futuras que hoje não

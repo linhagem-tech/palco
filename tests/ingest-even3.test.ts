@@ -189,6 +189,20 @@ describe('even3 slug filter', () => {
     expect(hasTechSlug('encontro-de-dados-813001')).toBe(true)
   })
 
+  it('drops the other profession wearing the same word', () => {
+    // Measured on the 5.068 future events: 14 of the 16 slugs matched by
+    // `seguranca` were patient safety, and `angular` matched a stone.
+    expect(hasTechSlug('capacitacao-em-bomba-de-infusao-operacao-e-seguranca-813020')).toBe(false)
+    expect(hasTechSlug('seguranca-do-paciente-816303')).toBe(false)
+    expect(hasTechSlug('pedra-angular-751268')).toBe(false)
+    expect(hasTechSlug('mvp-no-mobile-legends-bang-bang-813021')).toBe(false)
+    expect(hasTechSlug('radio-web-unidos-em-cristo-812482')).toBe(false)
+    expect(hasTechSlug('curso-de-fisioterapia-e-tecnologia-813022')).toBe(false)
+    // The exclusion is a veto, not a category: the tech neighbours stay.
+    expect(hasTechSlug('seguranca-de-aplicacoes-web-813023')).toBe(true)
+    expect(hasTechSlug('encontro-angular-sao-paulo-813024')).toBe(true)
+  })
+
   it('drops the non-tech majority the corpus is made of', () => {
     expect(hasTechSlug(RETIRO_URL)).toBe(false)
     expect(hasTechSlug('simposio-de-gestao-publica-813003')).toBe(false)

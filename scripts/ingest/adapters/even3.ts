@@ -222,6 +222,31 @@ function compileKeyword(keyword: TechKeyword): RegExp {
 const KEYWORD_PATTERNS = TECH_KEYWORDS.map(keyword => ({ keyword, pattern: compileKeyword(keyword) }))
 
 /**
+ * Slugs that wear a tech word but belong to another profession or product.
+ *
+ * Measured on the 5.068 future events of 2026-12-07: `seguranca` alone matched
+ * 16 slugs, and 14 of them were patient safety ("segurança do paciente",
+ * "capacitação em bomba de infusão"); `angular` matched "pedra angular" and
+ * `mobile` matched "Mobile Legends". The exclusion wins over every keyword
+ * match, and each line names the keyword it protects.
+ */
+export const NOISE_PATTERNS: readonly { pattern: RegExp, why: string }[] = [
+  { pattern: /seguranca (do|no|da) (paciente|preparo|trabalho)|bomba de infusao|infusao|medicamentos|enfermagem/, why: 'protege `seguranca`: segurança do paciente e de medicação são de saúde' },
+  { pattern: /nutricao|fisioterapia|odontologia|farmacia|biomedicina|zootecnia|veterinaria|agronomia/, why: 'cursos e semanas dessas áreas citam tecnologia no nome' },
+  { pattern: /direito|advocacia|juridic|juridico/, why: 'evento de direito que cita tecnologia ou IA' },
+  { pattern: /pedra angular/, why: 'protege `angular`: a pedra, não o framework' },
+  { pattern: /mobile legends|audiovisual mobile/, why: 'protege `mobile`: jogo e vídeo, não desenvolvimento móvel' },
+  { pattern: /radio web|web palestra|web conferencia|webconferencia/, why: 'protege `web`: rádio e webinar não são desenvolvimento web' },
+  { pattern: /contabilidade|administracao de empresas|recursos humanos/, why: 'curso de gestão com “tecnologia” ou “dados” no título' },
+]
+
+/** True when the slug matches a profession or product the tech words do not mean. */
+export function isNoiseSlug(value: string): boolean {
+  const text = normalizeForMatch(/^https?:\/\//i.test(value) ? slugOf(value) : value)
+  return NOISE_PATTERNS.some(entry => entry.pattern.test(text))
+}
+
+/**
  * Lowercase, accent-free, alphanumerics only. A slug (`semana-de-python-813000`)
  * and a title (`Semana de Python`) normalize to the same text, so one list
  * serves the offline filter and the category guess.
@@ -255,6 +280,7 @@ export function slugOf(pageUrl: string): string {
  */
 export function hasTechSlug(value: string): boolean {
   const slug = /^https?:\/\//i.test(value) ? slugOf(value) : value
+  if (isNoiseSlug(slug)) return false
   const text = normalizeForMatch(slug)
   return KEYWORD_PATTERNS.some(entry => entry.pattern.test(text))
 }
