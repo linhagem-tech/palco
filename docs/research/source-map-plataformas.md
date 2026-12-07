@@ -17,7 +17,7 @@ divulga, frontin, gdg, guild, luma, meetup, sessionize, sympla.
 
 | plataforma | API/feed | auth | limites e termos | CFP | volume BR | veredito |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Even3** | Sem API pública: `api.even3.com.br` não resolve DNS e `/api/...` responde 404. Legível: índice de sitemaps em `https://www.even3.com.br/sitemap2/sitemap/` (129 sitemaps; 6 de eventos futuros somam **5.068 URLs**) + `<script type="application/ld+json">` `@type: Event` em cada página (`Place`/`PostalAddress`, `offers.price` em BRL) | nenhuma para sitemap e JSON-LD | `robots.txt`: `Allow` geral, bloqueia `/documentos/`, `/streaming/`, `/public/`, `/evento/report`. Sem termos de reuso publicados na página pública → consumir só fatos + link, 1 req/s | Sim na plataforma (`/eventos-com-submissoes/computacao-e-tecnologias-da-informacao/`, `eventosubmissaoarea` no sitemap), mas a listagem é Angular/client-side e veio vazia no HTML — não é legível sem navegador | 5.068 eventos futuros de todas as áreas; filtro por palavra-chave no slug deu **979 candidatos** tech (6 requisições de sitemap). Amostra de 40 aleatórios: 1 tech → o corpus é dominado por aniversários, cursos e congressos acadêmicos | `adapter` (barato: 6 requests de sitemap + filtro de slug, depois JSON-LD só nos candidatos), com as ressalvas abaixo |
+| **Even3** (descartado em 2026-12-07, medido) | Sem API pública: `api.even3.com.br` não resolve DNS e `/api/...` responde 404. Legível: índice de sitemaps em `https://www.even3.com.br/sitemap2/sitemap/` (129 sitemaps; 6 de eventos futuros somam **5.068 URLs**) + `<script type="application/ld+json">` `@type: Event` em cada página (`Place`/`PostalAddress`, `offers.price` em BRL) | nenhuma para sitemap e JSON-LD | `robots.txt`: `Allow` geral, bloqueia `/documentos/`, `/streaming/`, `/public/`, `/evento/report`. Sem termos de reuso publicados na página pública → consumir só fatos + link, 1 req/s | Sim na plataforma (`/eventos-com-submissoes/computacao-e-tecnologias-da-informacao/`, `eventosubmissaoarea` no sitemap), mas a listagem é Angular/client-side e veio vazia no HTML — não é legível sem navegador | 5.068 eventos futuros de todas as áreas; filtro por palavra-chave no slug deu **979 candidatos** tech (6 requisições de sitemap). Amostra de 40 aleatórios: 1 tech → o corpus é dominado por aniversários, cursos e congressos acadêmicos | `reject` — foi implementado, medido e removido: 3 eventos de comunidade dev em 18 candidatos |
 | **dev.events** | `https://dev.events/SA/BR` (página de país, HTML estável) + JSON-LD `@type: EducationEvent` por conferência com `startDate` ISO real, `image`, `description`, `url`. O RSS global `https://dev.events/rss.xml` (100 itens) **não** tem filtro de país: `/rss/BR.xml`, `/SA/BR/rss.xml` e `/SA/BR.ics` devolvem a home em HTML | nenhuma | `robots.txt`: `Allow: /` (bloqueia só `meta-externalagent` e `meta-webindexer`); RSS declara `copyright: All rights reserved, dev.events` → fatos + link, sem copiar descrição | Não: não há bloco de call for papers na página de conferência nem campo de deadline | **13 eventos futuros no Brasil** (Agile Trends 2027, GITEX AI LATAM 2027, Web Summit Rio, Kube Auto Day São Paulo, ElixirConf BR 2027, Tropical on Rails, DevOpsDays BH/Curitiba/Recife, AWS Student Community Day Itajaí, Trends SP/Gov 2027) | `adapter` |
 | **Sympla** | Já coberto por `sympla.ts` (HTML `a.sympla-card` + `__NEXT_DATA__`). A API oficial existe e é pública: OpenAPI 3.1 em `https://developers.sympla.com.br/api-docs` (servers `https://api.sympla.com.br/public`) | header `s_token` (token gerado em Minha Conta > Integrações) | Sem rate limit documentado no `info.description` do contrato; termo de uso da API não publicado na página | Não | `/v1.6.0/events` "retorna uma lista paginada de eventos **do produtor autenticado**" → não serve como diretório | `reject` como descoberta (API é producer-scoped); o scrape atual continua sendo o único caminho |
 | **Meetup** | Já coberto por `meetup.ts` (iCal por grupo + JSON-LD). A API oficial é GraphQL em `https://api.meetup.com/gql-ext` | OAuth 2 (Bearer; `secure.meetup.com/oauth2/authorize` + `/access`), token de membro | `meetup.com/robots.txt` bloqueia `/*?keywords=*`, `/*?location=*` e `/gql*` → busca por assunto/cidade não é permitida | Não | Só por grupo curado; já coberto | `reject` (coberto; OAuth de membro não dá diretório público) |
@@ -34,7 +34,7 @@ divulga, frontin, gdg, guild, luma, meetup, sessionize, sympla.
 | **confs.tech** | JSON aberto no GitHub: `raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/<ano>/<tópico>.json` (25 tópicos, campo `country`) | nenhuma | Repositório público; licença não checada nesta rodada — **não verificado** | Não | 2026+2027 somam **695 conferências e exatamente 1 no Brasil** (GITEX AI LATAM, São Paulo, 2027-03-16) | `reject` (cobertura BR ≈ 0) |
 | **codamos.com.br** | Virou blog Astro (`sitemap-index.xml` só de artigos); `/eventos` e `/chamadas` → 404 | — | `robots.txt` permissivo | Era o diretório de CFPs BR — hoje não existe mais | 0 | `reject` |
 
-## Medição depois do adapter pronto: o Even3 vale como fila de curadoria, não como descoberta
+## Medição depois do adapter pronto: o Even3 foi medido e descartado
 
 Rodado contra as 5.068 URLs futuras em 2026-12-07, com o adapter em produção:
 
@@ -45,10 +45,12 @@ Rodado contra as 5.068 URLs futuras em 2026-12-07, com o adapter em produção:
   demoday de agente de IA, um workshop de IA na pesquisa). O resto era segurança do trabalho,
   CLP industrial, IA para pedagogia, energias renováveis, implantologia.
 
-Conclusão: a fonte tem conteúdo, mas **densidade baixa** — não é fonte de descoberta como
-Luma, Meetup, dev.events ou SBC. Fica como fila de curadoria: rodar em `--dry-run`, olhar a
-lista e escolher, nunca `--write --source all` às cegas. O veto de ruído ficou no código porque
-13 falsos positivos por rodada é ruído que o curador paga em toda execução.
+Conclusão, e decisão do operador em 2026-12-07: **o adapter foi removido**. Um adapter custa
+testes, manutenção e um jeito de rodar; 3 eventos de comunidade dev em 18 não paga nenhum dos
+três. O que a medição deixou de aprendizado está aqui: filtro por palavra-chave numa plataforma
+generalista casa outra profissão, e `tecnologia`/`programacao`/`ia` sozinhos não dizem que o
+evento é para desenvolvedor. Se um dia o Even3 voltar à pauta, o caminho é leitura assistida,
+não adapter: 6 requisições de sitemap e uma lista para o curador revisar.
 
 ## Recomendação (ranqueada)
 
@@ -58,12 +60,8 @@ lista e escolher, nunca `--write --source all` às cegas. O veto de ruído ficou
    `startDate` ISO válido no JSON-LD, `robots.txt` `Allow: /` e uma requisição por
    conferência — é o adapter mais barato e o que mais preenche lacuna de conferências
    grandes, não de meetups.
-2. **2º — `Even3` (adapter, com filtro de slug).** É a plataforma onde os eventos
-   acadêmicos e corporativos de computação do país publicam inscrição e submissão; 6
-   requisições de sitemap dão 5.068 eventos futuros e o slug carrega o nome, então o
-   filtro de palavra-chave roda offline e só os ~979 candidatos (muito menos após revisão
-   manual de falsos positivos como "devocional") pagam uma requisição de detalhe.
-3. **Ressalvas que entram no desenho do adapter Even3:** `startDate` vem truncado em
+
+2. **Ressalvas que seriam necessárias num adapter do Even3 (não vamos fazer):** `startDate` vem truncado em
    parte das páginas (`"2026-12-23T :00.000-03:00"`), `addressLocality` vem nulo em
    muitos casos e `addressRegion` aparece como nome do estado ("Amazonas"), não como UF —
    logo, só a data sem hora é confiável e a cidade precisa cair em `null`, como já

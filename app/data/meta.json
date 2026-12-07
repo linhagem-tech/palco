@@ -3250,6 +3250,10 @@
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
     },
+    "/events/2026/aws-student-community-day-itajai-2026": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
     "/events/2026/aws-summit-sao-paulo-2026": {
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
@@ -3521,6 +3525,10 @@
     "/events/2026/ciberseguranca-muito-alem-do-hacking-2026": {
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
+    },
+    "/events/2026/clean-architecture-masterclass-2026": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
     },
     "/events/2026/cloud-connect-2026": {
       "addedAt": "2026-12-02",
@@ -4266,6 +4274,10 @@
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
     },
+    "/events/2026/inova-ia-2026": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
     "/events/2026/inovahack-rio-2026-hackathon-de-inovacao-inclusiva-em-niteroi-2026": {
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
@@ -4842,9 +4854,17 @@
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
     },
+    "/events/2027/agile-trends-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
     "/events/2027/ai-executive-summit-2027": {
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
+    },
+    "/events/2027/bar-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
     },
     "/events/2027/codecon-summit-27-2027": {
       "addedAt": "2026-12-02",
@@ -4874,6 +4894,18 @@
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
     },
+    "/events/2027/elixirconf-br-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/gitex-ai-latam-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/kubeauto-day-sao-paulo-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
     "/events/2027/tdc-floripa-2027": {
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
@@ -4886,6 +4918,10 @@
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
     },
+    "/events/2027/the-principal-dev-masterclass-for-tech-leads-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
     "/events/2027/trends-gov-2027": {
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
@@ -4897,6 +4933,66 @@
     "/events/2027/tropical-on-rails-2027": {
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-03"
+    },
+    "/events/2027/vetor-norte-summit-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/web-summit-rio-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xlii-simposio-brasileiro-de-banco-de-dados-sbbd-2027-bracis-eniac-e-stil-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xlv-simposio-brasileiro-de-redes-de-computadores-e-sistemas-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xlvii-congresso-da-sociedade-brasileira-de-computacao-csbc-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xvi-congresso-brasileiro-de-informatica-na-educacao-cbie-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xviii-computer-on-the-beach-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xviii-congresso-brasileiro-de-software-teoria-e-pratica-cbsoft-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xxii-escola-regional-de-banco-de-dados-erbd-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xxiii-simposio-brasileiro-de-sistemas-da-informacao-sbsi-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xxvi-simposio-brasileiro-sobre-fatores-humanos-em-sistemas-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xxvii-escola-regional-de-alto-desempenho-da-regiao-sul-erad-rs-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2027/xxxiii-simposio-brasileiro-de-sistemas-multimidia-e-web-webmedia-2027": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2028/xliii-simposio-brasileiro-de-banco-de-dados-sbbd-2028": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    "/events/2028/xxiv-simposio-brasileiro-de-sistemas-de-informacao-sbsi-2028": {
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
     }
   }
 }

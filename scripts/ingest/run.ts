@@ -19,7 +19,6 @@ import { cncfAdapter } from './adapters/cncf'
 import { deveventsAdapter } from './adapters/devevents'
 import { devopsdaysAdapter } from './adapters/devopsdays'
 import { divulgaAdapter } from './adapters/divulga'
-import { even3Adapter } from './adapters/even3'
 import { lumaAdapter } from './adapters/luma'
 import { meetupAdapter } from './adapters/meetup'
 import { codeconAdapter } from './adapters/codecon'
@@ -52,7 +51,6 @@ export const ADAPTERS: readonly SourceAdapter[] = [
   guildAdapter as SourceAdapter,
   gdgAdapter as SourceAdapter,
   sbcAdapter as SourceAdapter,
-  even3Adapter as SourceAdapter,
 ]
 
 export interface SourceReport {
