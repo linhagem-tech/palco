@@ -4,7 +4,7 @@ Coisas que sabemos estar erradas ou incompletas e que decidimos **não** resolve
 entrada diz o sintoma, a evidência e o que a fecharia. Dívida documentada não é dívida
 esquecida; dívida sem registro é a que volta como surpresa.
 
-Atualizado em 2026-12-02.
+Atualizado em 2026-12-07.
 
 ## Conteúdo
 
@@ -82,20 +82,29 @@ local.
 
 ## Operação
 
-### 8. Os dois workflows de issue falham em todo push, sem job nenhum
+### 8. Os dois workflows de issue falhavam em todo push, sem job nenhum
 
 `.github/workflows/apply-issue-edit.yml` e `apply-new-event.yml` só escutam `issues: opened`,
-mas o GitHub cria uma execução **falha com zero jobs** a cada push na branch. O `Checks` passa;
-essas duas aparecem vermelhas e nunca rodaram de verdade, porque nenhuma issue real as disparou.
+mas o GitHub criava uma execução **falha com zero jobs** a cada push na branch. O `Checks` passa;
+essas duas apareciam vermelhas. E, por baixo, nunca rodaram de verdade: nenhuma issue real as
+disparou.
 
-**Evidência:** `gh run list --workflow apply-issue-edit.yml` mostra `push failure` desde o commit
-que as introduziu, inclusive em pushes que não tocaram no arquivo. Um workflow mínimo de teste,
-também só de `issues`, não gerou execução nenhuma — o que sugere validação recusando estes dois
-arquivos, não o gatilho.
+**Causa, encontrada em 2026-12-07:** o job declarava `WORK: ${{ runner.temp }}` no `env` do job,
+mas o contexto `runner` não existe ali — só dentro de um passo. O GitHub recusa o arquivo
+inteiro na validação, e a recusa vira aquela execução falha sem job. `actionlint` 1.7.7 (agora
+instalado nesta máquina) não pega esse caso: ele valida expressão, não disponibilidade de
+contexto por chave.
 
-**O que fecharia:** validar os dois com `actionlint` (não instalado) e reconstruí-los a partir do
-esqueleto do `checks.yml`, que é aceito, até a execução fantasma desaparecer. Antes de confiar
-neles, abrir uma issue de teste com a label `event` e ver o PR nascer.
+**Evidência:** a anotação da execução `47032218773` —
+*Invalid workflow file: .github/workflows/apply-new-event.yml#L1 (Line: 56, Col: 13): Unrecognized
+named-value: 'runner'. Located at position 1 within expression: runner.temp*. Corrigido em
+`331dea6` (`fix(ci): the workflows GitHub was silently refusing`), que trocou `$WORK` por
+`$RUNNER_TEMP`. Nenhum push em `main` desde então gerou execução fantasma.
+
+**O que continua aberto:** os dois nunca processaram uma issue de verdade. O caminho —
+permissão, validação, branch, PR — é código não exercitado. Abrir uma issue de teste com a label
+`event` e ver o PR nascer é o único jeito de fechar isso, e ele suja o repositório público, então
+é decisão do operador.
 
 
 ### 7. A passada semanal de verificação não tem histórico
@@ -106,3 +115,25 @@ mudou de data três vezes, nem que uma página morreu há um mês.
 
 **O que fecharia:** commitar o relatório em `docs/review/verification-<data>.md` a cada rodada,
 como já é feito à mão, ou guardar o histórico como artefato com retenção explícita.
+
+**Agravante, 2026-12-07:** a rotina nunca rodou. `gh api .../workflows/verify.yml/runs` devolve
+`total_count: 0`, e o cron é segunda às 09:10 UTC — a primeira segunda depois do merge, hoje,
+passou sem execução. Enquanto isso não for explicado, "semanal" é uma promessa, não um fato.
+
+### 9. "Hoje" no calendário é o dia UTC, não o dia de quem lê
+
+`app/pages/calendario.vue` monta `todayIso` com `now.toISOString()`, que é o dia em UTC. Das 21h
+à meia-noite em São Paulo o calendário destaca o dia seguinte como "hoje".
+
+**O que fecharia:** derivar o dia local do leitor para o destaque, mantendo o mesmo dia nas duas
+pontas do render (o HTML pré-renderizado usa o fuso do runner) para não quebrar a hidratação.
+
+### 10. Janela de CFP ou de ingressos com uma data só nunca está aberta
+
+`isWindowActive` exige `startDate` e `endDate`; o comentário logo acima dela promete que
+"`c4p.endDate` sozinho significa até". Conteúdo atual sempre manda as duas datas, então o caso
+está latente: a primeira submissão com só prazo final publica um evento cujo CFP nunca aparece
+como aberto.
+
+**O que fecharia:** tratar ponta ausente como aberta (`-Infinity` / `+Infinity`) e testar as duas
+pontas.
