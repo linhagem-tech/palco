@@ -9,7 +9,7 @@
       v-model:view-mode="viewMode"
       :categories="categories"
       :result-count="matchedEvents.length"
-      :total-count="events.length"
+      :total-count="candidateEvents.length"
       @reset="resetFilters"
     />
 
@@ -204,10 +204,25 @@ const categories = computed(() => {
   return [...seen].sort()
 })
 
+/**
+ * The events this listing is actually about.
+ *
+ * On the agenda there are two sections, so every event counts and the archive
+ * is one of them. On a per-form page the archive is hidden and undated events
+ * route to /sem-data: counting them anyway printed "623 eventos" above a grid
+ * of 55 cards, because 623 also included everything already past.
+ */
+const candidateEvents = computed(() => {
+  let base = props.events ?? []
+  if (!props.showArchive) base = base.filter(event => !isEventPast(event, now.value))
+  if (props.hideTbd) base = base.filter(event => !isEventTbd(event))
+  return base
+})
+
 const matchedEvents = computed(() => {
   const needle = query.value.trim().toLowerCase()
 
-  return (props.events ?? []).filter((event) => {
+  return candidateEvents.value.filter((event) => {
     if (needle) {
       const haystack = [event.name, event.city, event.venue]
         .filter(Boolean)
