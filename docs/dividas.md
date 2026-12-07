@@ -137,3 +137,20 @@ como aberto.
 
 **O que fecharia:** tratar ponta ausente como aberta (`-Infinity` / `+Infinity`) e testar as duas
 pontas.
+
+### 11. zod 3 não tem patch, e a correção espera @nuxt/content 4
+
+O alerta de severidade alta no zod ("exhaust memory while validating oversized constrained
+collections") só tem correção em **4.6.6**. `@nuxt/content` 3.17 depende de `zod ^3.25.76`, e
+3.25.76 é a última 3.25 — não existe 3.x corrigido. Qualquer caminho de upgrade que o npm
+calcula aqui **rebaixa** `@nuxt/content` de 3.17 para 2.13, e é por isso que o job de update do
+Dependabot falhava.
+
+**Exposição real:** o site é estático e o zod roda no build, sobre os nossos próprios arquivos.
+O único caminho com entrada externa é o workflow de issue, que só age para autor com permissão
+de escrita — quem já pode alterar o repositório.
+
+**O que fecharia:** `@nuxt/content` 4 (ou um patch 3.x). Até lá o alerta fica dispensado com
+motivo registrado, e os outros quatro do mesmo lote (`ws`, `tar`, `minimatch`,
+`postcss-selector-parser`) foram fechados com `overrides` no `package.json`, porque também não
+tinham caminho sem rebaixar dependência.

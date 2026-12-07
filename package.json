@@ -46,5 +46,15 @@
     "vue-tsc": "^3.3.14",
     "wawoff2": "^2.0.1",
     "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "ws": "^8.23.0",
+    "tar": "^8.0.2",
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    },
+    "readdir-glob": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
