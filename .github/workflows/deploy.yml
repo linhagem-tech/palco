@@ -11,6 +11,12 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    # A static build freezes its own clock into the HTML, the feeds, the sitemap
+    # and the share cards. A reader's browser corrects the page, but a crawler, an
+    # .ics subscriber and a link-preview bot only ever see what the last build
+    # wrote — so the site is rebuilt daily, off the minute other crons pick.
+    - cron: '23 6 * * *'
   workflow_dispatch:
 
 permissions:
