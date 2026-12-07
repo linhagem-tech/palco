@@ -28,6 +28,7 @@ const tdcFloripa = {
   venue: 'CentroSul',
   format: 'hybrid',
   status: 'confirmed',
+  kind: 'conference',
   categories: ['community'],
 }
 
@@ -42,6 +43,7 @@ const gdgFloripa = {
   venue: null,
   format: 'in-person',
   status: 'confirmed',
+  kind: 'meetup',
   categories: ['ai', 'data'],
 }
 
@@ -56,6 +58,7 @@ const iaBrasilia = {
   venue: null,
   format: 'online',
   status: 'confirmed',
+  kind: 'meetup',
   categories: ['IA'],
 }
 
@@ -161,6 +164,18 @@ describe('filterFeedEvents', () => {
     expect(paths(selected).sort()).toEqual([gdgFloripa.path, iaBrasilia.path].sort())
   })
 
+  it('a type feed holds only that form of event', () => {
+    // `conferencias` is the URL word; the record says `conference`.
+    const feed = selectFeedEvents(all, { now: NOW })
+    expect(paths(filterFeedEvents(feed, { kind: 'type', value: 'conferencias' }))).toEqual([tdcFloripa.path])
+    // `gdgFloripa` and `iaBrasilia` are meetups, and so is the cancelled one,
+    // which the feed keeps inside the closing lookback.
+    expect(paths(filterFeedEvents(feed, { kind: 'type', value: 'meetups' })).sort())
+      .toEqual([gdgFloripa.path, iaBrasilia.path, cancelledRecently.path].sort())
+    expect(filterFeedEvents(feed, { kind: 'type', value: 'hackathons' })).toEqual([])
+    expect(filterFeedEvents(feed, { kind: 'type', value: 'festas' })).toEqual([])
+  })
+
   it('an unknown city or category selects nothing', () => {
     const feed = selectFeedEvents(all, { now: NOW })
     expect(filterFeedEvents(feed, { kind: 'city', value: 'atlantida' })).toEqual([])
@@ -185,6 +200,11 @@ describe('feedFilterLabel', () => {
   it('names a city feed with the spelling the archive uses', () => {
     expect(feedFilterLabel({ kind: 'city', value: 'florianopolis' }, all)).toBe('Florianópolis')
     expect(feedFilterLabel({ kind: 'category', value: 'ai' }, all)).toBe('Inteligência Artificial')
+  })
+
+  it('names a type feed with the word the page uses', () => {
+    expect(feedFilterLabel({ kind: 'type', value: 'conferencias' }, all)).toBe('Conferências')
+    expect(feedFilterLabel({ kind: 'type', value: 'hackathons' }, all)).toBe('Hackathons')
   })
 
   it('falls back to the slug when nothing matches', () => {

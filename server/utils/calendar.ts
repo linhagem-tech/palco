@@ -8,6 +8,7 @@
  */
 
 import { citySlug } from '../../shared/city-slug'
+import { KIND_PAGES, kindFromSlug } from '../../shared/event-kind'
 import { getCategoryLabel, normalizeCategory } from '../../shared/taxonomy'
 
 /** Re-exported so a feed route imports its slug rules from one module. */
@@ -26,6 +27,8 @@ export interface CalendarEvent {
   format?: string | null
   status?: string | null
   categories?: string[] | null
+  /** Conference, meetup or hackathon, when the record carries it. */
+  kind?: string | null
 }
 
 /** One entry of `app/data/meta.json`'s `events` map: the file's git dates. */
@@ -185,6 +188,7 @@ export function selectFeedEvents<T extends CalendarEvent>(
 export type FeedFilter =
   | { kind: 'city', value: string }
   | { kind: 'category', value: string }
+  | { kind: 'type', value: string }
 
 /**
  * One filtered feed's rows: a city (matched by slug, so spellings collapse) or
@@ -195,6 +199,13 @@ export function filterFeedEvents<T extends CalendarEvent>(
   rows: readonly T[],
   filter: FeedFilter,
 ): T[] {
+  if (filter.kind === 'type') {
+    // `conferencias` is the URL word; the record carries `conference`.
+    const wanted = kindFromSlug(filter.value)
+    if (!wanted) return []
+    return rows.filter(row => row.kind === wanted)
+  }
+
   if (filter.kind === 'city') {
     const slug = citySlug(filter.value)
     return rows.filter(row => slug !== '' && citySlug(row.city) === slug)
@@ -208,6 +219,11 @@ export function filterFeedEvents<T extends CalendarEvent>(
 
 /** What `X-WR-CALNAME` says the feed covers: the filtered city or category. */
 export function feedFilterLabel(filter: FeedFilter, rows: readonly CalendarEvent[]): string {
+  if (filter.kind === 'type') {
+    const wanted = kindFromSlug(filter.value)
+    return wanted ? KIND_PAGES[wanted].feed : filter.value
+  }
+
   if (filter.kind === 'category') {
     return getCategoryLabel(filter.value) || filter.value
   }

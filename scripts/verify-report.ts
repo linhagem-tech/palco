@@ -16,6 +16,8 @@ export interface VerificationEntry {
   verdict: VerificationVerdict
   url: string | null
   status: number | null
+  /** Whether the organiser page carries the palco.dev selo. */
+  badge?: 'found' | 'absent' | null
   note: string
 }
 
@@ -54,6 +56,15 @@ export function buildVerificationReport(entries: VerificationEntry[], options: R
   for (const verdict of ORDER) {
     const count = counts.get(verdict) ?? 0
     if (count > 0) lines.push(`| ${LABEL[verdict]} | ${count} |`)
+  }
+
+  // The selo is optional: the line only appears when a page was actually read,
+  // and it exists to tell curation which organisers already publish structured
+  // data we can trust.
+  const badged = entries.filter(entry => entry.badge === 'found').length
+  const read = entries.filter(entry => entry.badge === 'found' || entry.badge === 'absent').length
+  if (read > 0) {
+    lines.push(`| Selo de origem encontrado | ${badged} de ${read} páginas lidas |`)
   }
 
   for (const verdict of ORDER) {

@@ -114,3 +114,40 @@ Two rules the generated files follow, worth keeping when you edit them by hand:
 - The body is composed from structured facts (date, place, venue, format,
   categories, CFP window) and cites the provider. The provider's own marketing
   copy is never pasted.
+
+## Critérios de elegibilidade
+
+A régua que decide se um evento entra, espelhada do que o `dev.events` publica e adaptada ao
+nosso modelo de curadoria:
+
+- **Assunto**: tecnologia, software ou desenvolvimento de produto. "IA para advogados",
+  "inovação em saúde" e congresso acadêmico genérico **não** entram — a categoria `ai` não é
+  passe livre.
+- **Página oficial** que declare, em texto ou JSON-LD, **data, local e como se inscrever**. Sem
+  os três, o evento entra como `status: tbd` em `/sem-data`, nunca com data inventada.
+- **Identidade do organizador**: site, comunidade, repositório ou perfil público. Para meetup,
+  a página recorrente da comunidade — é o que também destrava as edições futuras.
+- **Fonte**: `sources[]` com a URL de onde cada fato veio.
+- **Fora de escopo**: lista paga (o `conferenceindex.org` é majoritariamente WASET
+  auto-submetido), evento sem página pública, e agregador que não cite o organizador.
+
+## Forma do evento: `kind`
+
+Três formas, três calendários. Na dúvida, a regra de bolso:
+
+| forma | sinais |
+|---|---|
+| `conference` | call for papers, palestrantes de fora, 1+ dia, ingresso ou inscrição paga |
+| `meetup` | encontro de comunidade, curto, recorrente, normalmente gratuito |
+| `hackathon` | inscrição com prazo, entrega, prêmio, duração de dias a semanas |
+
+`scripts/classify-events.ts` deriva o campo e `npm run validate:events` avisa quando ele falta ou
+quando contradiz os sinais. O valor escrito é a curadoria — a derivação só evita 1.200 decisões
+mecânicas.
+
+## Selo de origem
+
+`/selo` gera um bloco de JSON-LD `Event` para o organizador colar na página oficial. Ele é
+**prova de controle** (quem colou controla o site), deixa a verificação semanal automática e
+aparece no relatório semanal como "selo encontrado". Nada de script de terceiro e nada de
+cookie: é metadado estruturado, no padrão do schema.org.

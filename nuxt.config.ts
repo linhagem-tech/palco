@@ -2,6 +2,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
 import { citySlug } from './shared/city-slug'
+import { KIND_PAGES } from './shared/event-kind'
 import { normalizeCategory } from './shared/taxonomy'
 
 /**
@@ -77,8 +78,12 @@ function readFeedRoutes(): string[] {
   return [
     ...[...cities].sort().map(city => `/ics/cidade/${city}.ics`),
     ...[...categories].sort().map(category => `/ics/tema/${category}.ics`),
+    // One feed per event form, the same words the three calendar pages use.
+    ...KIND_SLUGS.map(slug => `/ics/tipo/${slug}.ics`),
   ]
 }
+
+const KIND_SLUGS = Object.values(KIND_PAGES).map(page => page.slug)
 
 const SITE_URL = 'https://palco.dev.br'
 
@@ -144,6 +149,10 @@ export default defineNuxtConfig({
       ],
     },
   },
+  routeRules: {
+    // `/agenda` is the name people type; the home page is the agenda.
+    '/agenda': { redirect: { to: '/', statusCode: 301 } },
+  },
   nitro: {
     // Pure static output served by Cloudflare Pages (ADR 001): `static` plus
     // dist/ + `wrangler pages deploy dist`. The `cloudflare-pages` preset targets
@@ -168,6 +177,9 @@ export default defineNuxtConfig({
         '/arquivo',
         '/calendario',
         '/sem-data',
+        '/selo',
+        '/agenda',
+        ...KIND_SLUGS.flatMap(slug => [`/${slug}`, `/rss/${slug}.xml`]),
         ...readContentRoutes(),
         ...readFeedRoutes(),
         '/sitemap.xml',

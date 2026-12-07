@@ -21,6 +21,10 @@
               </span>
             </a>
           </li>
+          <li><NuxtLink to="/conferencias" class="inline-flex min-h-6 items-center rounded-sm text-ink-muted transition-colors duration-150 hover:text-accent">Conferências</NuxtLink></li>
+          <li><NuxtLink to="/meetups" class="inline-flex min-h-6 items-center rounded-sm text-ink-muted transition-colors duration-150 hover:text-accent">Meetups</NuxtLink></li>
+          <li><NuxtLink to="/hackathons" class="inline-flex min-h-6 items-center rounded-sm text-ink-muted transition-colors duration-150 hover:text-accent">Hackathons</NuxtLink></li>
+          <li><NuxtLink to="/selo" class="inline-flex min-h-6 items-center rounded-sm text-ink-muted transition-colors duration-150 hover:text-accent">Selo de origem</NuxtLink></li>
           <li>
             <NuxtLink
               to="/sobre"

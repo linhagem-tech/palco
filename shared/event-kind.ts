@@ -148,3 +148,44 @@ export function kindConflictsWithSignals(kind: EventKind, signals: EventKindSign
   }
   return null
 }
+
+/**
+ * The three calendars: slug for the URL and the feed, label for the reader.
+ * One table so the page, the `.ics` and the RSS cannot disagree about which
+ * word means which kind.
+ */
+export const KIND_PAGES = {
+  conference: {
+    slug: 'conferencias',
+    label: 'Conferências',
+    singular: 'conferência',
+    title: 'Conferências de tecnologia no Brasil',
+    description: 'Congressos, simpósios e conferências de tecnologia no Brasil: datas, local, ingressos e prazos de submissão.',
+    feed: 'Conferências',
+  },
+  meetup: {
+    slug: 'meetups',
+    label: 'Meetups',
+    singular: 'meetup',
+    title: 'Meetups de tecnologia no Brasil',
+    description: 'Encontros de comunidade, user groups e meetups de tecnologia no Brasil, com data, local e inscrição.',
+    feed: 'Meetups',
+  },
+  hackathon: {
+    slug: 'hackathons',
+    label: 'Hackathons',
+    singular: 'hackathon',
+    title: 'Hackathons de tecnologia no Brasil',
+    description: 'Hackathons, datathons e maratonas de programação no Brasil, com prazo de inscrição, prêmio e formato.',
+    feed: 'Hackathons',
+  },
+} as const satisfies Record<EventKind, Record<string, string>>
+
+/** `conferencias` -> `conference`, or null when the slug is not a kind. */
+export function kindFromSlug(slug: string): EventKind | null {
+  const normalized = slug.trim().toLowerCase()
+  for (const [kind, page] of Object.entries(KIND_PAGES) as [EventKind, typeof KIND_PAGES[EventKind]][]) {
+    if (page.slug === normalized) return kind
+  }
+  return null
+}
