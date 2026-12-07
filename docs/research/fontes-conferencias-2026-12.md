@@ -92,6 +92,21 @@ O que nenhum deles tem: `.ics` por evento com fuso e `LOCATION` completo, RSS re
 país, e um vocabulário comum de status/taxonomia. É onde o palco é melhor que todas as fontes
 que ele consome.
 
+## Watchlist: os três que não entraram, e o que destrava cada um
+
+Checados de novo em 2026-12-07, depois do "pode entrar". Nenhum dos três tem hoje
+data futura publicada, então nenhum virou arquivo:
+
+| fonte | situação no site | o que destrava |
+|---|---|---|
+| ADV 6.0 Experience (`advexperience.raphaelcardosoadv.com.br`) | a edição 6.0 foi em 18 e 19/11/2026 e o site não anuncia a 7.0; o único local publicado é "Alphaville, São Paulo", região que não é o município de São Paulo e o schema exige cidade | anunciarem a próxima edição com cidade e local, ou alguém confirmar o endereço exato |
+| AI Summit Brasil (`aisummit.ia.br`) | "Nenhuma etapa aberta ainda"; nenhuma edição futura publicada, e a data só existe no payload de cada etapa | abrir a etapa de 2027 com data no HTML |
+| Fisweek (`fis.org.br`) | `#fswk27` tem página de inscrição (`tickets.fis.org.br/fswk27`), mas `/events` só publica data para o **Rio Health Forum 2027** (10 a 12/11/2027, Marina da Glória), que é de saúde, não de tecnologia | publicarem a data do `#fswk27` na página de eventos |
+
+O ADV também é dúvida de escopo, não só de data: é "IA para advogados", um evento de
+negócio jurídico. Pela régua de elegibilidade proposta (tech/software/produto), ele
+não passa; fica aqui registrado para a curadoria decidir, não para entrar de tabela.
+
 ## O que fazer com isto
 
 1. **Workflow de colheita semanal que abre PR** (`run.ts --source all --write` numa branch,
