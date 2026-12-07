@@ -38,6 +38,8 @@ export interface KindDerivation {
 
 /** Words that make the form unambiguous, accent-free and lowercase. */
 const HACKATHON = /\b(hackathon|hacka|hackday|hack day|hackfest|datathon|ideathon|hack for|hackaton)\b/
+/** Names the Brazilian scene uses without the word "hackathon". */
+const HACKATHON_BRANDS = /\bhack brasil\b|\bhacktown\b|\bsuperhackathon\b/
 const CONFERENCE = /\b(conference|conferencia|congress|congresso|summit|simposio|symposium|forum|seminario|convention|festival|unconference|devfest|devopsdays|tech week|week|semana|bsides|world tour|day of data|day of cloud|day of ai|front in)\b/
 const MEETUP = /\b(meetup|encontro|esquenta|aquecimento|community day|user group|chapter|talks|lightning talks|workshop|oficina|dev day|devday)\b/
 
@@ -105,7 +107,7 @@ export function deriveEventKind(signals: EventKindSignals): KindDerivation {
   const multiDay = days !== undefined && days >= 1
   const cfp = hasCallForPapers(signals)
 
-  const hackathonName = HACKATHON.test(name)
+  const hackathonName = HACKATHON.test(name) || HACKATHON_BRANDS.test(name)
   const conferenceName = CONFERENCE.test(name)
   const meetupName = MEETUP.test(name)
 
@@ -138,7 +140,7 @@ export function kindConflictsWithSignals(kind: EventKind, signals: EventKindSign
   const days = daysSpanned(signals)
   const multiDay = days !== undefined && days >= 1
 
-  if (kind === 'hackathon' && !HACKATHON.test(name)) {
+  if (kind === 'hackathon' && !HACKATHON.test(name) && !HACKATHON_BRANDS.test(name)) {
     return 'kind diz hackathon e o nome não diz'
   }
   if (kind === 'conference' && !multiDay && !hasCallForPapers(signals) && MEETUP.test(name)) {

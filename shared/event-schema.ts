@@ -220,11 +220,18 @@ function checkOrder(
 /** The longest an edition may plausibly run, in days. */
 export const MAX_EVENT_SPAN_DAYS = 30
 
+/**
+ * A hackathon is open for weeks, not days: submissions run for a month and the
+ * final is on the last weekend. The 30-day bound stays for everything else.
+ */
+export const MAX_HACKATHON_SPAN_DAYS = 90
+
 function checkSpan(
   ctx: z.RefinementCtx,
   start: string | null | undefined,
   end: string | null | undefined,
   path: (string | number)[],
+  limit: number = MAX_EVENT_SPAN_DAYS,
 ): void {
   if (!start || !end) return
   const from = Date.parse(start)
@@ -232,11 +239,11 @@ function checkSpan(
   if (Number.isNaN(from) || Number.isNaN(to)) return
 
   const days = (to - from) / 86_400_000
-  if (days > MAX_EVENT_SPAN_DAYS) {
+  if (days > limit) {
     ctx.addIssue({
       code: z.ZodIssueCode.custom,
       path: [...path, 'endDate'],
-      message: `endDate is ${Math.round(days)} days after startDate; an edition of more than ${MAX_EVENT_SPAN_DAYS} days is a source error, not an agenda`,
+      message: `endDate is ${Math.round(days)} days after startDate; an edition of more than ${limit} days is a source error, not an agenda`,
     })
   }
 }
@@ -247,7 +254,13 @@ export const eventFrontmatterStrictSchema = eventFrontmatterBaseSchema.superRefi
     // A year-long "event" is a source bug, not an agenda: two records arrived
     // with endDate exactly one year after startDate. Thirty days covers the
     // longest real edition in the corpus (20 days) with room to spare.
-    checkSpan(ctx, value.startDate, value.endDate, [])
+    checkSpan(
+      ctx,
+      value.startDate,
+      value.endDate,
+      [],
+      value.kind === 'hackathon' ? MAX_HACKATHON_SPAN_DAYS : MAX_EVENT_SPAN_DAYS,
+    )
     checkOrder(ctx, value.tickets?.startDate, value.tickets?.endDate, ['tickets'])
     checkOrder(ctx, value.c4p?.startDate, value.c4p?.endDate, ['c4p'])
 
