@@ -8,7 +8,7 @@ timezone: America/Sao_Paulo
 allDay: true
 format: in-person
 city: Rio de Janeiro
-state: null
+state: RJ
 country: BR
 venue: null
 isFree: false
