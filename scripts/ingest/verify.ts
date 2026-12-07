@@ -54,7 +54,6 @@ export interface VerificationResult {
   note: string
 }
 
-/** `12 de dezembro de 2026`, `9 a 10 de dezembro de 2026`, `9 e 10/12/2026`. */
 /**
  * Portuguese dates on a page, preferring the edition the record claims.
  *
@@ -63,21 +62,20 @@ export interface VerificationResult {
  * meeting. Taking the first match read the past edition and reported a false
  * divergence, so the page is asked for the year the record already carries, and
  * a page that has no date in that year yields nothing rather than a guess.
- */
-/**
- * Portuguese dates on a page, preferring the edition the record claims.
  *
- * An organiser page often carries several editions at once: GTER's site lists
- * "15 e 16 de dezembro de 2025" under Edições anteriores next to the 2026
- * meeting. Taking the first match read the past edition and reported a false
- * divergence.
- *
- * A page may state the day and the month next to the year without the two being
- * one phrase: "9 e 10 de Dezembro, Multiplan Hall ... TDC 2026 em Porto Alegre".
- * That is evidence from the page, so the date is read as a weak candidate and
- * only accepted when the year the record claims appears within a short window of
- * it. A page that never names a year stays tbd with the host reported.
+ * A page also carries dates that are not the event: the enrolment window. A
+ * Codecon event page states the event only as "quarta-feira · 19:00 - 21:30" and
+ * then "Grátis até 12/12/2026" — the only date on the page is the deadline, and
+ * reading it turned two correct records into divergences every week.
  */
+
+/** Words that turn the date next to them into a deadline, not an event day. */
+const DEADLINE_MARKERS = /\b(ate|prazo|inscri\w*|limite|encerra\w*|termina\w*)\b[^.]{0,20}$/
+
+/** True when the date at `index` belongs to a deadline sentence. */
+function isDeadline(text: string, index: number): boolean {
+  return DEADLINE_MARKERS.test(text.slice(Math.max(0, index - 40), index))
+}
 export function parsePortugueseDates(
   html: string,
   options: { expectedYear?: string | null } = {},
@@ -102,6 +100,7 @@ export function parsePortugueseDates(
     const [, day, month, year] = match
     const index = monthIndex(month)
     if (index < 0) continue
+    if (isDeadline(text, match.index ?? 0)) continue
     const date = iso(String(year), index, String(day))
     if (strong.some(candidate => candidate.start === date || candidate.end === date)) continue
     strong.push({ start: date, end: null, year: String(year) })
@@ -109,6 +108,7 @@ export function parsePortugueseDates(
 
   for (const match of text.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})/g)) {
     const [, day, month, year] = match
+    if (isDeadline(text, match.index ?? 0)) continue
     const date = `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`
     if (strong.some(candidate => candidate.start === date || candidate.end === date)) continue
     strong.push({ start: date, end: null, year: String(year) })

@@ -488,6 +488,34 @@ describe('parsePortugueseDates: several editions on one page', () => {
   })
 })
 
+describe('parsePortugueseDates: the enrolment deadline is not the event', () => {
+  it('reads nothing when the only date on the page is the deadline', () => {
+    // Codecon BH and SP: the event day is only written as a weekday plus a
+    // time, and the single numeric date is the enrolment deadline. Reading it
+    // reported 12/12 and 09/12 against records that were correct.
+    const html = `<h1>Belo Horizonte - Meetup Codecon - #5</h1>
+      <p>quarta-feira</p><p>19:00 - 21:30</p><p>Impact Hub Belo Horizonte</p>
+      <p>Inscrição Gratuita</p><p>Grátis até 12/12/2026</p>`
+
+    expect(parsePortugueseDates(html, { expectedYear: '2026' })).toEqual({ start: null, end: null })
+  })
+
+  it('keeps the event day when the deadline sits beside it', () => {
+    const html = `<p>Inscrições até 15/01/2027.</p><p>O evento acontece em 12 de fevereiro de 2027.</p>`
+    expect(parsePortugueseDates(html, { expectedYear: '2027' })).toEqual({
+      start: '2027-02-12',
+      end: null,
+    })
+  })
+
+  it('keeps a plain event page that has no deadline wording', () => {
+    expect(parsePortugueseDates('<p>O evento acontece em 12 de dezembro de 2026.</p>')).toEqual({
+      start: '2026-12-12',
+      end: null,
+    })
+  })
+})
+
 describe('parsePortugueseDates: a page that states no year', () => {
   it('reads the days when the year sits near them, without being one phrase', () => {
     // tdcxpoa.com.br: "9 e 10 de Dezembro, Multiplan Hall Barra Shopping Sul
