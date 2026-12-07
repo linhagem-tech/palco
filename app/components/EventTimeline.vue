@@ -25,6 +25,23 @@
     </TimelineItem>
 
     <TimelineItem
+      v-for="(stage, index) in event.stages ?? []"
+      :key="`${stage.kind}-${index}`"
+      :date="stage.startDate"
+      :end-date="stage.endDate"
+      :timezone="event.timezone"
+      :title="stage.kind === 'submissions' ? 'Submissões' : 'Final'"
+      :active="stageStates[index] === 'active'"
+    >
+      <template #description>
+        <p v-if="stage.startDate && !isDateOnlyValue(stage.startDate)">{{ formatEventDateTime(stage.startDate, event.timezone) }}</p>
+        <p v-if="stage.endDate && !isDateOnlyValue(stage.endDate) && stage.endDate !== stage.startDate">Até {{ formatEventDateTime(stage.endDate, event.timezone) }}</p>
+        <p v-if="stage.location">{{ stage.location }}</p>
+        <a v-if="sanitizeExternalUrl(stage.url)" :href="sanitizeExternalUrl(stage.url) ?? undefined" target="_blank" rel="noopener noreferrer" class="font-semibold text-accent hover:text-accent-strong">Detalhes<span class="sr-only"> (abre em nova aba)</span></a>
+      </template>
+    </TimelineItem>
+
+    <TimelineItem
       v-if="hasTickets"
       :date="event.tickets?.startDate"
       :end-date="event.tickets?.endDate"
@@ -54,6 +71,7 @@
     <TimelineItem
       :date="event.startDate"
       :end-date="event.endDate"
+      :timezone="event.timezone"
       :title="event.name"
       :active="ongoing"
     >
@@ -73,7 +91,9 @@
 import type { TechEvent } from '~/types/event'
 import { useNow } from '~/composables/useNow'
 import {
+  formatEventDateTime,
   formatPrice,
+  getStageWindowState,
   getTicketStatus,
   isC4pActive,
   isEventOngoing,
@@ -108,7 +128,9 @@ const c4pStateLabel = computed(() =>
   c4pActive.value ? 'Recebendo propostas' : 'Submissões encerradas',
 )
 
-const hasTickets = computed(() => Boolean(props.event.tickets || props.event.price))
+const stageStates = computed(() => (props.event.stages ?? []).map(stage => getStageWindowState(stage, now.value, props.event.timezone ?? undefined)))
+const hasTickets = computed(() => Boolean(props.event.tickets || props.event.price) && !(props.event.stages?.length && !props.event.tickets?.startDate && !props.event.tickets?.endDate))
+const isDateOnlyValue = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value)
 
 const ticketStatus = computed<TicketStatus>(() => getTicketStatus(props.event, now.value))
 const ticketsActive = computed(() =>

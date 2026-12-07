@@ -100,6 +100,20 @@ export const eventC4pSchema = z
   .nullable()
   .optional()
 
+export const eventStageSchema = z.object({
+  kind: z.enum(['submissions', 'final']),
+  startDate: isoDateSchema.nullable().optional(),
+  endDate: isoDateSchema.nullable().optional(),
+  location: z.string().min(1).optional(),
+  url: httpUrlSchema.optional(),
+})
+
+export const eventPrizeSchema = z.object({
+  amount: z.number().nonnegative(),
+  currency: z.string().min(1),
+  qualifier: z.string().min(1).optional(),
+})
+
 export const eventImageSchema = z
   .object({
     src: imageSrcSchema.nullable().optional(),
@@ -148,6 +162,8 @@ export const eventFrontmatterBaseSchema = z.object({
   links: z.array(eventLinkSchema).default([]),
   tickets: eventTicketsSchema,
   c4p: eventC4pSchema,
+  stages: z.array(eventStageSchema).optional(),
+  prize: eventPrizeSchema.nullable().optional(),
   categories: z.array(eventCategorySchema).min(1),
   image: eventImageSchema,
   submitter: eventSubmitterSchema,
@@ -159,6 +175,8 @@ export type EventPrice = z.infer<typeof eventPriceSchema>
 export type EventLink = z.infer<typeof eventLinkSchema>
 export type EventTickets = z.infer<typeof eventTicketsSchema>
 export type EventC4P = z.infer<typeof eventC4pSchema>
+export type EventStage = z.infer<typeof eventStageSchema>
+export type EventPrize = z.infer<typeof eventPrizeSchema>
 export type EventImage = z.infer<typeof eventImageSchema>
 export type EventSubmitter = z.infer<typeof eventSubmitterSchema>
 export type EventSource = z.infer<typeof eventSourceSchema>
@@ -263,6 +281,9 @@ export const eventFrontmatterStrictSchema = eventFrontmatterBaseSchema.superRefi
     )
     checkOrder(ctx, value.tickets?.startDate, value.tickets?.endDate, ['tickets'])
     checkOrder(ctx, value.c4p?.startDate, value.c4p?.endDate, ['c4p'])
+    value.stages?.forEach((stage, index) => {
+      checkOrder(ctx, stage.startDate, stage.endDate, ['stages', index])
+    })
 
     if (value.status === 'confirmed' && !value.startDate) {
       ctx.addIssue({

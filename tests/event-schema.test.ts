@@ -230,6 +230,26 @@ describe('eventFrontmatterStrictSchema edge cases', () => {
     expect(errors.some(error => error.startsWith('links.0.url:'))).toBe(true)
   })
 
+  it('validates optional stages and prize, including stage date order and sentinels', () => {
+    const valid = {
+      ...base,
+      status: 'confirmed',
+      startDate: '2026-11-04',
+      stages: [
+        { kind: 'submissions', startDate: '2026-11-04', endDate: '2026-12-10' },
+        { kind: 'final', startDate: '2026-12-12T08:00:00-03:00', location: 'FMUSP' },
+      ],
+      prize: { amount: 2_000_000, currency: 'BRL', qualifier: 'mais de' },
+    }
+    expect(strictErrors(valid)).toEqual([])
+    expect(strictErrors({ ...valid, stages: [{ kind: 'final', startDate: '2026-12-12', endDate: '2026-12-11' }] }))
+      .toEqual(expect.arrayContaining([expect.stringContaining('stages.0.endDate:')]))
+    expect(strictErrors({ ...valid, stages: [{ kind: 'final', location: 'TBD' }] }))
+      .toEqual(expect.arrayContaining([expect.stringContaining('stages.0.location:')]))
+    expect(strictErrors({ ...valid, prize: { amount: '2000000', currency: 'BRL' } }))
+      .not.toEqual([])
+  })
+
   it('accepts image: null and a /img/... source', () => {
     expect(strictErrors({ ...base, status: 'tbd', image: null })).toEqual([])
     expect(strictErrors({

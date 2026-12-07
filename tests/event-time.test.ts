@@ -2,6 +2,9 @@ import { describe, expect, it } from 'vitest'
 
 import {
   formatDateRange,
+  formatEventDateTime,
+  formatPrize,
+  getStageWindowState,
   formatMonthHeader,
   formatPrice,
   getTicketStatus,
@@ -227,6 +230,26 @@ describe('formatPrice', () => {
     expect(formatPrice({ price: { note: 'Entrada solidária' } })).toBe('Entrada solidária')
     expect(formatPrice({})).toBe('Consulte o valor')
     expect(formatPrice({ price: null, tickets: { available: false } })).toBe('Consulte o valor')
+  })
+})
+
+describe('hackathon stage helpers', () => {
+  it('formats stage times in the event timezone and leaves date-only values time-free', () => {
+    expect(formatEventDateTime('2026-12-12T08:00:00-03:00', 'America/Sao_Paulo'))
+      .toBe('12 de dezembro de 2026 às 08:00')
+    expect(formatEventDateTime('2026-12-10', 'America/Sao_Paulo')).toBe('10 de dezembro de 2026')
+  })
+
+  it('reports stage window state in the event timezone', () => {
+    const stage = { startDate: '2026-11-04', endDate: '2026-12-10' }
+    expect(getStageWindowState(stage, new Date('2026-11-03T15:00:00Z'))).toBe('upcoming')
+    expect(getStageWindowState(stage, new Date('2026-11-05T15:00:00Z'))).toBe('active')
+    expect(getStageWindowState(stage, new Date('2026-12-11T15:00:00Z'))).toBe('closed')
+    expect(getStageWindowState({})).toBe('unknown')
+  })
+
+  it('formats a qualified prize amount', () => {
+    expect(formatPrize({ amount: 2_000_000, currency: 'BRL', qualifier: 'mais de' })).toBe('mais de R$ 2.000.000')
   })
 })
 

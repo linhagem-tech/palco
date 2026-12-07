@@ -14,6 +14,18 @@ country: BR
 venue: "FMUSP (Faculdade de Medicina da USP)"
 isFree: true
 price: null
+prize:
+  amount: 2000000
+  currency: BRL
+  qualifier: mais de
+stages:
+  - kind: submissions
+    startDate: "2026-11-04"
+    endDate: "2026-12-10"
+    url: https://hackbrasil.com
+  - kind: final
+    startDate: "2026-12-12T08:00:00-03:00"
+    location: "FMUSP (Faculdade de Medicina da USP), São Paulo"
 links:
   - title: Página do evento
     url: https://hackbrasil.com

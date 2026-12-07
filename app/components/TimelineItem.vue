@@ -29,6 +29,7 @@ const props = withDefaults(
   defineProps<{
     date?: string | null
     endDate?: string | null
+    timezone?: string
     title: string
     active?: boolean
   }>(),
@@ -39,5 +40,5 @@ const props = withDefaults(
   },
 )
 
-const dateLabel = computed(() => formatDateRange(props.date, props.endDate))
+const dateLabel = computed(() => formatDateRange(props.date, props.endDate, props.timezone))
 </script>

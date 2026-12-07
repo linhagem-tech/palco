@@ -171,6 +171,11 @@
           </p>
         </section>
 
+        <section v-if="prizeLabel" aria-labelledby="event-prize-heading" class="flex flex-col gap-3">
+          <h2 id="event-prize-heading" class="font-pixel text-xl font-bold text-ink">Premiação total</h2>
+          <p class="font-body text-base font-semibold text-ink tabular-nums">{{ prizeLabel }}</p>
+        </section>
+
         <section v-if="page.c4p" aria-labelledby="event-cfp-heading" class="flex flex-col gap-3">
           <div class="flex flex-wrap items-center gap-2">
             <h2 id="event-cfp-heading" class="font-pixel text-xl font-bold text-ink">
@@ -326,6 +331,7 @@ import { eventIcsFilename, eventIcsPath, googleCalendarUrl } from '~/utils/calen
 import {
   formatDateRange,
   formatPrice,
+  formatPrize,
   formatRelativeLabel,
   getTicketStatus,
   isC4pActive,
@@ -493,6 +499,7 @@ const ticketsLabel = computed(() =>
   ticketStatus.value === 'available' ? 'Comprar ingresso' : 'Ingressos',
 )
 const priceLabel = computed(() => (page.value ? formatPrice(page.value) : 'Consulte o valor'))
+const prizeLabel = computed(() => formatPrize(page.value?.prize))
 const hasActiveC4P = computed(() => isC4pActive(page.value?.c4p, now.value, page.value?.timezone ?? undefined))
 
 const isFreeEvent = computed(() =>
