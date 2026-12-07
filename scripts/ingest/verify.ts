@@ -146,7 +146,23 @@ export function parsePortugueseDates(
   if (pool.length === 0) return { start: null, end: null }
 
   const explicitRange = pool.find(candidate => candidate.end)
-  if (explicitRange) return { start: explicitRange.start, end: explicitRange.end }
+  if (explicitRange) {
+    // A run of days can be written with the month only on the last ones:
+    // "31 de maio, 1, 2 e 3 de junho de 2027". The earlier day reaches the pool
+    // as a weak candidate while the range starts at the first day of the last
+    // month, so the record's own first day looked like a divergence.
+    const rangeStart = Date.parse(`${explicitRange.start}T00:00:00Z`)
+    const earlier = weak
+      .map(candidate => candidate.start)
+      .filter((day): day is string => Boolean(day))
+      .filter((day) => {
+        const at = Date.parse(`${day}T00:00:00Z`)
+        return at < rangeStart && (rangeStart - at) / 86_400_000 <= 3
+      })
+      .sort()
+
+    return { start: earlier[0] ?? explicitRange.start, end: explicitRange.end }
+  }
 
   // A page carries deadlines as well as the meeting: "17/10/2026" for the prize
   // and "07 e 08 de dezembro de 2026" for the event. The event is the cluster of

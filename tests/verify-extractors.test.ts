@@ -516,6 +516,28 @@ describe('parsePortugueseDates: the enrolment deadline is not the event', () => 
   })
 })
 
+describe('parsePortugueseDates: a run of days that names the month once', () => {
+  it('starts the range on the day that carries its own month', () => {
+    // barcongress.com.br: "31 de maio, 1, 2 e 3 de junho de 2027". Only the last
+    // days name June, and the range started on 2 June, so the record's correct
+    // first day was reported as a divergence.
+    const html = '<p>31 de maio, 1, 2 e 3 de junho de 2027 · Universidade Feevale</p>'
+    expect(parsePortugueseDates(html, { expectedYear: '2027' })).toEqual({
+      start: '2027-05-31',
+      end: '2027-06-03',
+    })
+  })
+
+  it('does not reach back into an unrelated earlier day', () => {
+    const html = `<p>Workshop em 10 de maio de 2027</p>
+      <p>O congresso acontece de 2 e 3 de junho de 2027</p>`
+    expect(parsePortugueseDates(html, { expectedYear: '2027' })).toEqual({
+      start: '2027-06-02',
+      end: '2027-06-03',
+    })
+  })
+})
+
 describe('parsePortugueseDates: a page that states no year', () => {
   it('reads the days when the year sits near them, without being one phrase', () => {
     // tdcxpoa.com.br: "9 e 10 de Dezembro, Multiplan Hall Barra Shopping Sul
