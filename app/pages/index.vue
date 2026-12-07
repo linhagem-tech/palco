@@ -88,6 +88,7 @@ import type { TechEvent } from '~/types/event'
 import { HOME_LIGHT_URL } from '~~/scripts/og/card'
 import { isC4pActive, isEventPast, isEventTbd, sortEventsForListing } from '~/utils/event-time'
 import { useEventFilters } from '~/composables/useEventFilters'
+import { useNow } from '~/composables/useNow'
 
 const SITE_URL = 'https://palco.dev.br'
 const TITLE = 'Eventos de tecnologia no Brasil'
@@ -116,8 +117,9 @@ const { data: events, status, error, refresh } = await useAsyncData<TechEvent[]>
 const isLoading = computed(() => status.value === 'pending')
 const loadError = computed(() => error.value?.message ?? null)
 
-// Same "now" the grid uses, so the hero numbers and the listing agree.
-const now = useState<Date>('events:listing-now', () => new Date())
+// Same "now" the grid uses, so the hero numbers and the listing agree. It is
+// the build's date until the browser takes over (composables/useNow.ts).
+const now = useNow()
 
 const stats = computed(() => {
   const upcoming = (events.value ?? []).filter(event => !isEventPast(event, now.value))

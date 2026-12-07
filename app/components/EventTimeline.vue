@@ -55,7 +55,7 @@
       :date="event.startDate"
       :end-date="event.endDate"
       :title="event.name"
-      :active="isEventOngoing(event)"
+      :active="ongoing"
     >
       <template #description>
         <p>{{ placeLabel }}</p>
@@ -71,6 +71,7 @@
  * placeholder URL can never render as an anchor.
  */
 import type { TechEvent } from '~/types/event'
+import { useNow } from '~/composables/useNow'
 import {
   formatPrice,
   getTicketStatus,
@@ -83,6 +84,10 @@ import {
 const props = defineProps<{
   event: TechEvent
 }>()
+
+// The reader's clock: "acontecendo agora" and "vendas encerradas" must expire
+// on the reader's calendar, not on the deploy's.
+const now = useNow()
 
 const TICKET_STATES: Record<TicketStatus, string> = {
   free: 'Entrada gratuita',
@@ -97,14 +102,15 @@ const TICKET_STATES: Record<TicketStatus, string> = {
 const c4pHref = computed(() => sanitizeExternalUrl(props.event.c4p?.url))
 const ticketsHref = computed(() => sanitizeExternalUrl(props.event.tickets?.url))
 
-const c4pActive = computed(() => isC4pActive(props.event.c4p))
+const c4pActive = computed(() => isC4pActive(props.event.c4p, now.value, props.event.timezone ?? undefined))
+const ongoing = computed(() => isEventOngoing(props.event, now.value))
 const c4pStateLabel = computed(() =>
   c4pActive.value ? 'Recebendo propostas' : 'Submissões encerradas',
 )
 
 const hasTickets = computed(() => Boolean(props.event.tickets || props.event.price))
 
-const ticketStatus = computed<TicketStatus>(() => getTicketStatus(props.event))
+const ticketStatus = computed<TicketStatus>(() => getTicketStatus(props.event, now.value))
 const ticketsActive = computed(() =>
   ticketStatus.value === 'available' || ticketStatus.value === 'sold_out',
 )

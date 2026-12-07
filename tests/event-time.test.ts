@@ -10,6 +10,7 @@ import {
   isEventPast,
   isEventTbd,
   isEventUpcoming,
+  formatRelativeLabel,
   parseEventDate,
   sanitizeExternalUrl,
   sortEventsForListing,
@@ -62,6 +63,78 @@ describe('event status', () => {
     expect(isEventTbd({ status: 'announced' })).toBe(true)
     expect(isEventTbd(ongoing)).toBe(false)
     expect(isEventPast({ status: 'tbd' }, NOW)).toBe(false)
+  })
+})
+
+describe('date-only values mean the whole day', () => {
+  const dayEvent: EventTiming = { startDate: '2025-06-15' }
+
+  it('is not past while its own day is still running in the event zone', () => {
+    // 17:00 in São Paulo on the 15th: parsing the date as 12:00Z made it past at
+    // 09:00 local, which dropped today's events out of the agenda every morning.
+    expect(isEventPast(dayEvent, new Date('2025-06-15T20:00:00Z'))).toBe(false)
+    expect(isEventPast(dayEvent, new Date('2025-06-16T02:59:59.999Z'))).toBe(false)
+    expect(isEventPast(dayEvent, new Date('2025-06-16T03:00:00.000Z'))).toBe(true)
+  })
+
+  it('is ongoing from the start of its day', () => {
+    expect(isEventOngoing(dayEvent, new Date('2025-06-15T13:00:00Z'))).toBe(true)
+    expect(isEventOngoing(dayEvent, new Date('2025-06-15T02:00:00Z'))).toBe(false)
+  })
+
+  it('reads the day in the event timezone, not in UTC', () => {
+    const utc: EventTiming = { startDate: '2025-06-15', timezone: 'UTC' }
+    const lateInSaoPaulo = new Date('2025-06-16T00:30:00Z')
+    expect(isEventPast(utc, lateInSaoPaulo)).toBe(true)
+    expect(isEventPast(dayEvent, lateInSaoPaulo)).toBe(false)
+  })
+
+  it('keeps a date-only deadline open until the end of the last day', () => {
+    const window = { startDate: '2025-06-01', endDate: '2025-06-15' }
+    const status = getTicketStatus(
+      { tickets: { available: true, url: 'https://example.com', endDate: '2025-06-15' } },
+      new Date('2025-06-15T20:00:00Z'),
+    )
+    expect(status).toBe('available')
+
+    expect(isC4pActive(window, new Date('2025-06-15T20:00:00Z'))).toBe(true)
+    expect(isC4pActive(window, new Date('2025-06-16T03:30:00Z'))).toBe(false)
+  })
+})
+
+describe('formatRelativeLabel', () => {
+  it('names the distance in calendar days, not in 24-hour slices', () => {
+    // 23:00 in São Paulo on the 15th; the event is at noon on the 16th, which is
+    // tomorrow, even though dividing milliseconds says two days.
+    const now = new Date('2025-06-16T02:00:00Z')
+    expect(formatRelativeLabel({ startDate: '2025-06-16T12:00:00-03:00' }, now)).toBe('Amanhã')
+  })
+
+  it('counts from the reader’s day when the event is further out', () => {
+    const now = new Date('2025-06-15T15:00:00Z')
+    expect(formatRelativeLabel({ startDate: '2025-06-15T21:00:00-03:00' }, now)).toBe('Hoje')
+    expect(formatRelativeLabel({ startDate: '2025-06-17T09:00:00-03:00' }, now)).toBe('Em 2 dias')
+    expect(formatRelativeLabel({ startDate: '2025-06-19T09:00:00-03:00' }, now)).toBe('Em 4 dias')
+  })
+
+  it('says today for a date-only event on its day, and happening now mid-way', () => {
+    const now = new Date('2025-06-15T15:00:00Z')
+    expect(formatRelativeLabel({ startDate: '2025-06-15' }, now)).toBe('Hoje')
+    expect(formatRelativeLabel({ startDate: '2025-06-14', endDate: '2025-06-16' }, now))
+      .toBe('Acontecendo agora')
+  })
+
+  it('closes behind the reader', () => {
+    const now = new Date('2025-06-15T15:00:00Z')
+    expect(formatRelativeLabel({ startDate: '2025-06-11T09:00:00-03:00', endDate: '2025-06-13T19:00:00-03:00' }, now))
+      .toBe('Já aconteceu')
+    expect(formatRelativeLabel({ startDate: '2025-06-15' }, new Date('2025-06-16T03:00:00Z')))
+      .toBe('Já aconteceu')
+  })
+
+  it('has nothing to say without a date', () => {
+    expect(formatRelativeLabel({ status: 'tbd' }, NOW)).toBe('')
+    expect(formatRelativeLabel({ startDate: null }, NOW)).toBe('')
   })
 })
 

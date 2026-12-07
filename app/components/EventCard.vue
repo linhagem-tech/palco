@@ -89,6 +89,7 @@
 import { ArrowRightIcon } from '@heroicons/vue/16/solid'
 import type { TechEvent } from '~/types/event'
 import { getCategoryLabel, normalizeCategory } from '#shared/taxonomy'
+import { useNow } from '~/composables/useNow'
 import {
   formatDateRange,
   formatPrice,
@@ -102,6 +103,9 @@ const props = defineProps<{
 }>()
 
 const imageFailed = ref(false)
+
+// The reader's clock: the CFP tag and the ticket note expire without a deploy.
+const now = useNow()
 
 /**
  * A cancelled or postponed event must not look like a normal one in the grid.
@@ -138,7 +142,7 @@ const startDate = computed(() => props.event.startDate ?? undefined)
  * never takes a second line in the card's narrow column. */
 const cfpTag = computed(() => {
   const c4p = props.event.c4p
-  if (!c4p || !isC4pActive(c4p)) return null
+  if (!c4p || !isC4pActive(c4p, now.value, props.event.timezone ?? undefined)) return null
   const deadline = c4p.endDate
     ? formatNumericDate(c4p.endDate, props.event.timezone ?? undefined)
     : ''
@@ -190,7 +194,7 @@ const note = computed(() => {
   const price = formatPrice(props.event)
   if (price && price !== 'Consulte o valor') return price
 
-  if (getTicketStatus(props.event) === 'available') return 'Ingressos à venda'
+  if (getTicketStatus(props.event, now.value) === 'available') return 'Ingressos à venda'
 
   return null
 })

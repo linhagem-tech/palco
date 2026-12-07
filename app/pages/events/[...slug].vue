@@ -326,15 +326,16 @@ import { eventIcsFilename, eventIcsPath, googleCalendarUrl } from '~/utils/calen
 import {
   formatDateRange,
   formatPrice,
+  formatRelativeLabel,
   getTicketStatus,
   isC4pActive,
   isEventPast,
   isEventTbd,
-  parseEventDate,
   sanitizeExternalUrl,
   type TicketStatus,
   formatNumericDate,
 } from '~/utils/event-time'
+import { useNow } from '~/composables/useNow'
 
 const SITE_URL = 'https://palco.dev.br'
 
@@ -356,9 +357,9 @@ if (!page.value) {
   throw createError({ statusCode: 404, message: 'Evento não encontrado.' })
 }
 
-// One "now" per request, shared with EventsGrid so the SSR pass and hydration
-// agree on whether the event is past.
-const now = useState<Date>('events:listing-now', () => new Date())
+// One clock, shared with EventsGrid so the SSR pass and hydration agree on
+// whether the event is past; the browser replaces the build date on mount.
+const now = useNow()
 
 const LINK_ICONS: Record<string, Component> = {
   GlobeAltIcon,
@@ -401,19 +402,7 @@ const datePending = computed(() => {
 const relativeLabel = computed(() => {
   const event = page.value
   if (!event || datePending.value) return ''
-
-  const start = parseEventDate(event.startDate)
-  if (!start) return ''
-
-  const end = parseEventDate(event.endDate) ?? start
-  const nowMs = now.value.getTime()
-  if (nowMs > end.getTime()) return 'Já aconteceu'
-  if (nowMs >= start.getTime()) return 'Acontecendo agora'
-
-  const days = Math.ceil((start.getTime() - nowMs) / 86_400_000)
-  if (days <= 0) return 'Hoje'
-  if (days === 1) return 'Amanhã'
-  return `Em ${days} dias`
+  return formatRelativeLabel(event, now.value)
 })
 
 const dateLabel = computed(() => {
@@ -504,7 +493,7 @@ const ticketsLabel = computed(() =>
   ticketStatus.value === 'available' ? 'Comprar ingresso' : 'Ingressos',
 )
 const priceLabel = computed(() => (page.value ? formatPrice(page.value) : 'Consulte o valor'))
-const hasActiveC4P = computed(() => isC4pActive(page.value?.c4p, now.value))
+const hasActiveC4P = computed(() => isC4pActive(page.value?.c4p, now.value, page.value?.timezone ?? undefined))
 
 const isFreeEvent = computed(() =>
   page.value?.isFree === true || page.value?.price?.from === 0,

@@ -154,8 +154,8 @@
 
     <MonthCalendar
       v-if="view === 'mes'"
-      :year="anchor.getUTCFullYear()"
-      :month="anchor.getUTCMonth() + 1"
+      :year="currentAnchor.getUTCFullYear()"
+      :month="currentAnchor.getUTCMonth() + 1"
       :events="visibleEvents"
       :today="todayIso"
     />
@@ -198,6 +198,7 @@ import {
 } from '@heroicons/vue/16/solid'
 import type { TechEvent } from '~/types/event'
 import { useEventFilters } from '~/composables/useEventFilters'
+import { useNow } from '~/composables/useNow'
 import { weekDays, weekStart } from '~/utils/calendar-grid'
 import { citySlug } from '#shared/city-slug'
 import { getCategoryLabel, normalizeCategory, normalizeCategoryKey } from '#shared/taxonomy'
@@ -218,24 +219,26 @@ type View = typeof VIEWS[number]['value']
 const { query, category, city, format, onlyCfp, onlyFree } = useEventFilters()
 
 /**
- * `useState` carries the build's clock into the payload, which a static site
- * freezes: between deploys the highlighted "today" would lag behind the reader.
- * The build date renders first, then the browser's own clock replaces it.
+ * The reader's clock, shared with the rest of the site. Before hydration it is
+ * the build's date — what the prerendered HTML shows — and the browser replaces
+ * it on mount.
  */
-const buildNow = useState<Date>('events:listing-now', () => new Date())
-const now = ref(buildNow.value)
-onMounted(() => {
-  now.value = new Date()
-})
+const now = useNow()
 const todayIso = computed(() => now.value.toISOString().slice(0, 10))
 
 const view = ref<View>('mes')
-/** The day the period is anchored on; moving it moves the whole window. */
-const anchor = ref(new Date(Date.UTC(
-  buildNow.value.getUTCFullYear(),
-  buildNow.value.getUTCMonth(),
-  buildNow.value.getUTCDate(),
+/**
+ * The day the period is anchored on; moving it moves the whole window.
+ * `null` means "follow today": the grid opens on the reader's day, not on the
+ * build's month, and stops following only once they navigate.
+ */
+const anchor = ref<Date | null>(null)
+const todayAnchor = computed(() => new Date(Date.UTC(
+  now.value.getUTCFullYear(),
+  now.value.getUTCMonth(),
+  now.value.getUTCDate(),
 )))
+const currentAnchor = computed(() => anchor.value ?? todayAnchor.value)
 
 const { data: events } = await useAsyncData<TechEvent[]>(
   'events:calendar',
@@ -260,7 +263,7 @@ const visibleEvents = computed(() => {
     }
     if (city.value && citySlug(event.city) !== city.value) return false
     if (format.value && event.format !== format.value) return false
-    if (onlyCfp.value && !isC4pActive(event.c4p, now.value)) return false
+    if (onlyCfp.value && !isC4pActive(event.c4p, now.value, event.timezone ?? undefined)) return false
     if (onlyFree.value && !(event.isFree === true || event.price?.from === 0)) return false
     return true
   })
@@ -355,14 +358,18 @@ function dayLabelClass(iso: string): string {
 }
 
 const days = computed(() => {
-  if (view.value === 'semana') return weekDays(anchor.value)
-  return [{ iso: anchor.value.toISOString().slice(0, 10), weekday: '', day: anchor.value.getUTCDate() }]
+  if (view.value === 'semana') return weekDays(currentAnchor.value)
+  return [{
+    iso: currentAnchor.value.toISOString().slice(0, 10),
+    weekday: '',
+    day: currentAnchor.value.getUTCDate(),
+  }]
 })
 
-const dayEvents = computed(() => eventsOf(anchor.value.toISOString().slice(0, 10)))
+const dayEvents = computed(() => eventsOf(currentAnchor.value.toISOString().slice(0, 10)))
 
 const periodLabel = computed(() => {
-  const date = anchor.value
+  const date = currentAnchor.value
   if (view.value === 'mes') {
     const label = date.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric', timeZone: 'UTC' })
     return label.charAt(0).toUpperCase() + label.slice(1)
@@ -384,7 +391,7 @@ const previousLabel = computed(() => stepLabels.value.previous)
 const nextLabel = computed(() => stepLabels.value.next)
 
 function step(direction: number): void {
-  const date = new Date(anchor.value.getTime())
+  const date = new Date(currentAnchor.value.getTime())
   if (view.value === 'mes') {
     date.setUTCDate(1)
     date.setUTCMonth(date.getUTCMonth() + direction)
@@ -404,8 +411,7 @@ function step(direction: number): void {
 }
 
 function goToday(): void {
-  now.value = new Date()
-  anchor.value = new Date(Date.UTC(now.value.getUTCFullYear(), now.value.getUTCMonth(), now.value.getUTCDate()))
+  anchor.value = null
 }
 
 useSeoMeta({

@@ -92,10 +92,12 @@ describe('who gets a card', () => {
   })
 
   it('drops the card once the event day itself is over', () => {
-    // An event with no end date ends at its start: 12:00Z on the day.
+    // An event with no end date ends at the last instant of its day, in the
+    // event's zone: 23:59 in São Paulo, which is 02:59Z the next morning.
     const day = { startDate: '2026-12-03', endDate: null }
     expect(hasShareCard(day, new Date('2026-12-03T09:00:00Z'))).toBe(true)
-    expect(hasShareCard(day, new Date('2026-12-03T15:00:00Z'))).toBe(false)
+    expect(hasShareCard(day, new Date('2026-12-03T15:00:00Z'))).toBe(true)
+    expect(hasShareCard(day, new Date('2026-12-04T03:00:00Z'))).toBe(false)
   })
 
   it('gives one to an announced event, which has not happened yet', () => {

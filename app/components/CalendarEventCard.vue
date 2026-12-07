@@ -68,6 +68,7 @@ import {
 } from '@heroicons/vue/16/solid'
 import type { TechEvent } from '~/types/event'
 import { isC4pActive } from '~/utils/event-time'
+import { useNow } from '~/composables/useNow'
 
 const props = withDefaults(defineProps<{
   event: TechEvent
@@ -77,6 +78,9 @@ const props = withDefaults(defineProps<{
 
 const thumbFailed = ref(false)
 const imgEl = ref<HTMLImageElement | null>(null)
+
+// The reader's clock: the CFP mark must disappear when the call closes.
+const now = useNow()
 
 onMounted(() => {
   const el = imgEl.value
@@ -98,7 +102,7 @@ const formatGlyph = computed<'pin' | 'online' | 'hybrid'>(() => {
 
 const glyphClass = computed(() => (props.compact ? 'size-3.5' : 'size-4'))
 
-const cfpOpen = computed(() => isC4pActive(props.event.c4p))
+const cfpOpen = computed(() => isC4pActive(props.event.c4p, now.value, props.event.timezone ?? undefined))
 
 const timeLabel = computed(() => {
   const start = props.event.startDate

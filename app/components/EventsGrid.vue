@@ -131,6 +131,7 @@
 import { ArrowPathIcon, ExclamationTriangleIcon } from '@heroicons/vue/16/solid'
 import type { TechEvent } from '~/types/event'
 import { normalizeCategory } from '#shared/taxonomy'
+import { useNow } from '~/composables/useNow'
 import {
   DEFAULT_TIMEZONE,
   formatMonthHeader,
@@ -187,9 +188,10 @@ const emit = defineEmits<{
   retry: []
 }>()
 
-// One "now" per request, shared between server render and hydration so the
-// upcoming/past split cannot flip between the two.
-const now = useState<Date>('events:listing-now', () => new Date())
+// One clock for the whole listing, shared with the page that renders it so the
+// upcoming/past split cannot disagree with the hero numbers. It starts as the
+// build's date — the prerendered HTML — and the browser replaces it on mount.
+const now = useNow()
 
 const categories = computed(() => {
   const seen = new Set<string>()
@@ -221,7 +223,7 @@ const matchedEvents = computed(() => {
     }
 
     if (formatFilter.value && event.format !== formatFilter.value) return false
-    if (onlyCfp.value && !isC4pActive(event.c4p, now.value)) return false
+    if (onlyCfp.value && !isC4pActive(event.c4p, now.value, event.timezone ?? undefined)) return false
     if (onlyFree.value && !(event.isFree === true || event.price?.from === 0)) return false
 
     return true

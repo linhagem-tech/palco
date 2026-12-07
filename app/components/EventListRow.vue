@@ -36,6 +36,7 @@
  * fact a reader can act on, and it keeps its wording and its deadline here too.
  */
 import type { EventFormat, TechEvent } from '~/types/event'
+import { useNow } from '~/composables/useNow'
 import {
   formatDateRange,
   getTicketStatus,
@@ -51,6 +52,9 @@ const props = defineProps<{
 }>()
 
 const startDate = computed(() => props.event.startDate ?? undefined)
+
+// The reader's clock: a row must not keep saying "CFP aberto" after the date.
+const now = useNow()
 
 const dateLabel = computed(() =>
   formatDateRange(props.event.startDate, props.event.endDate, props.event.timezone ?? undefined),
@@ -70,7 +74,7 @@ const metaLabel = computed(() => {
  * closing date still names the action. */
 const cfpTag = computed(() => {
   const c4p = props.event.c4p
-  if (!c4p || !isC4pActive(c4p)) return null
+  if (!c4p || !isC4pActive(c4p, now.value, props.event.timezone ?? undefined)) return null
   const deadline = c4p.endDate
     ? formatNumericDate(c4p.endDate, props.event.timezone ?? undefined)
     : ''
@@ -85,9 +89,9 @@ const badges = computed<RowBadge[]>(() => {
   else if (event.status === 'postponed') kinds.push('postponed')
 
   if (event.format) kinds.push(event.format)
-  if (isEventPast(event)) kinds.push('past')
+  if (isEventPast(event, now.value)) kinds.push('past')
   if (event.isFree === true || event.price?.from === 0) kinds.push('free')
-  if (getTicketStatus(event) === 'available') kinds.push('tickets')
+  if (getTicketStatus(event, now.value) === 'available') kinds.push('tickets')
 
   return kinds.slice(0, 4)
 })

@@ -83,18 +83,91 @@ export function parseEventDate(value?: string | null): Date | undefined {
   return Number.isNaN(parsed.getTime()) ? undefined : parsed
 }
 
+/**
+ * How far a zone's wall clock is from UTC at a given instant, in milliseconds.
+ * The only way to turn "23:59 in São Paulo" into an instant without a date
+ * library: read the zone's own rendering of a moment and compare it to UTC.
+ */
+/** An event's `timezone` is a free string in the schema, so a typo must not
+ * throw on every page: unknown zones fall back to the default. */
+function safeZone(timezone: string): string {
+  try {
+    new Intl.DateTimeFormat('en-US', { timeZone: timezone })
+    return timezone
+  }
+  catch {
+    return DEFAULT_TIMEZONE
+  }
+}
+
+function zoneOffset(atMs: number, timezone: string): number {
+  const zone = safeZone(timezone)
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: zone,
+    hour12: false,
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+  }).formatToParts(new Date(atMs))
+  const get = (type: Intl.DateTimeFormatPartTypes) =>
+    Number(parts.find(part => part.type === type)?.value ?? '0')
+
+  // Some ICU builds render midnight as "24" for the hour; `% 24` folds it back.
+  const asUtc = Date.UTC(get('year'), get('month') - 1, get('day'), get('hour') % 24, get('minute'), get('second'))
+  return asUtc - atMs
+}
+
+/**
+ * The first or last instant of a value, in the event's own zone.
+ *
+ * A date-only value means the whole day, not noon UTC: `2026-03-12` as an end
+ * date must not make the event past at 09:00 in São Paulo on the 12th, which is
+ * what parsing it as `12:00Z` did. Datetimes keep their own offset.
+ */
+function dayEdge(value: string | null | undefined, timezone: string, edge: 'start' | 'end'): number | undefined {
+  if (!value) return undefined
+  if (!isDateOnly(value)) return parseEventDate(value)?.getTime()
+
+  const [year, month, day] = value.trim().split('-').map(Number)
+  const wall = edge === 'start'
+    ? Date.UTC(year!, month! - 1, day!, 0, 0, 0, 0)
+    : Date.UTC(year!, month! - 1, day!, 23, 59, 59, 999)
+
+  // One offset for the whole day, read at noon. Zones with a DST transition
+  // inside the day would land an hour off at the edge; Brazil has none.
+  return wall - zoneOffset(Date.UTC(year!, month! - 1, day!, 12), timezone)
+}
+
 function startOf(event: EventTiming): number | undefined {
-  return parseEventDate(event.startDate)?.getTime()
+  return dayEdge(event.startDate, event.timezone ?? DEFAULT_TIMEZONE, 'start')
 }
 
 function endOf(event: EventTiming): number | undefined {
-  const end = parseEventDate(event.endDate)?.getTime()
-  if (end !== undefined) return end
-  return startOf(event)
+  const timezone = event.timezone ?? DEFAULT_TIMEZONE
+  return dayEdge(event.endDate ?? event.startDate, timezone, 'end')
 }
 
 function isDateOnly(value?: string | null): boolean {
   return Boolean(value && DATE_ONLY.test(value.trim()))
+}
+
+/** The calendar day a value falls on in a zone, as a day number. */
+function dayNumber(value: string, timezone: string): number | undefined {
+  if (isDateOnly(value)) {
+    const [year, month, day] = value.trim().split('-').map(Number)
+    return Math.floor(Date.UTC(year!, month! - 1, day!) / 86_400_000)
+  }
+  const parsed = parseEventDate(value)
+  if (!parsed) return undefined
+  return Math.floor((parsed.getTime() + zoneOffset(parsed.getTime(), timezone)) / 86_400_000)
+}
+
+/** The calendar day an instant falls on in a zone, as a day number. */
+function instantDayNumber(at: number, timezone: string): number {
+  return Math.floor((at + zoneOffset(at, timezone)) / 86_400_000)
 }
 
 /**
@@ -131,17 +204,25 @@ export function isEventUpcoming(event: EventTiming, now: Date = new Date()): boo
   return start > now.getTime()
 }
 
-function isWindowActive(window: EventTimingWindow | null | undefined, now: Date): boolean {
-  const start = parseEventDate(window?.startDate)?.getTime()
-  const end = parseEventDate(window?.endDate)?.getTime() ?? start
+function isWindowActive(
+  window: EventTimingWindow | null | undefined,
+  now: Date,
+  timezone: string,
+): boolean {
+  const start = dayEdge(window?.startDate, timezone, 'start')
+  const end = dayEdge(window?.endDate ?? window?.startDate, timezone, 'end')
   if (start === undefined || end === undefined) return false
   const at = now.getTime()
   return at >= start && at <= end
 }
 
 /** True while the call for papers is open. `c4p.endDate` alone means "until". */
-export function isC4pActive(c4p: EventTimingWindow | null | undefined, now: Date = new Date()): boolean {
-  return isWindowActive(c4p, now)
+export function isC4pActive(
+  c4p: EventTimingWindow | null | undefined,
+  now: Date = new Date(),
+  timezone: string = DEFAULT_TIMEZONE,
+): boolean {
+  return isWindowActive(c4p, now, timezone)
 }
 
 /**
@@ -160,8 +241,9 @@ export function getTicketStatus(event: EventTiming, now: Date = new Date()): Tic
   // A priced event with no ticket block still tells us nothing about the window.
   if (!tickets) return priceFrom === undefined ? 'none' : 'tbd'
 
-  const start = parseEventDate(tickets?.startDate)?.getTime()
-  const end = parseEventDate(tickets?.endDate)?.getTime()
+  const timezone = event.timezone ?? DEFAULT_TIMEZONE
+  const start = dayEdge(tickets?.startDate, timezone, 'start')
+  const end = dayEdge(tickets?.endDate, timezone, 'end')
   const at = now.getTime()
 
   if (start !== undefined && at < start) return 'upcoming'
@@ -275,6 +357,33 @@ export function formatDateRange(
     return `${from.day} de ${from.month} a ${to.day} de ${to.month} de ${from.year}`
   }
   return `${from.day} de ${from.month} de ${from.year} a ${to.day} de ${to.month} de ${to.year}`
+}
+
+/**
+ * `Hoje`, `Amanhã`, `Em 3 dias`, `Acontecendo agora`, `Já aconteceu`.
+ *
+ * Counted in calendar days in the event's own zone, not in 24-hour slices: at
+ * 00:30, an event at 18:00 tomorrow is "amanhã", while dividing milliseconds
+ * would call it two days away. The same clock that decides the listing decides
+ * this label, so a page that has been open since yesterday corrects itself.
+ */
+export function formatRelativeLabel(event: EventTiming, now: Date = new Date()): string {
+  const start = event.startDate
+  if (!start || !parseEventDate(start)) return ''
+
+  const timezone = event.timezone ?? DEFAULT_TIMEZONE
+  const end = endOf(event)
+  if (end === undefined) return ''
+  if (now.getTime() > end) return 'Já aconteceu'
+
+  const startDay = dayNumber(start, timezone)
+  if (startDay === undefined) return ''
+  const days = startDay - instantDayNumber(now.getTime(), timezone)
+
+  if (days === 0) return 'Hoje'
+  if (days === 1) return 'Amanhã'
+  if (days > 1) return `Em ${days} dias`
+  return 'Acontecendo agora'
 }
 
 /** `Junho de 2025` — the sticky month header of a grouped collection. */
