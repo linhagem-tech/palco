@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url'
 
 import { agendatechAdapter } from './adapters/agendatech'
 import { cncfAdapter } from './adapters/cncf'
+import { deveventsAdapter } from './adapters/devevents'
 import { devopsdaysAdapter } from './adapters/devopsdays'
 import { divulgaAdapter } from './adapters/divulga'
 import { lumaAdapter } from './adapters/luma'
@@ -35,6 +36,7 @@ import type { AdapterWarning, CandidateEvent, SourceAdapter } from './types'
 
 export const ADAPTERS: readonly SourceAdapter[] = [
   devopsdaysAdapter as SourceAdapter,
+  deveventsAdapter as SourceAdapter,
   lumaAdapter as SourceAdapter,
   cncfAdapter as SourceAdapter,
   sessionizeAdapter as SourceAdapter,
