@@ -155,7 +155,7 @@ export function shortCode(name: string, startDate?: string | null): string {
 
 /** The CFP tag, worded exactly like `EventBadge` (`CFP aberto até 09/12/2026`). */
 export function cfpTag(event: EventTiming, now: Date): string | null {
-  if (!isC4pActive(event.c4p, now)) return null
+  if (!isC4pActive(event.c4p, now, event.timezone ?? DEFAULT_TIMEZONE)) return null
   const deadline = formatNumericDate(event.c4p?.endDate, event.timezone ?? DEFAULT_TIMEZONE)
   return deadline ? `CFP aberto até ${deadline}` : 'CFP aberto'
 }

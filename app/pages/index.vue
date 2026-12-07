@@ -125,7 +125,7 @@ const stats = computed(() => {
   const upcoming = (events.value ?? []).filter(event => !isEventPast(event, now.value))
   const dated = upcoming.filter(event => !isEventTbd(event))
   const cities = new Set(dated.map(event => event.city).filter(Boolean))
-  const cfp = dated.filter(event => isC4pActive(event.c4p, now.value))
+  const cfp = dated.filter(event => isC4pActive(event.c4p, now.value, event.timezone ?? undefined))
 
   return {
     upcoming: dated.length,

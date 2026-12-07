@@ -62,3 +62,9 @@ daily schedule, so no static artefact is ever more than a day behind.
   tomorrow, not "in two days" by millisecond division.
 - The calendar page's "today" is the reader's UTC day, not their local day; that
   is a separate defect, recorded as debt, not fixed here.
+- GitHub disables a scheduled workflow after 60 days without repository
+  activity. The daily rebuild is therefore a cap that assumes the repository is
+  alive; if a quarter passes with no commit, the cap is gone and nothing warns.
+- The day boundary samples the zone offset at noon of that day. A zone with a
+  DST transition inside the same day is an hour off at the edge; no Brazilian
+  zone has one, and the schema allows any IANA name.
