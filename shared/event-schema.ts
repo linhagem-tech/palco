@@ -50,7 +50,11 @@ export type EventStatus = (typeof EVENT_STATUSES)[number]
 export const EVENT_FORMATS = ['in-person', 'online', 'hybrid'] as const
 export type EventFormat = (typeof EVENT_FORMATS)[number]
 
+export const EVENT_KINDS = ['conference', 'meetup', 'hackathon'] as const
+export type EventKind = (typeof EVENT_KINDS)[number]
+
 export const eventStatusSchema = z.enum(EVENT_STATUSES)
+export const eventKindSchema = z.enum(EVENT_KINDS).optional()
 export const eventFormatSchema = z.enum(EVENT_FORMATS)
 export const eventCategorySchema = z.enum(
   CANONICAL_CATEGORIES as unknown as [string, ...string[]],
@@ -128,6 +132,8 @@ export const eventFrontmatterBaseSchema = z.object({
     .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'use a lowercase, dash-separated slug')
     .optional(),
   status: eventStatusSchema.default('confirmed'),
+  /** Conference, meetup or hackathon. Derived when absent; see shared/event-kind.ts. */
+  kind: eventKindSchema,
   startDate: isoDateSchema.nullable().optional(),
   endDate: isoDateSchema.nullable().optional(),
   timezone: z.string().min(1).default('America/Sao_Paulo'),

@@ -16,6 +16,7 @@ import { dirname, join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parse as parseYaml } from 'yaml'
 
+import { deriveEventKind, kindConflictsWithSignals, type EventKind } from '../shared/event-kind'
 import { eventFrontmatterStrictSchema } from '../shared/event-schema'
 import { CANONICAL_CATEGORIES, normalizeCategory } from '../shared/taxonomy'
 import { createNameStats, looksLikeSameEdition } from './duplicate-signals'
@@ -394,6 +395,39 @@ export function validateEventFiles(options: ValidateOptions = {}): ValidateRepor
           name: typeof data.name === 'string' ? data.name : '',
           links: data.links as { url?: string }[] | undefined,
         })
+      }
+    }
+
+    // The shape of the event decides which calendar it lands on, so a missing
+    // or contradicted `kind` is a curation problem, not a formatting one.
+    {
+      const derived = deriveEventKind({
+        name: typeof data.name === 'string' ? data.name : '',
+        startDate: startDate ?? null,
+        endDate: typeof data.endDate === 'string' ? data.endDate : null,
+        format: data.format as never,
+        c4p: data.c4p as never,
+        sources: data.sources as never,
+        links: data.links as never,
+      })
+      const written = typeof data.kind === 'string' ? data.kind.trim() : ''
+      if (!written) {
+        report.warnings.push({
+          file,
+          field: 'kind',
+          message: `sem kind; os sinais apontam ${derived.kind} (${derived.reason})`,
+        })
+      }
+      else {
+        const conflict = kindConflictsWithSignals(written as EventKind, {
+          name: typeof data.name === 'string' ? data.name : '',
+          startDate: startDate ?? null,
+          endDate: typeof data.endDate === 'string' ? data.endDate : null,
+          c4p: data.c4p as never,
+        })
+        if (conflict) {
+          report.warnings.push({ file, field: 'kind', message: conflict })
+        }
       }
     }
 
