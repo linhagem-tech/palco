@@ -2,6 +2,7 @@
 name: Agile Trends (2024)
 slug: agile-trends-2024
 status: confirmed
+kind: conference
 startDate: "2024-03-04"
 endDate: "2024-03-07"
 timezone: America/Sao_Paulo

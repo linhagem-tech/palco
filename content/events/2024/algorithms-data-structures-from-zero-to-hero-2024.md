@@ -2,6 +2,7 @@
 name: Algorithms & Data Structures - From Zero to Hero (2024)
 slug: algorithms-data-structures-from-zero-to-hero-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-03"
 endDate: "2024-05-10"
 timezone: America/Sao_Paulo

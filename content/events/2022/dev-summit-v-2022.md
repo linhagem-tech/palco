@@ -2,6 +2,7 @@
 name: Dev Summit V (2022)
 slug: dev-summit-v-2022
 status: confirmed
+kind: conference
 startDate: "2022-12-05"
 endDate: "2022-12-07"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: IA no Downstream - Como lideranças podem gerar mais velocidade e qualidade (2025)
 slug: ia-no-downstream-como-liderancas-podem-gerar-mais-velocidade-e-qualidade-2025
 status: confirmed
+kind: meetup
 startDate: "2025-11-19"
 endDate: null
 timezone: America/Sao_Paulo

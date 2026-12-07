@@ -2,6 +2,7 @@
 name: "EBAC TALKS: Da tecnologia ao comportamento: tendências e inovações para 2025"
 slug: ebac-talks-da-tecnologia-ao-comportamento-tendencias-e-inovacoes-para-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-20"
 endDate: null
 timezone: America/Sao_Paulo

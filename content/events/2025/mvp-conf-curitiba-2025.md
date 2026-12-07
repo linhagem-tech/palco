@@ -2,6 +2,7 @@
 name: MVP CONF - Curitiba (2025)
 slug: mvp-conf-curitiba-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-27"
 endDate: null
 timezone: America/Sao_Paulo

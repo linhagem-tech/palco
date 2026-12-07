@@ -2,6 +2,7 @@
 name: "Python: Pylestras de Abril das Pyladies + Grupy @ Núcleo de Tecnologia do MTST (2025)"
 slug: python-pylestras-de-abril-das-pyladies-grupy-nucleo-de-tecnologia-do-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-10"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Kickoff 2026 – Google, Docker & HashiCorp Stack
 slug: kickoff-2026-google-docker-hashicorp-stack-2026
 status: confirmed
+kind: conference
 startDate: "2026-02-24T19:00:00-03:00"
 endDate: "2026-02-24T21:00:00-03:00"
 timezone: America/Sao_Paulo

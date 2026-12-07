@@ -2,6 +2,7 @@
 name: "Observability Day: São Paulo (2024)"
 slug: observability-day-sao-paulo-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-21"
 endDate: null
 timezone: America/Sao_Paulo

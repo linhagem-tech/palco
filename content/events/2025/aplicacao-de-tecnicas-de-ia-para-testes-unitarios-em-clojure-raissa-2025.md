@@ -2,6 +2,7 @@
 name: Aplicação de Técnicas de IA para Testes Unitários em Clojure - Raíssa Barreira
 slug: aplicacao-de-tecnicas-de-ia-para-testes-unitarios-em-clojure-raissa-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-26T23:00:00+00:00"
 endDate: "2025-06-27T00:30:00+00:00"
 timezone: America/Sao_Paulo

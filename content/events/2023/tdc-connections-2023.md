@@ -2,6 +2,7 @@
 name: TDC Connections (2023)
 slug: tdc-connections-2023
 status: confirmed
+kind: conference
 startDate: "2023-03-22"
 endDate: "2023-03-24"
 timezone: America/Sao_Paulo

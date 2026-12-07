@@ -2,6 +2,7 @@
 name: Google Cloud Summit Brasil 2025
 slug: google-cloud-summit-brasil-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-10"
 endDate: null
 timezone: America/Sao_Paulo

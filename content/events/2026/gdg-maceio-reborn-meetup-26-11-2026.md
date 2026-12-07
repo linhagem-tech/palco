@@ -2,6 +2,7 @@
 name: GDG Maceió Reborn - Meetup 26/11/2026
 slug: gdg-maceio-reborn-meetup-26-11-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-26T19:00:00-03:00"
 endDate: "2026-11-26T21:30:00-03:00"
 timezone: America/Maceio

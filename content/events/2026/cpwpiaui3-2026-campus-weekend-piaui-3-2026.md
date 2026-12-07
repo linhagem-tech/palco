@@ -2,6 +2,7 @@
 name: CPWPiauí3 2026 – Campus Weekend Piauí 3
 slug: cpwpiaui3-2026-campus-weekend-piaui-3-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-21"
 endDate: "2026-11-22"
 timezone: America/Sao_Paulo

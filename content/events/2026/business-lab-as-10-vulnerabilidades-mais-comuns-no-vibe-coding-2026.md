@@ -2,6 +2,7 @@
 name: Business [Lab] | As 10 vulnerabilidades mais comuns no vibe coding (2026)
 slug: business-lab-as-10-vulnerabilidades-mais-comuns-no-vibe-coding-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-04"
 endDate: null
 timezone: America/Sao_Paulo

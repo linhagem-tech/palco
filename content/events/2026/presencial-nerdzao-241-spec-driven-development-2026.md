@@ -2,6 +2,7 @@
 name: "[PRESENCIAL] Nerdzão #241 - Spec Driven Development"
 slug: presencial-nerdzao-241-spec-driven-development-2026
 status: confirmed
+kind: conference
 startDate: "2026-02-26T22:00:00+00:00"
 endDate: "2026-02-27T00:00:00+00:00"
 timezone: America/Sao_Paulo

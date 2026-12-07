@@ -2,6 +2,7 @@
 name: Dados, o começo delas [Mulheres em Dados + Thoughtworks] (2025)
 slug: dados-o-comeco-delas-mulheres-em-dados-thoughtworks-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-24"
 endDate: null
 timezone: America/Sao_Paulo

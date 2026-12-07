@@ -2,6 +2,7 @@
 name: Cyber Security Summit 2024 Brasil
 slug: cyber-security-summit-2024-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-28"
 endDate: "2024-10-29"
 timezone: America/Sao_Paulo

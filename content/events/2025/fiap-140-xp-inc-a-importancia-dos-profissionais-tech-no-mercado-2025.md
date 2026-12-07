@@ -2,6 +2,7 @@
 name: "FIAP #140 - XP Inc: a importância dos profissionais tech no mercado financeiro (2025)"
 slug: fiap-140-xp-inc-a-importancia-dos-profissionais-tech-no-mercado-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-27"
 endDate: null
 timezone: America/Sao_Paulo

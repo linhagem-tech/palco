@@ -2,6 +2,7 @@
 name: São Paulo Innovation Week (2026)
 slug: sao-paulo-innovation-week-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-13"
 endDate: "2026-05-15"
 timezone: America/Sao_Paulo

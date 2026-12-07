@@ -2,6 +2,7 @@
 name: Pré Carnaval SouJava Campinas + Bosch! (2025)
 slug: pre-carnaval-soujava-campinas-bosch-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-26"
 endDate: null
 timezone: America/Sao_Paulo

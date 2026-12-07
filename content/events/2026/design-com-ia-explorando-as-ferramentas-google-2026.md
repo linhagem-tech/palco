@@ -2,6 +2,7 @@
 name: "Design com IA: Explorando as ferramentas google"
 slug: design-com-ia-explorando-as-ferramentas-google-2026
 status: confirmed
+kind: meetup
 startDate: "2026-10-26T19:00:00-03:00"
 endDate: "2026-10-26T20:00:00-03:00"
 timezone: America/Sao_Paulo

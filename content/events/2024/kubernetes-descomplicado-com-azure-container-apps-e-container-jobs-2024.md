@@ -2,6 +2,7 @@
 name: Kubernetes descomplicado com Azure Container Apps e Container Jobs (2024)
 slug: kubernetes-descomplicado-com-azure-container-apps-e-container-jobs-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-05"
 endDate: null
 timezone: America/Sao_Paulo

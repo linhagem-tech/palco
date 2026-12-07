@@ -2,6 +2,7 @@
 name: Microsoft Build //localhost:Curitiba (2026)
 slug: microsoft-build-localhost-curitiba-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-20"
 endDate: null
 timezone: America/Sao_Paulo

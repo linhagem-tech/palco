@@ -2,6 +2,7 @@
 name: The Developer's Weekend (2022)
 slug: the-developer-s-weekend-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-04"
 endDate: "2022-11-05"
 timezone: America/Sao_Paulo

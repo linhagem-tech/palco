@@ -2,6 +2,7 @@
 name: Caravana BWAI GDG.REC - Hands-on com Google Cloud
 slug: caravana-bwai-gdg-rec-hands-on-com-google-cloud-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-11T08:00:00-03:00"
 endDate: "2026-06-11T22:00:00-03:00"
 timezone: America/Sao_Paulo

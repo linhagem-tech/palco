@@ -2,6 +2,7 @@
 name: "[Front @ Uber] Simulando a entrevista de Depth in Specialization de front-end (2025)"
 slug: front-uber-simulando-a-entrevista-de-depth-in-specialization-de-front-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-04"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Toledo (2025)"
 slug: devpr-na-estrada-toledo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-12"
 endDate: null
 timezone: America/Sao_Paulo

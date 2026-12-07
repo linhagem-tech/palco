@@ -2,6 +2,7 @@
 name: "XVIII Congresso Brasileiro de Software: Teoria e Prática (CBSoft 2027)"
 slug: xviii-congresso-brasileiro-de-software-teoria-e-pratica-cbsoft-2027
 status: confirmed
+kind: conference
 startDate: "2027-09-27"
 endDate: "2027-10-01"
 timezone: America/Sao_Paulo

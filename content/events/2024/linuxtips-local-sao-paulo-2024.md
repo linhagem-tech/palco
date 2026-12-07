@@ -2,6 +2,7 @@
 name: LINUXtips.local - São Paulo (2024)
 slug: linuxtips-local-sao-paulo-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-14"
 endDate: null
 timezone: America/Sao_Paulo

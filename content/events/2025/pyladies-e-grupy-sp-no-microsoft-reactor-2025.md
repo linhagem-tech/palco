@@ -2,6 +2,7 @@
 name: Pyladies e Grupy-SP no Microsoft Reactor (2025)
 slug: pyladies-e-grupy-sp-no-microsoft-reactor-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-06"
 endDate: null
 timezone: America/Sao_Paulo

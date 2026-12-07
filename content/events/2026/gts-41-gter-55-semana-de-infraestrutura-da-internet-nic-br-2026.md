@@ -2,6 +2,7 @@
 name: GTS 41 / GTER 55 — Semana de Infraestrutura da Internet (NIC.br)
 slug: gts-41-gter-55-semana-de-infraestrutura-da-internet-nic-br-2026
 status: tbd
+kind: conference
 startDate: "2026-12-07"
 endDate: "2026-12-08"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Mulher Tech Sim Senhor - 9º Edição (2024)
 slug: mulher-tech-sim-senhor-9-edicao-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-02"
 endDate: null
 timezone: America/Sao_Paulo

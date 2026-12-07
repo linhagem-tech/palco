@@ -2,6 +2,7 @@
 name: "Encontro de Mulheres na Tecnologia: Edição Sul (2025)"
 slug: encontro-de-mulheres-na-tecnologia-edicao-sul-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-10"
 endDate: null
 timezone: America/Sao_Paulo

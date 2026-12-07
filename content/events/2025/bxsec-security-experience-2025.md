@@ -2,6 +2,7 @@
 name: Bxsec Security Experience (2025)
 slug: bxsec-security-experience-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-23"
 endDate: null
 timezone: America/Sao_Paulo

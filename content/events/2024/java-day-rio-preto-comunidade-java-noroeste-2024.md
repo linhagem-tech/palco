@@ -2,6 +2,7 @@
 name: Java Day Rio Preto - Comunidade Java Noroeste (2024)
 slug: java-day-rio-preto-comunidade-java-noroeste-2024
 status: confirmed
+kind: meetup
 startDate: "2024-08-31"
 endDate: null
 timezone: America/Sao_Paulo

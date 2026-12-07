@@ -2,6 +2,7 @@
 name: PHPeste 2026
 slug: phpeste-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-15"
 endDate: "2026-10-17"
 timezone: America/Sao_Paulo

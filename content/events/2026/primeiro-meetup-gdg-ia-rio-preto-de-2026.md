@@ -2,6 +2,7 @@
 name: Primeiro Meetup GDG + IA Rio Preto de 2026
 slug: primeiro-meetup-gdg-ia-rio-preto-de-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-31T09:00:00-03:00"
 endDate: "2026-01-31T12:00:00-03:00"
 timezone: America/Sao_Paulo

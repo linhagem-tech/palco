@@ -2,6 +2,7 @@
 name: Dominando o Antigravity e as ferramentas de banco de dados e deploy
 slug: dominando-o-antigravity-e-as-ferramentas-de-banco-de-dados-e-deploy-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-07T08:00:46-04:00"
 endDate: "2026-05-07T17:00:00-04:00"
 timezone: America/Porto_Velho

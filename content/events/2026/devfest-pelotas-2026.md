@@ -2,6 +2,7 @@
 name: DevFest Pelotas 2026
 slug: devfest-pelotas-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-07T08:30:00-03:00"
 endDate: "2026-11-07T18:30:00-03:00"
 timezone: America/Sao_Paulo

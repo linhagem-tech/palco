@@ -2,6 +2,7 @@
 name: II Simpósio Brasileiro de Computação na Educação Básica (SBC-EB 2025)
 slug: ii-simposio-brasileiro-de-computacao-na-educacao-basica-sbc-eb-2025
 status: confirmed
+kind: conference
 startDate: "2025-04-09"
 endDate: "2025-04-11"
 timezone: America/Sao_Paulo

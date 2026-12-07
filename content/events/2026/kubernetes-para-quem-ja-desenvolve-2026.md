@@ -2,6 +2,7 @@
 name: Kubernetes para quem já desenvolve
 slug: kubernetes-para-quem-ja-desenvolve-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-11T19:00:00-03:00"
 endDate: "2026-09-11T22:30:00-03:00"
 timezone: America/Sao_Paulo

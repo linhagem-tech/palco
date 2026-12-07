@@ -2,6 +2,7 @@
 name: Mind The Sec (2025)
 slug: mind-the-sec-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-16"
 endDate: "2025-09-18"
 timezone: America/Sao_Paulo

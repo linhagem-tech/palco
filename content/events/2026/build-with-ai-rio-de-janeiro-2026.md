@@ -2,6 +2,7 @@
 name: Build with AI Rio de Janeiro 2026
 slug: build-with-ai-rio-de-janeiro-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-23T08:00:37-03:00"
 endDate: "2026-05-23T12:30:00-03:00"
 timezone: America/Sao_Paulo

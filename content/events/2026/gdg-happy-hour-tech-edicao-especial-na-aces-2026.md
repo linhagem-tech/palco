@@ -2,6 +2,7 @@
 name: GDG Happy Hour Tech — edição especial na ACES
 slug: gdg-happy-hour-tech-edicao-especial-na-aces-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-16T19:00:00-04:00"
 endDate: "2026-09-16T20:30:00-04:00"
 timezone: America/Cuiaba

@@ -2,6 +2,7 @@
 name: Tudo que Preciso para Iniciar com Kubernetes e AKS (2024)
 slug: tudo-que-preciso-para-iniciar-com-kubernetes-e-aks-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-12"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Meetup: Organizando o código com Package by component + C4 + Structurizr (2026)"
 slug: meetup-organizando-o-codigo-com-package-by-component-c4-structurizr-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-26"
 endDate: null
 timezone: America/Sao_Paulo

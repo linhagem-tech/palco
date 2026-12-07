@@ -2,6 +2,7 @@
 name: DevOpsDays São Paulo (2025)
 slug: devopsdays-sao-paulo-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-22"
 endDate: null
 timezone: America/Sao_Paulo

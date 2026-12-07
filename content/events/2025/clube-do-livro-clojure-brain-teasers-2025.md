@@ -2,6 +2,7 @@
 name: Clube do Livro (Clojure Brain Teasers)
 slug: clube-do-livro-clojure-brain-teasers-2025
 status: confirmed
+kind: meetup
 startDate: "2025-07-01T12:00:00+00:00"
 endDate: "2025-07-01T13:00:00+00:00"
 timezone: America/Sao_Paulo

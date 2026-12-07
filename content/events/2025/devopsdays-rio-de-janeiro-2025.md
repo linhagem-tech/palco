@@ -2,6 +2,7 @@
 name: DevopsDays Rio de Janeiro (2025)
 slug: devopsdays-rio-de-janeiro-2025
 status: confirmed
+kind: conference
 startDate: "2025-08-16"
 endDate: null
 timezone: America/Sao_Paulo

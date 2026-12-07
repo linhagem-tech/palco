@@ -2,6 +2,7 @@
 name: 1ª Edição do Meetup {Código e Pizza}
 slug: 1-edicao-do-meetup-codigo-e-pizza-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-31T18:30:46-03:00"
 endDate: "2026-10-31T21:00:46-03:00"
 timezone: America/Fortaleza

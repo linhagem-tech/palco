@@ -2,6 +2,7 @@
 name: Data World Xperience 2025 - Explore o futuro dos dados além da IA
 slug: data-world-xperience-2025-explore-o-futuro-dos-dados-alem-da-ia-2025
 status: confirmed
+kind: conference
 startDate: "2025-03-20"
 endDate: "2025-03-21"
 timezone: America/Sao_Paulo

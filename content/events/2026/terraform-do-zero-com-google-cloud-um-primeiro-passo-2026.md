@@ -2,6 +2,7 @@
 name: "Terraform do Zero com Google Cloud: Um Primeiro Passo"
 slug: terraform-do-zero-com-google-cloud-um-primeiro-passo-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-10T17:00:00-03:00"
 endDate: "2026-08-10T18:00:29-03:00"
 timezone: America/Sao_Paulo

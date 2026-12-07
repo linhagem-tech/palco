@@ -2,6 +2,7 @@
 name: "Flutter + Test: Como grandes empresas testam seus apps (2025)"
 slug: flutter-test-como-grandes-empresas-testam-seus-apps-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-27"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: DevFest Campinas 2026
 slug: devfest-campinas-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-28T08:00:00-03:00"
 endDate: "2026-11-28T18:00:00-03:00"
 timezone: America/Sao_Paulo

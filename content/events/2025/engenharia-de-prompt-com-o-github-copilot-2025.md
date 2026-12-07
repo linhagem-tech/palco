@@ -2,6 +2,7 @@
 name: Engenharia de prompt com o GitHub Copilot (2025)
 slug: engenharia-de-prompt-com-o-github-copilot-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-04"
 endDate: null
 timezone: America/Sao_Paulo

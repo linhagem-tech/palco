@@ -2,6 +2,7 @@
 name: São Paulo | Global AI Bootcamp 2025
 slug: sao-paulo-global-ai-bootcamp-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-14"
 endDate: null
 timezone: America/Sao_Paulo

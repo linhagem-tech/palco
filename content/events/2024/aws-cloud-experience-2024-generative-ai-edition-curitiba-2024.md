@@ -2,6 +2,7 @@
 name: AWS Cloud Experience 2024 Generative AI edition - Curitiba
 slug: aws-cloud-experience-2024-generative-ai-edition-curitiba-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-22"
 endDate: null
 timezone: America/Sao_Paulo

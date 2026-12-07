@@ -2,6 +2,7 @@
 name: GHC - GYN Hacker Conference (2026)
 slug: ghc-gyn-hacker-conference-2026
 status: confirmed
+kind: conference
 startDate: "2026-04-18"
 endDate: null
 timezone: America/Sao_Paulo

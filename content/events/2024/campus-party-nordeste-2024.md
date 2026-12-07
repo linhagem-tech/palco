@@ -2,6 +2,7 @@
 name: Campus Party Nordeste 2024
 slug: campus-party-nordeste-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-04"
 endDate: "2024-09-08"
 timezone: America/Sao_Paulo

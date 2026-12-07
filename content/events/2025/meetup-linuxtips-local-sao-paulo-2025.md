@@ -2,6 +2,7 @@
 name: Meetup LINUXtips.local São Paulo (2025)
 slug: meetup-linuxtips-local-sao-paulo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-31"
 endDate: null
 timezone: America/Sao_Paulo

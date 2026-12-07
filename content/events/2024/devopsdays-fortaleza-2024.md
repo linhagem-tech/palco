@@ -2,6 +2,7 @@
 name: DevOpsDays Fortaleza 2024
 slug: devopsdays-fortaleza-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-21"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Devs 40+ Conf (2023)
 slug: devs-40-conf-2023
 status: confirmed
+kind: conference
 startDate: "2023-10-28"
 endDate: null
 timezone: America/Sao_Paulo

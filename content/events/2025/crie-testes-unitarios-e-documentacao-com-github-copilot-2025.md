@@ -2,6 +2,7 @@
 name: Crie Testes Unitários e Documentação com GitHub Copilot (2025)
 slug: crie-testes-unitarios-e-documentacao-com-github-copilot-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-11"
 endDate: null
 timezone: America/Sao_Paulo

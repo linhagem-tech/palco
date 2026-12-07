@@ -2,6 +2,7 @@
 name: "DP-700: Data Warehousing no Microsoft Fabric (2025)"
 slug: dp-700-data-warehousing-no-microsoft-fabric-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-14"
 endDate: null
 timezone: America/Sao_Paulo

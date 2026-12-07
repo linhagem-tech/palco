@@ -2,6 +2,7 @@
 name: Bahia Tech Experience - BTX26 (2026)
 slug: bahia-tech-experience-btx26-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-05"
 endDate: "2026-12-07"
 timezone: America/Sao_Paulo

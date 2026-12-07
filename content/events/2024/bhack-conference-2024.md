@@ -2,6 +2,7 @@
 name: BHack Conference 2024
 slug: bhack-conference-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-01"
 endDate: null
 timezone: America/Sao_Paulo

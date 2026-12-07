@@ -2,6 +2,7 @@
 name: CPWeekendPiauí | Campus Weekend Piauí 2024
 slug: cpweekendpiaui-campus-weekend-piaui-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-29"
 endDate: "2024-05-31"
 timezone: America/Sao_Paulo

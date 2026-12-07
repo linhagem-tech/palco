@@ -2,6 +2,7 @@
 name: "FIAP Meetup #135 - Da IA generativa aos agentes na Google Cloud (2025)"
 slug: fiap-meetup-135-da-ia-generativa-aos-agentes-na-google-cloud-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-05"
 endDate: null
 timezone: America/Sao_Paulo

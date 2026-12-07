@@ -2,6 +2,7 @@
 name: Semana Carreira Tech FIAP + Alura (2025)
 slug: semana-carreira-tech-fiap-alura-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-09"
 endDate: "2025-06-13"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "JSSP #22 - JS Possibilities (2024)"
 slug: jssp-22-js-possibilities-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-20"
 endDate: null
 timezone: America/Sao_Paulo

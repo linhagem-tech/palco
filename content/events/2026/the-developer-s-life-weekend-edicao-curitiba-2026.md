@@ -2,6 +2,7 @@
 name: The Developer's Life Weekend - Edição Curitiba
 slug: the-developer-s-life-weekend-edicao-curitiba-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-13T17:14:35-03:00"
 endDate: "2026-03-14T18:14:35-03:00"
 timezone: America/Sao_Paulo

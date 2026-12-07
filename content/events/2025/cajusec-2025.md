@@ -2,6 +2,7 @@
 name: CajuSec (2025)
 slug: cajusec-2025
 status: confirmed
+kind: meetup
 startDate: "2025-07-19"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Python Nordeste 2024
 slug: python-nordeste-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-09"
 endDate: "2024-08-11"
 timezone: America/Sao_Paulo

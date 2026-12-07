@@ -2,6 +2,7 @@
 name: Potências Negras Tec (2022)
 slug: potencias-negras-tec-2022
 status: confirmed
+kind: meetup
 startDate: "2022-11-05"
 endDate: null
 timezone: America/Sao_Paulo

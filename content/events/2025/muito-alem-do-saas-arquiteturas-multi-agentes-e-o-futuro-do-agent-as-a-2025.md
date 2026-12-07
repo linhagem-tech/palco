@@ -2,6 +2,7 @@
 name: "Muito Além do SaaS: Arquiteturas Multi-Agentes e o Futuro do Agent-as-a-Service (2025)"
 slug: muito-alem-do-saas-arquiteturas-multi-agentes-e-o-futuro-do-agent-as-a-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-10"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: AWS Community Day 2025
 slug: aws-community-day-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-27"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "DP-700: Administração e governança do Microsoft Fabric (2025)"
 slug: dp-700-administracao-e-governanca-do-microsoft-fabric-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-16"
 endDate: null
 timezone: America/Sao_Paulo

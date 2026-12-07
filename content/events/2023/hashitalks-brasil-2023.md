@@ -2,6 +2,7 @@
 name: Hashitalks Brasil (2023)
 slug: hashitalks-brasil-2023
 status: confirmed
+kind: meetup
 startDate: "2023-07-15"
 endDate: null
 timezone: America/Sao_Paulo

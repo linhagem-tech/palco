@@ -2,6 +2,7 @@
 name: Conexão Game Jam - FATEC São Sebastião
 slug: conexao-game-jam-fatec-sao-sebastiao-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-09T10:00:00-03:00"
 endDate: "2026-10-17T19:00:00-03:00"
 timezone: America/Sao_Paulo

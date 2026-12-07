@@ -2,6 +2,7 @@
 name: "GDGirls talks #1 (GDG POA)"
 slug: gdgirls-talks-1-gdg-poa-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-02"
 endDate: null
 timezone: America/Sao_Paulo

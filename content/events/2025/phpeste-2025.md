@@ -2,6 +2,7 @@
 name: PHPeste 2025
 slug: phpeste-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-03"
 endDate: "2025-10-04"
 timezone: America/Sao_Paulo

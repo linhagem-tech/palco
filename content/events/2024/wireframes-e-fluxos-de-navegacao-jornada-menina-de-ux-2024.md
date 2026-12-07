@@ -2,6 +2,7 @@
 name: Wireframes e Fluxos de Navegação - Jornada Menina de UX (2024)
 slug: wireframes-e-fluxos-de-navegacao-jornada-menina-de-ux-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-18"
 endDate: null
 timezone: America/Sao_Paulo

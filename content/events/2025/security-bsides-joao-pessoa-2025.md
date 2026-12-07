@@ -2,6 +2,7 @@
 name: Security BSides João Pessoa 2025
 slug: security-bsides-joao-pessoa-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-21"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: ETH Latam São Paulo 2025
 slug: eth-latam-sao-paulo-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-08"
 endDate: "2025-11-09"
 timezone: America/Sao_Paulo

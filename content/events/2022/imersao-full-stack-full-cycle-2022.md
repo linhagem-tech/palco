@@ -2,6 +2,7 @@
 name: Imersão Full Stack & Full Cycle (2022)
 slug: imersao-full-stack-full-cycle-2022
 status: confirmed
+kind: conference
 startDate: "2022-10-17"
 endDate: "2022-10-24"
 timezone: America/Sao_Paulo

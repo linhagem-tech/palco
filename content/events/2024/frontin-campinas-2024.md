@@ -2,6 +2,7 @@
 name: Frontin Campinas 2024
 slug: frontin-campinas-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-22"
 endDate: null
 timezone: America/Sao_Paulo

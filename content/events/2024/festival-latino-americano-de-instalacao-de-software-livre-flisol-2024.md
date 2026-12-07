@@ -2,6 +2,7 @@
 name: Festival Latino-americano de Instalação de Software Livre (FLISoL)
 slug: festival-latino-americano-de-instalacao-de-software-livre-flisol-2024
 status: confirmed
+kind: conference
 startDate: "2024-04-27"
 endDate: null
 timezone: America/Sao_Paulo

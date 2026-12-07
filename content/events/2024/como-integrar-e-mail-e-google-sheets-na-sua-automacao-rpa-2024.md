@@ -2,6 +2,7 @@
 name: Como integrar e-mail e Google Sheets na sua automação RPA (2024)
 slug: como-integrar-e-mail-e-google-sheets-na-sua-automacao-rpa-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-04"
 endDate: null
 timezone: America/Sao_Paulo

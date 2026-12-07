@@ -2,6 +2,7 @@
 name: DevOpsDays Belo Horizonte 2026
 slug: devopsdays-belo-horizonte-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-26"
 endDate: "2026-09-26"
 timezone: America/Sao_Paulo

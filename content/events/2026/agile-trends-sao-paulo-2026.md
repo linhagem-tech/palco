@@ -2,6 +2,7 @@
 name: Agile Trends São Paulo (2026)
 slug: agile-trends-sao-paulo-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-01"
 endDate: null
 timezone: America/Sao_Paulo

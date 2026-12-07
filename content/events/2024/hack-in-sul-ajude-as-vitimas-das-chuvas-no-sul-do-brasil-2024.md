@@ -2,6 +2,7 @@
 name: "Hack in Sul: Ajude as Vítimas das Chuvas no Sul do Brasil! (2024)"
 slug: hack-in-sul-ajude-as-vitimas-das-chuvas-no-sul-do-brasil-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-08"
 endDate: null
 timezone: America/Sao_Paulo

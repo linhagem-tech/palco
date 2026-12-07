@@ -2,6 +2,7 @@
 name: Python Sul 2025 - Porto Alegre
 slug: python-sul-2025-porto-alegre-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-21"
 endDate: "2025-11-23"
 timezone: America/Sao_Paulo

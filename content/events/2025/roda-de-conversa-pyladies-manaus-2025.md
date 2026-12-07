@@ -2,6 +2,7 @@
 name: Roda de Conversa Pyladies Manaus (2025)
 slug: roda-de-conversa-pyladies-manaus-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-25"
 endDate: null
 timezone: America/Sao_Paulo

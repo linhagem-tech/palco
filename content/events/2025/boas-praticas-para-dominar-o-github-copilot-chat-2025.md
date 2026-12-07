@@ -2,6 +2,7 @@
 name: Boas práticas para dominar o GitHub Copilot Chat (2025)
 slug: boas-praticas-para-dominar-o-github-copilot-chat-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-24"
 endDate: null
 timezone: America/Sao_Paulo

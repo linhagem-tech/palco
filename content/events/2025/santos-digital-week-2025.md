@@ -2,6 +2,7 @@
 name: Santos Digital Week (2025)
 slug: santos-digital-week-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-13"
 endDate: "2025-11-14"
 timezone: America/Sao_Paulo

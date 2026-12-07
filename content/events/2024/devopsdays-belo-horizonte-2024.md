@@ -2,6 +2,7 @@
 name: DevOpsDays Belo Horizonte 2024
 slug: devopsdays-belo-horizonte-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-14"
 endDate: null
 timezone: America/Sao_Paulo

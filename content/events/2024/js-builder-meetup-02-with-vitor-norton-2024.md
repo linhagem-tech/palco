@@ -2,6 +2,7 @@
 name: "JS Builder meetup #02 with Vitor Norton"
 slug: js-builder-meetup-02-with-vitor-norton-2024
 status: confirmed
+kind: meetup
 startDate: "2024-07-03T21:00:00+00:00"
 endDate: "2024-07-03T22:00:00+00:00"
 timezone: America/Sao_Paulo

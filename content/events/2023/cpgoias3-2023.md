@@ -2,6 +2,7 @@
 name: CPGoiás3 2023
 slug: cpgoias3-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-07"
 endDate: "2023-06-11"
 timezone: America/Sao_Paulo

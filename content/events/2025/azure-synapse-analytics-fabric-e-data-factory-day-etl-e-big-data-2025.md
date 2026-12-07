@@ -2,6 +2,7 @@
 name: Azure Synapse Analytics, Fabric e Data Factory Day - ETL e BIG Data (2025)
 slug: azure-synapse-analytics-fabric-e-data-factory-day-etl-e-big-data-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-07"
 endDate: null
 timezone: America/Sao_Paulo

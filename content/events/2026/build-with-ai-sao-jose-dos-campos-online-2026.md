@@ -2,6 +2,7 @@
 name: Build with AI - São José dos Campos (ONLINE)
 slug: build-with-ai-sao-jose-dos-campos-online-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-06T09:00:00-03:00"
 endDate: "2026-06-06T17:00:00-03:00"
 timezone: America/Sao_Paulo

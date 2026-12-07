@@ -2,6 +2,7 @@
 name: Semana de Dados (2025)
 slug: semana-de-dados-2025
 status: confirmed
+kind: conference
 startDate: "2025-08-11"
 endDate: "2025-08-17"
 timezone: America/Sao_Paulo

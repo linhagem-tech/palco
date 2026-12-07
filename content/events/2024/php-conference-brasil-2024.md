@@ -2,6 +2,7 @@
 name: PHP Conference Brasil 2024
 slug: php-conference-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-03"
 endDate: "2024-12-07"
 timezone: America/Sao_Paulo

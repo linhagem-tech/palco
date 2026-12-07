@@ -2,6 +2,7 @@
 name: Data Literacy Talks Summit 2027
 slug: data-literacy-talks-summit-2027
 status: confirmed
+kind: conference
 startDate: "2027-09-22T14:00:00-03:00"
 endDate: "2027-09-22T21:00:00-03:00"
 timezone: America/Sao_Paulo

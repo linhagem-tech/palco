@@ -2,6 +2,7 @@
 name: Trends São Paulo 2027
 slug: trends-sao-paulo-2027
 status: tbd
+kind: conference
 startDate: "2027-05-04"
 endDate: null
 timezone: America/Sao_Paulo

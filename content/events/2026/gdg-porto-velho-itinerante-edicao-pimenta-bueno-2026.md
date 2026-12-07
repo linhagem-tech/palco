@@ -2,6 +2,7 @@
 name: GDG Porto Velho Itinerante - Edição Pimenta Bueno
 slug: gdg-porto-velho-itinerante-edicao-pimenta-bueno-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-11T09:00:08-04:00"
 endDate: "2026-04-11T12:00:00-04:00"
 timezone: America/Porto_Velho

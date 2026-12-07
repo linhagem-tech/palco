@@ -2,6 +2,7 @@
 name: You Sh0t the Sheriff 16 - YSTS 16 2024
 slug: you-sh0t-the-sheriff-16-ysts-16-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-20"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "NodeBR #74 - Redescobrindo o Open Source (2025)"
 slug: nodebr-74-redescobrindo-o-open-source-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-27"
 endDate: null
 timezone: America/Sao_Paulo

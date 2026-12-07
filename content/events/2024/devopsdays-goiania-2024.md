@@ -2,6 +2,7 @@
 name: DevOpsDays Goiânia 2024
 slug: devopsdays-goiania-2024
 status: confirmed
+kind: conference
 startDate: "2024-04-06"
 endDate: null
 timezone: America/Sao_Paulo

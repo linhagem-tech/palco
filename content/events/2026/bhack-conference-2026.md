@@ -2,6 +2,7 @@
 name: BHack Conference 2026
 slug: bhack-conference-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-28"
 endDate: "2026-11-29"
 timezone: America/Sao_Paulo

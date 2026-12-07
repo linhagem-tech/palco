@@ -2,6 +2,7 @@
 name: AI StartSe Festival 2026
 slug: ai-startse-festival-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-13"
 endDate: "2026-05-14"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Build With AI Colab Fatec Campinas
 slug: build-with-ai-colab-fatec-campinas-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-14T19:30:00-03:00"
 endDate: "2026-05-14T21:30:00-03:00"
 timezone: America/Sao_Paulo

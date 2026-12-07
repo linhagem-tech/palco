@@ -2,6 +2,7 @@
 name: "Clube do Livro R Ladies: Transformar - Vetores lógicos (2025)"
 slug: clube-do-livro-r-ladies-transformar-vetores-logicos-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-08"
 endDate: null
 timezone: America/Sao_Paulo

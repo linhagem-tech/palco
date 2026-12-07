@@ -2,6 +2,7 @@
 name: Build with AI Belo Horizonte –Online - Python
 slug: build-with-ai-belo-horizonte-online-python-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-23T19:00:00-03:00"
 endDate: "2026-04-23T22:00:00-03:00"
 timezone: America/Sao_Paulo

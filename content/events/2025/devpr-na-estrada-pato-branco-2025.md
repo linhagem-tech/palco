@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Pato Branco (2025)"
 slug: devpr-na-estrada-pato-branco-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-10"
 endDate: null
 timezone: America/Sao_Paulo

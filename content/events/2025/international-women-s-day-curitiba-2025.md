@@ -2,6 +2,7 @@
 name: International Women’s Day Curitiba 2025
 slug: international-women-s-day-curitiba-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-22"
 endDate: null
 timezone: America/Sao_Paulo

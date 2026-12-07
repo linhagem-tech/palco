@@ -2,6 +2,7 @@
 name: Confraria Web3 - São Paulo (2025)
 slug: confraria-web3-sao-paulo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-07"
 endDate: null
 timezone: America/Sao_Paulo

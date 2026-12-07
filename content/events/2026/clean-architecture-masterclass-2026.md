@@ -2,6 +2,7 @@
 name: Clean Architecture Masterclass
 slug: clean-architecture-masterclass-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-10"
 endDate: "2026-12-11"
 timezone: America/Sao_Paulo

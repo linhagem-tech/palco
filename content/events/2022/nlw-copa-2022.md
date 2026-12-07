@@ -2,6 +2,7 @@
 name: NLW - Copa (2022)
 slug: nlw-copa-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-01"
 endDate: "2022-11-04"
 timezone: America/Sao_Paulo

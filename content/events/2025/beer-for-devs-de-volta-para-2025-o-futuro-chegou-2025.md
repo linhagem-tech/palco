@@ -2,6 +2,7 @@
 name: "Beer for Devs - De volta para 2025: o futuro chegou!"
 slug: beer-for-devs-de-volta-para-2025-o-futuro-chegou-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-16"
 endDate: null
 timezone: America/Sao_Paulo

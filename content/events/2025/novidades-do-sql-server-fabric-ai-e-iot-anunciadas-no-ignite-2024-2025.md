@@ -2,6 +2,7 @@
 name: Novidades do SQL Server, Fabric, AI e IoT anunciadas no Ignite 2024
 slug: novidades-do-sql-server-fabric-ai-e-iot-anunciadas-no-ignite-2024-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-08"
 endDate: null
 timezone: America/Sao_Paulo

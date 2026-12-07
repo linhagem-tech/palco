@@ -2,6 +2,7 @@
 name: Começando com AWS - General Immersion Day (2026)
 slug: comecando-com-aws-general-immersion-day-2026
 status: confirmed
+kind: conference
 startDate: "2026-02-24"
 endDate: "2026-02-25"
 timezone: America/Sao_Paulo

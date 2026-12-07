@@ -2,6 +2,7 @@
 name: Microsoft Build Brasil (2023)
 slug: microsoft-build-brasil-2023
 status: confirmed
+kind: meetup
 startDate: "2023-06-22"
 endDate: null
 timezone: America/Sao_Paulo

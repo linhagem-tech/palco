@@ -2,6 +2,7 @@
 name: Esquenta Build With AI
 slug: esquenta-build-with-ai-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-09T10:00:00-03:00"
 endDate: "2026-05-09T16:00:00-03:00"
 timezone: America/Sao_Paulo

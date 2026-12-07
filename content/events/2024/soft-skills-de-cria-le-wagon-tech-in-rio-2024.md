@@ -2,6 +2,7 @@
 name: Soft Skills de Cria | Le Wagon & Tech In Rio (2024)
 slug: soft-skills-de-cria-le-wagon-tech-in-rio-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-08"
 endDate: null
 timezone: America/Sao_Paulo

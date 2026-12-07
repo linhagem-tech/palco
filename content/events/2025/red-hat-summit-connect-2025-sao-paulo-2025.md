@@ -2,6 +2,7 @@
 name: "Red Hat Summit: Connect 2025 São Paulo"
 slug: red-hat-summit-connect-2025-sao-paulo-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-21"
 endDate: null
 timezone: America/Sao_Paulo

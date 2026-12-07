@@ -2,6 +2,7 @@
 name: 13º Meetup Presencial - Front-End CE (2023)
 slug: 13-meetup-presencial-front-end-ce-2023
 status: confirmed
+kind: meetup
 startDate: "2023-08-26"
 endDate: null
 timezone: America/Sao_Paulo

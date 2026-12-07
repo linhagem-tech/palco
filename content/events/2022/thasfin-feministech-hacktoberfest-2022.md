@@ -2,6 +2,7 @@
 name: "Thasfin + Feministech #Hacktoberfest (2022)"
 slug: thasfin-feministech-hacktoberfest-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-19"
 endDate: null
 timezone: America/Sao_Paulo

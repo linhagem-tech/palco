@@ -2,6 +2,7 @@
 name: GO!RN + DevFest Natal 2026
 slug: go-rn-devfest-natal-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-18"
 endDate: "2026-09-18"
 timezone: America/Sao_Paulo

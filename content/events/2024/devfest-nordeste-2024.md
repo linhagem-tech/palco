@@ -2,6 +2,7 @@
 name: DevFest Nordeste (2024)
 slug: devfest-nordeste-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-14"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: XXIV Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais (SBSEG 2024)
 slug: xxiv-simposio-brasileiro-de-seguranca-da-informacao-e-de-sistemas-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-16"
 endDate: "2024-09-19"
 timezone: America/Sao_Paulo

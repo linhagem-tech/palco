@@ -2,6 +2,7 @@
 name: GDG Natal — Meetup MAIO/2026
 slug: gdg-natal-meetup-maio-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-26T18:00:00-03:00"
 endDate: "2026-05-26T21:00:00-03:00"
 timezone: America/Fortaleza

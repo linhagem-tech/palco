@@ -2,6 +2,7 @@
 name: Qiskit Fall Fest 2025 - UFABC & IBM Quantum
 slug: qiskit-fall-fest-2025-ufabc-ibm-quantum-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-05"
 endDate: "2025-11-10"
 timezone: America/Sao_Paulo

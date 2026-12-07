@@ -2,6 +2,7 @@
 name: Hackathon CODA.CE (2026)
 slug: hackathon-coda-ce-2026
 status: confirmed
+kind: hackathon
 startDate: "2026-07-16"
 endDate: null
 timezone: America/Sao_Paulo

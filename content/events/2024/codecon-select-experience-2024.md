@@ -2,6 +2,7 @@
 name: Codecon Select Experience (2024)
 slug: codecon-select-experience-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-09"
 endDate: null
 timezone: America/Sao_Paulo

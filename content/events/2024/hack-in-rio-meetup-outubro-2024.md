@@ -2,6 +2,7 @@
 name: "Hack In Rio: Meetup Outubro"
 slug: hack-in-rio-meetup-outubro-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-23T22:00:00+00:00"
 endDate: "2024-10-24T01:00:00+00:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Explorando o Mundo da Cloud: Conceitos e Funcionamento"
 slug: explorando-o-mundo-da-cloud-conceitos-e-funcionamento-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-11T20:00:00-03:00"
 endDate: "2026-06-12T21:00:44-03:00"
 timezone: America/Sao_Paulo

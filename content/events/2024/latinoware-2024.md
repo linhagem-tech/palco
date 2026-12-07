@@ -2,6 +2,7 @@
 name: Latinoware 2024
 slug: latinoware-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-27"
 endDate: "2024-11-29"
 timezone: America/Sao_Paulo

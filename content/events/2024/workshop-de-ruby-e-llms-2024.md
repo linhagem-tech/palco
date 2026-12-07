@@ -2,6 +2,7 @@
 name: Workshop de Ruby e LLMs (2024)
 slug: workshop-de-ruby-e-llms-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-12"
 endDate: null
 timezone: America/Sao_Paulo

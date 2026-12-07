@@ -2,6 +2,7 @@
 name: "Uber Tech Latam: Ride to Code - Backend: Last Call (2025)"
 slug: uber-tech-latam-ride-to-code-backend-last-call-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-10"
 endDate: null
 timezone: America/Sao_Paulo

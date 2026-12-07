@@ -2,6 +2,7 @@
 name: DevOpsDays Campinas 2025
 slug: devopsdays-campinas-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-18"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: XIX Simpósio Brasileiro de Sistemas Colaborativos (SBSC 2024)
 slug: xix-simposio-brasileiro-de-sistemas-colaborativos-sbsc-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-01"
 endDate: "2024-05-03"
 timezone: America/Sao_Paulo

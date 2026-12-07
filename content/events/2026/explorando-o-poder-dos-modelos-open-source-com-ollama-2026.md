@@ -2,6 +2,7 @@
 name: Explorando o Poder dos Modelos Open Source com Ollama
 slug: explorando-o-poder-dos-modelos-open-source-com-ollama-2026
 status: confirmed
+kind: conference
 startDate: "2026-07-23T19:00:00-03:00"
 endDate: "2026-07-23T21:00:00-03:00"
 timezone: America/Sao_Paulo

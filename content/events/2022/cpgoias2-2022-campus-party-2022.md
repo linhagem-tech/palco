@@ -2,6 +2,7 @@
 name: CPGOIAS2 2022 – Campus Party
 slug: cpgoias2-2022-campus-party-2022
 status: confirmed
+kind: conference
 startDate: "2022-06-15"
 endDate: "2022-06-19"
 timezone: America/Sao_Paulo

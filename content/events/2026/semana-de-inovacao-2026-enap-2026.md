@@ -2,6 +2,7 @@
 name: Semana de Inovação 2026 (Enap)
 slug: semana-de-inovacao-2026-enap-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-10"
 endDate: "2026-11-12"
 timezone: America/Sao_Paulo

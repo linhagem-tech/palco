@@ -2,6 +2,7 @@
 name: DevOps Experience - 28 de Março de 2024
 slug: devops-experience-28-de-marco-de-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-28"
 endDate: null
 timezone: America/Sao_Paulo

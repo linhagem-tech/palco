@@ -2,6 +2,7 @@
 name: "Congresso Brasileiro de Software: Teoria e Prática (CBSoft)"
 slug: congresso-brasileiro-de-software-teoria-e-pratica-cbsoft-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-22"
 endDate: "2025-09-26"
 timezone: America/Sao_Paulo

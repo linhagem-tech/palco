@@ -2,6 +2,7 @@
 name: "FIAP Meetup #135 - Mulheres no mercado tech: trajetórias de inclusão e equidade (2025)"
 slug: fiap-meetup-135-mulheres-no-mercado-tech-trajetorias-de-inclusao-e-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-13"
 endDate: null
 timezone: America/Sao_Paulo

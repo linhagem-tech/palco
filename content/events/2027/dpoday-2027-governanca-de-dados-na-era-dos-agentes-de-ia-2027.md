@@ -2,6 +2,7 @@
 name: "DPOday 2027: Governança de Dados na Era dos Agentes de IA"
 slug: dpoday-2027-governanca-de-dados-na-era-dos-agentes-de-ia-2027
 status: confirmed
+kind: conference
 startDate: "2027-01-28T08:30:00-03:00"
 endDate: "2027-01-28T18:00:00-03:00"
 timezone: America/Sao_Paulo

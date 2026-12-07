@@ -2,6 +2,7 @@
 name: Colaboração e implantação com o GitHub Copilot (2025)
 slug: colaboracao-e-implantacao-com-o-github-copilot-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-13"
 endDate: null
 timezone: America/Sao_Paulo

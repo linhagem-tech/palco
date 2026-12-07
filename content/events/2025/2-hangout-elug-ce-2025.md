@@ -2,6 +2,7 @@
 name: 2º Hangout Elug CE
 slug: 2-hangout-elug-ce-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-02T21:30:00+00:00"
 endDate: "2025-10-02T23:00:00+00:00"
 timezone: America/Fortaleza

@@ -2,6 +2,7 @@
 name: Innovators Hive no Google Cloud Next (2022)
 slug: innovators-hive-no-google-cloud-next-2022
 status: confirmed
+kind: meetup
 startDate: "2022-11-25"
 endDate: null
 timezone: America/Sao_Paulo

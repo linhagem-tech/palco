@@ -2,6 +2,7 @@
 name: DevOpsDays Florianópolis (2024)
 slug: devopsdays-florianopolis-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-16"
 endDate: null
 timezone: America/Sao_Paulo

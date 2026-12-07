@@ -2,6 +2,7 @@
 name: Serving layer pra features de modelos de Machine Learning em tempo real
 slug: serving-layer-pra-features-de-modelos-de-machine-learning-em-tempo-real-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-20T19:30:59-03:00"
 endDate: "2026-08-20T21:00:59-03:00"
 timezone: America/Sao_Paulo

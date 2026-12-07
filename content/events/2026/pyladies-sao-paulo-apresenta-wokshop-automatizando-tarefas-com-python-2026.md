@@ -2,6 +2,7 @@
 name: "PyLadies São Paulo apresenta: Wokshop: Automatizando tarefas com Python (2026)"
 slug: pyladies-sao-paulo-apresenta-wokshop-automatizando-tarefas-com-python-2026
 status: confirmed
+kind: meetup
 startDate: "2026-12-05T10:00:00-03:00"
 endDate: "2026-12-05T16:00:00-03:00"
 timezone: America/Sao_Paulo

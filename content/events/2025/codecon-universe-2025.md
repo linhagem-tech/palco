@@ -2,6 +2,7 @@
 name: Codecon Universe (2025)
 slug: codecon-universe-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-17"
 endDate: "2025-05-18"
 timezone: America/Sao_Paulo

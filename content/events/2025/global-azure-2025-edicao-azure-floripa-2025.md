@@ -2,6 +2,7 @@
 name: Global Azure 2025 – Edição Azure Floripa
 slug: global-azure-2025-edicao-azure-floripa-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-10"
 endDate: null
 timezone: America/Sao_Paulo

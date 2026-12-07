@@ -2,6 +2,7 @@
 name: "Google BwAI Agreste'26: Beyond the Frontiers of AI"
 slug: google-bwai-agreste-26-beyond-the-frontiers-of-ai-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-26T19:30:00-03:00"
 endDate: "2026-05-26T22:00:00-03:00"
 timezone: America/Fortaleza

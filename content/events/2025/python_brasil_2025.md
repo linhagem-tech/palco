@@ -4,6 +4,7 @@ startDate: "2025-10-21T09:00:00-03:00"
 endDate: "2025-10-27T18:00:00-03:00"
 format: in-person
 status: confirmed
+kind: conference
 city: São Paulo
 state: SP
 venue: null

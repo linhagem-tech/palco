@@ -2,6 +2,7 @@
 name: Gophercon LATAM 2026
 slug: gophercon-latam-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-02"
 endDate: "2026-09-04"
 timezone: America/Sao_Paulo

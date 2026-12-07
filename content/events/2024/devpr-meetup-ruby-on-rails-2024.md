@@ -2,6 +2,7 @@
 name: "DevPR: Meetup Ruby on Rails (2024)"
 slug: devpr-meetup-ruby-on-rails-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-10"
 endDate: null
 timezone: America/Sao_Paulo

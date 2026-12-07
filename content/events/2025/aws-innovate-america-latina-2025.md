@@ -2,6 +2,7 @@
 name: AWS Innovate América Latina (2025)
 slug: aws-innovate-america-latina-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-08"
 endDate: null
 timezone: America/Sao_Paulo

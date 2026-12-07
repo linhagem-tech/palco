@@ -2,6 +2,7 @@
 name: NullByte Conference 2025
 slug: nullbyte-conference-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-08"
 endDate: null
 timezone: America/Sao_Paulo

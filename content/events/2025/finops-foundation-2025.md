@@ -2,6 +2,7 @@
 name: FinOps Foundation (2025)
 slug: finops-foundation-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-12"
 endDate: null
 timezone: America/Sao_Paulo

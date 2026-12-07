@@ -2,6 +2,7 @@
 name: "Build with AI'26: A Era Agêntica com Gemini 🤖✨"
 slug: build-with-ai-26-a-era-agentica-com-gemini-2026
 status: confirmed
+kind: meetup
 startDate: "2026-07-01T12:30:00-03:00"
 endDate: "2026-07-07T17:00:00-03:00"
 timezone: America/Fortaleza

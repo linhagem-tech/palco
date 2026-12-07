@@ -2,6 +2,7 @@
 name: IA Generativa e Agents com Azure (2025)
 slug: ia-generativa-e-agents-com-azure-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-28"
 endDate: null
 timezone: America/Sao_Paulo

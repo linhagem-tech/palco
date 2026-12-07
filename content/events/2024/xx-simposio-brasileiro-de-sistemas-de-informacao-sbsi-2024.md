@@ -2,6 +2,7 @@
 name: XX Simpósio Brasileiro de Sistemas de Informação (SBSI 2024)
 slug: xx-simposio-brasileiro-de-sistemas-de-informacao-sbsi-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-20"
 endDate: "2024-05-23"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: CPGoiás5 - Campus Party Goiás 2025
 slug: cpgoias5-campus-party-goias-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-19"
 endDate: "2025-11-23"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: XLIII Simpósio Brasileiro de Banco de Dados (SBBD 2028)
 slug: xliii-simposio-brasileiro-de-banco-de-dados-sbbd-2028
 status: confirmed
+kind: conference
 startDate: "2028-10-16"
 endDate: "2028-10-19"
 timezone: America/Sao_Paulo

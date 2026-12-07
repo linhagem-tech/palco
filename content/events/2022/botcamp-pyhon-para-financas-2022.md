@@ -2,6 +2,7 @@
 name: BotCamp - Pyhon para finanças (2022)
 slug: botcamp-pyhon-para-financas-2022
 status: confirmed
+kind: conference
 startDate: "2022-10-17"
 endDate: "2022-10-19"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Trends Gov 2027
 slug: trends-gov-2027
 status: tbd
+kind: conference
 startDate: "2027-08-30"
 endDate: null
 timezone: America/Sao_Paulo

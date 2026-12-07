@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Maringá (2025)"
 slug: devpr-na-estrada-maringa-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-12"
 endDate: null
 timezone: America/Sao_Paulo

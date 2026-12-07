@@ -2,6 +2,7 @@
 name: Cloud Native Day - São Paulo 2025
 slug: cloud-native-day-sao-paulo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-25"
 endDate: null
 timezone: America/Sao_Paulo

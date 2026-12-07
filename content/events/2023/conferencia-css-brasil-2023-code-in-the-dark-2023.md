@@ -2,6 +2,7 @@
 name: Conferência CSS Brasil 2023 + Code In The Dark
 slug: conferencia-css-brasil-2023-code-in-the-dark-2023
 status: confirmed
+kind: conference
 startDate: "2023-01-21"
 endDate: null
 timezone: America/Sao_Paulo

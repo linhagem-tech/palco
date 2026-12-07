@@ -2,6 +2,7 @@
 name: 307 Temporary Security Conference 2026
 slug: 307-temporary-security-conference-2026
 status: tbd
+kind: conference
 startDate: "2026-12-05"
 endDate: "2026-12-06"
 timezone: America/Sao_Paulo

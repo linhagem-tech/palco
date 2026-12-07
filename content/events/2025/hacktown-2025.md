@@ -2,6 +2,7 @@
 name: HackTown (2025)
 slug: hacktown-2025
 status: confirmed
+kind: meetup
 startDate: "2025-07-31"
 endDate: null
 timezone: America/Sao_Paulo

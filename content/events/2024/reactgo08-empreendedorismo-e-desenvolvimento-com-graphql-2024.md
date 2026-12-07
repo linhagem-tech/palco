@@ -2,6 +2,7 @@
 name: "#ReactGO08​ - Empreendedorismo e Desenvolvimento com GraphQL"
 slug: reactgo08-empreendedorismo-e-desenvolvimento-com-graphql-2024
 status: confirmed
+kind: conference
 startDate: "2024-06-19T22:00:00+00:00"
 endDate: "2024-06-20T00:00:00+00:00"
 timezone: America/Sao_Paulo

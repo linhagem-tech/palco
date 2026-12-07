@@ -2,6 +2,7 @@
 name: FeminisTalk (2023)
 slug: feministalk-2023
 status: confirmed
+kind: meetup
 startDate: "2023-03-11"
 endDate: null
 timezone: America/Sao_Paulo

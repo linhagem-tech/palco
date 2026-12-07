@@ -2,6 +2,7 @@
 name: DCD>Connect | São Paulo (2024)
 slug: dcd-connect-sao-paulo-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-05"
 endDate: "2024-11-06"
 timezone: America/Sao_Paulo

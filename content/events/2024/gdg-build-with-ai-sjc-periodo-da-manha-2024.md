@@ -2,6 +2,7 @@
 name: GDG Build with AI SJC - Período da manhã (2024)
 slug: gdg-build-with-ai-sjc-periodo-da-manha-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-11"
 endDate: null
 timezone: America/Sao_Paulo

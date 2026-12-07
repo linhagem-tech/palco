@@ -2,6 +2,7 @@
 name: "Profissões do Futuro: Conectando Comunidades Tech"
 slug: profissoes-do-futuro-conectando-comunidades-tech-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-26T08:00:00-03:00"
 endDate: "2026-08-26T15:00:00-03:00"
 timezone: America/Bahia

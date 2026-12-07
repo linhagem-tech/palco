@@ -2,6 +2,7 @@
 name: Security Leaders Recife 2025
 slug: security-leaders-recife-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-13"
 endDate: null
 timezone: America/Sao_Paulo

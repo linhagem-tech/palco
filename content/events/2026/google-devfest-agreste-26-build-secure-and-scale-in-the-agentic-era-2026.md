@@ -2,6 +2,7 @@
 name: Google DevFest Agreste'26 - BUILD, SECURE AND SCALE IN THE AGENTIC ERA.
 slug: google-devfest-agreste-26-build-secure-and-scale-in-the-agentic-era-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-11T19:30:00-03:00"
 endDate: "2026-12-12T17:30:00-03:00"
 timezone: America/Maceio

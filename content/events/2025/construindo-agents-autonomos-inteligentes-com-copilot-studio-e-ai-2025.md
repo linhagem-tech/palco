@@ -2,6 +2,7 @@
 name: Construindo agents autônomos inteligentes com Copilot Studio e AI Builder (2025)
 slug: construindo-agents-autonomos-inteligentes-com-copilot-studio-e-ai-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-28"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: FortalSec - 2025
 slug: fortalsec-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-22"
 endDate: null
 timezone: America/Sao_Paulo

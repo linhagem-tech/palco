@@ -2,6 +2,7 @@
 name: 21° Semana Nacional de Ciência e Tecnologia (SNCT 2024)
 slug: 21-semana-nacional-de-ciencia-e-tecnologia-snct-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-15"
 endDate: "2024-10-17"
 timezone: America/Sao_Paulo

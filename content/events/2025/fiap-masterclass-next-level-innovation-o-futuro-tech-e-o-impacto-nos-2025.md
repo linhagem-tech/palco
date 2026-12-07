@@ -2,6 +2,7 @@
 name: "FIAP Masterclass - Next Level Innovation: o futuro tech e o impacto nos negócios (2025)"
 slug: fiap-masterclass-next-level-innovation-o-futuro-tech-e-o-impacto-nos-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-25"
 endDate: null
 timezone: America/Sao_Paulo

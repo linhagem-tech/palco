@@ -2,6 +2,7 @@
 name: SEINFO
 slug: seinfo-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-31T08:00:00-03:00"
 endDate: "2026-09-04T19:00:00-03:00"
 timezone: America/Sao_Paulo

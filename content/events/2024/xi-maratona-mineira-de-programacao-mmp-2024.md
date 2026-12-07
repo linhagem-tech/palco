@@ -2,6 +2,7 @@
 name: XI Maratona Mineira de Programação (MMP 2024)
 slug: xi-maratona-mineira-de-programacao-mmp-2024
 status: confirmed
+kind: conference
 startDate: "2024-06-07"
 endDate: "2024-06-08"
 timezone: America/Sao_Paulo

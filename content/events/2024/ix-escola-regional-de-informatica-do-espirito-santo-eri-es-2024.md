@@ -2,6 +2,7 @@
 name: IX Escola Regional de Informática do Espírito Santo - ERI-ES 2024
 slug: ix-escola-regional-de-informatica-do-espirito-santo-eri-es-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-17"
 endDate: "2024-10-19"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: DevOpsDays Rio de Janeiro 2024
 slug: devopsdays-rio-de-janeiro-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-24"
 endDate: null
 timezone: America/Sao_Paulo

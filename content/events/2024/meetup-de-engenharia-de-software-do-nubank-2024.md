@@ -2,6 +2,7 @@
 name: Meetup de Engenharia de Software do Nubank (2024)
 slug: meetup-de-engenharia-de-software-do-nubank-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-31"
 endDate: null
 timezone: America/Sao_Paulo

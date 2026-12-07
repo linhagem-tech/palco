@@ -2,6 +2,7 @@
 name: Futurecom (2024)
 slug: futurecom-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-08"
 endDate: "2024-10-10"
 timezone: America/Sao_Paulo

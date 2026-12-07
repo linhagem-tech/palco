@@ -2,6 +2,7 @@
 name: TDC SP (2025)
 slug: tdc-sp-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-17"
 endDate: "2025-09-19"
 timezone: America/Sao_Paulo

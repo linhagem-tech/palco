@@ -2,6 +2,7 @@
 name: CelebrationWeek for 30y of Java (2025)
 slug: celebrationweek-for-30y-of-java-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-16"
 endDate: "2025-06-20"
 timezone: America/Sao_Paulo

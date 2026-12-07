@@ -2,6 +2,7 @@
 name: Mind The Sec 2026
 slug: mind-the-sec-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-15"
 endDate: "2026-09-17"
 timezone: America/Sao_Paulo

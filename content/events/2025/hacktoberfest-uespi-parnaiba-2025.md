@@ -2,6 +2,7 @@
 name: Hacktoberfest - UESPI Parnaíba (2025)
 slug: hacktoberfest-uespi-parnaiba-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-18"
 endDate: null
 timezone: America/Sao_Paulo

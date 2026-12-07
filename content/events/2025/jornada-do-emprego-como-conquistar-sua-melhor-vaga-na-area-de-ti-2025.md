@@ -2,6 +2,7 @@
 name: "Jornada do Emprego: como conquistar sua melhor vaga na área de TI (2025)"
 slug: jornada-do-emprego-como-conquistar-sua-melhor-vaga-na-area-de-ti-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-04"
 endDate: null
 timezone: America/Sao_Paulo

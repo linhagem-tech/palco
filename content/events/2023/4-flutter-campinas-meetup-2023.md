@@ -2,6 +2,7 @@
 name: 4º Flutter Campinas Meetup (2023)
 slug: 4-flutter-campinas-meetup-2023
 status: confirmed
+kind: meetup
 startDate: "2023-02-16"
 endDate: null
 timezone: America/Sao_Paulo

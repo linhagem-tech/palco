@@ -2,6 +2,7 @@
 name: "Women's tech : Liderança Feminina em Software e Sistemas"
 slug: women-s-tech-lideranca-feminina-em-software-e-sistemas-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-05T19:00:00-03:00"
 endDate: "2026-03-05T22:00:00-03:00"
 timezone: America/Sao_Paulo

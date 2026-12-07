@@ -2,6 +2,7 @@
 name: Build With AI Belo Horizonte - Online - Cloud
 slug: build-with-ai-belo-horizonte-online-cloud-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-09T19:00:00-03:00"
 endDate: "2026-04-09T22:00:00-03:00"
 timezone: America/Sao_Paulo

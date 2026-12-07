@@ -2,6 +2,7 @@
 name: "FIAP + Alura + PM3: Carreiras em T no mercado de tecnologia (2025)"
 slug: fiap-alura-pm3-carreiras-em-t-no-mercado-de-tecnologia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-24"
 endDate: null
 timezone: America/Sao_Paulo

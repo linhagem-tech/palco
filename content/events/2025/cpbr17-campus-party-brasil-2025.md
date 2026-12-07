@@ -2,6 +2,7 @@
 name: CPBR17 | Campus Party Brasil 2025
 slug: cpbr17-campus-party-brasil-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-18"
 endDate: "2025-06-22"
 timezone: America/Sao_Paulo

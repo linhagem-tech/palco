@@ -2,6 +2,7 @@
 name: GambiConf (2025)
 slug: gambiconf-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-29"
 endDate: "2025-11-30"
 timezone: America/Sao_Paulo

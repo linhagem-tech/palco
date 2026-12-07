@@ -2,6 +2,7 @@
 name: "Conecta Tech/Nortejs - WebSocket: Comunicação em Tempo Real (2026)"
 slug: conecta-tech-nortejs-websocket-comunicacao-em-tempo-real-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-19"
 endDate: null
 timezone: America/Sao_Paulo

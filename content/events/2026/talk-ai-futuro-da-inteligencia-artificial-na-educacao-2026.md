@@ -2,6 +2,7 @@
 name: "Talk@AI: Futuro da Inteligência Artificial na Educação"
 slug: talk-ai-futuro-da-inteligencia-artificial-na-educacao-2026
 status: confirmed
+kind: conference
 startDate: "2026-04-17T19:00:00-03:00"
 endDate: "2026-04-17T21:30:00-03:00"
 timezone: America/Fortaleza

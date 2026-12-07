@@ -2,6 +2,7 @@
 name: APIX - API Experience (2026)
 slug: apix-api-experience-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-21"
 endDate: null
 timezone: America/Sao_Paulo

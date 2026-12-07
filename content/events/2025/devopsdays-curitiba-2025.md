@@ -2,6 +2,7 @@
 name: DevopsDays Curitiba (2025)
 slug: devopsdays-curitiba-2025
 status: confirmed
+kind: conference
 startDate: "2025-08-30"
 endDate: null
 timezone: America/Sao_Paulo

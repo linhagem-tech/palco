@@ -2,6 +2,7 @@
 name: Esquenta GDG na Campus Party Brasil
 slug: esquenta-gdg-na-campus-party-brasil-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-13T19:00:39-03:00"
 endDate: "2026-05-13T21:30:39-03:00"
 timezone: America/Sao_Paulo

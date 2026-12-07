@@ -2,6 +2,7 @@
 name: Hacktoberfest Hack Day São José dos Campos
 slug: hacktoberfest-hack-day-sao-jose-dos-campos-2026
 status: confirmed
+kind: hackathon
 startDate: "2026-10-31T09:00:00-03:00"
 endDate: "2026-10-31T17:00:53-03:00"
 timezone: America/Sao_Paulo

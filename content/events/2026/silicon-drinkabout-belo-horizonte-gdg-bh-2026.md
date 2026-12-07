@@ -2,6 +2,7 @@
 name: Silicon Drinkabout Belo Horizonte + GDG BH
 slug: silicon-drinkabout-belo-horizonte-gdg-bh-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-22T18:30:00-03:00"
 endDate: "2026-10-22T22:00:00-03:00"
 timezone: America/Sao_Paulo

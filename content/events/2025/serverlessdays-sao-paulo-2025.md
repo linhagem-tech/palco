@@ -2,6 +2,7 @@
 name: ServerlessDays São Paulo 2025
 slug: serverlessdays-sao-paulo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-11-08"
 endDate: null
 timezone: America/Sao_Paulo

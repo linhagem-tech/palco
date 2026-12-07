@@ -2,6 +2,7 @@
 name: InovaTech Executive Summit 2026
 slug: inovatech-executive-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-27"
 endDate: "2026-10-27"
 timezone: America/Sao_Paulo

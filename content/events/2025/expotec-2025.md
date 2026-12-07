@@ -2,6 +2,7 @@
 name: Expotec 2025
 slug: expotec-2025
 status: confirmed
+kind: conference
 startDate: "2025-07-23"
 endDate: "2025-07-25"
 timezone: America/Sao_Paulo

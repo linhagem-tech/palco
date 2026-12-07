@@ -2,6 +2,7 @@
 name: TDC Summit Brasília (2025)
 slug: tdc-summit-brasilia-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-26"
 endDate: "2025-11-27"
 timezone: America/Sao_Paulo

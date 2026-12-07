@@ -2,6 +2,7 @@
 name: ERP Summit (2023)
 slug: erp-summit-2023
 status: confirmed
+kind: conference
 startDate: "2023-04-25"
 endDate: "2023-04-26"
 timezone: America/Sao_Paulo

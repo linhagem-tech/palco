@@ -2,6 +2,7 @@
 name: Python Cerrado 2024 + Plone Conference
 slug: python-cerrado-2024-plone-conference-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-01"
 endDate: null
 timezone: America/Sao_Paulo

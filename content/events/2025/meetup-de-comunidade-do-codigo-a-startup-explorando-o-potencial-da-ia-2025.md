@@ -2,6 +2,7 @@
 name: "Meetup de Comunidade: Do Código à Startup, explorando o potencial da IA (2025)"
 slug: meetup-de-comunidade-do-codigo-a-startup-explorando-o-potencial-da-ia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-29"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "GitHub Actions: Reusabilidade (2025)"
 slug: github-actions-reusabilidade-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-10"
 endDate: null
 timezone: America/Sao_Paulo

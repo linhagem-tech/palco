@@ -2,6 +2,7 @@
 name: DevOpsDays Florianópolis 2027
 slug: devopsdays-florianopolis-2027
 status: tbd
+kind: conference
 startDate: null
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Rio Maker Space: Arduino Day 2024"
 slug: rio-maker-space-arduino-day-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-30"
 endDate: null
 timezone: America/Sao_Paulo

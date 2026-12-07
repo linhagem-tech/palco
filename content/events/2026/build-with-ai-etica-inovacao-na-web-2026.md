@@ -2,6 +2,7 @@
 name: "Build With AI: Ética & Inovação na Web"
 slug: build-with-ai-etica-inovacao-na-web-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-28T19:30:00-03:00"
 endDate: "2026-04-28T21:00:00-03:00"
 timezone: America/Fortaleza

@@ -2,6 +2,7 @@
 name: "Bate-Papo Tech com Laila: Soberania de Dados e as Big Techs"
 slug: bate-papo-tech-com-laila-soberania-de-dados-e-as-big-techs-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-08T23:00:00+00:00"
 endDate: "2024-11-09T01:00:00+00:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Esquenta TDC & SouJava - Jornada do Dev Java na Era da IA (2024)
 slug: esquenta-tdc-soujava-jornada-do-dev-java-na-era-da-ia-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-22"
 endDate: null
 timezone: America/Sao_Paulo

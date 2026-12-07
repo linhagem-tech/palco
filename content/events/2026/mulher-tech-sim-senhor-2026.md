@@ -2,6 +2,7 @@
 name: Mulher Tech Sim Senhor (2026)
 slug: mulher-tech-sim-senhor-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-01"
 endDate: null
 timezone: America/Sao_Paulo

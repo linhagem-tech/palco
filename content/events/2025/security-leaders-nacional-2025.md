@@ -2,6 +2,7 @@
 name: Security Leaders Nacional (2025)
 slug: security-leaders-nacional-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-22"
 endDate: "2025-10-23"
 timezone: America/Sao_Paulo

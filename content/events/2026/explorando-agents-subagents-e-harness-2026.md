@@ -2,6 +2,7 @@
 name: Explorando Agents, Subagents e Harness
 slug: explorando-agents-subagents-e-harness-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-27T19:30:00-03:00"
 endDate: "2026-08-27T21:30:00-03:00"
 timezone: America/Sao_Paulo

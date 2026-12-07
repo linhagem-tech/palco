@@ -2,6 +2,7 @@
 name: "Microsoft 365 Para Elas: próximos passos em seu plano de estudos! (2025)"
 slug: microsoft-365-para-elas-proximos-passos-em-seu-plano-de-estudos-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-27"
 endDate: null
 timezone: America/Sao_Paulo

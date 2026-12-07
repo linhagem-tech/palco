@@ -2,6 +2,7 @@
 name: HackBahia 2024
 slug: hackbahia-2024
 status: confirmed
+kind: meetup
 startDate: "2024-08-24"
 endDate: null
 timezone: America/Sao_Paulo

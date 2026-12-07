@@ -2,6 +2,7 @@
 name: AWSome Women Community Summit Brasil (2024)
 slug: awsome-women-community-summit-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-03-09"
 endDate: null
 timezone: America/Sao_Paulo

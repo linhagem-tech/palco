@@ -2,6 +2,7 @@
 name: ConFLOSS 24 - Conferência De Free/Libre E Open Source Software
 slug: confloss-24-conferencia-de-free-libre-e-open-source-software-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-22"
 endDate: "2024-08-24"
 timezone: America/Sao_Paulo

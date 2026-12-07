@@ -2,6 +2,7 @@
 name: INOVA IA 2026 - Caminhos para a IA no Brasil
 slug: inova-ia-2026-caminhos-para-a-ia-no-brasil-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-09T09:00:00-03:00"
 endDate: "2026-12-10T18:00:00-03:00"
 timezone: America/Sao_Paulo

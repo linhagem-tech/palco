@@ -2,6 +2,7 @@
 name: "Ciência de Dados Aplicada à Múltiplos Setores | Nubank DS & ML Meetup #93 (2024)"
 slug: ciencia-de-dados-aplicada-a-multiplos-setores-nubank-ds-ml-meetup-93-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-29"
 endDate: null
 timezone: America/Sao_Paulo

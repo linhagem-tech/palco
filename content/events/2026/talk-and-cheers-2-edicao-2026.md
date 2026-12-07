@@ -2,6 +2,7 @@
 name: Talk and Cheers 2° Edição
 slug: talk-and-cheers-2-edicao-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-07T19:00:00-03:00"
 endDate: "2026-04-07T20:30:00-03:00"
 timezone: America/Sao_Paulo

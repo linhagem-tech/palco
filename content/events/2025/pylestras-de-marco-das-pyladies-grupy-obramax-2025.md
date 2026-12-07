@@ -2,6 +2,7 @@
 name: Pylestras de Março das Pyladies + Grupy @ Obramax (2025)
 slug: pylestras-de-marco-das-pyladies-grupy-obramax-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-13"
 endDate: null
 timezone: America/Sao_Paulo

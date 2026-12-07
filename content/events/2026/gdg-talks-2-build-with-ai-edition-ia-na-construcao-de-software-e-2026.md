@@ -2,6 +2,7 @@
 name: "GDG Talks 2 - Build with AI edition: IA na construção de software e melhores práticas de Cibersegurança."
 slug: gdg-talks-2-build-with-ai-edition-ia-na-construcao-de-software-e-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-01T19:00:11-03:00"
 endDate: "2026-04-01T20:30:00-03:00"
 timezone: America/Sao_Paulo

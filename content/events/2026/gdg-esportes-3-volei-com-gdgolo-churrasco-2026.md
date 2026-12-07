@@ -2,6 +2,7 @@
 name: "🎉 GDG Esportes #3 — Vôlei com GDGolo + Churrasco"
 slug: gdg-esportes-3-volei-com-gdgolo-churrasco-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-24T10:00:00-03:00"
 endDate: "2026-01-24T17:00:00-03:00"
 timezone: America/Sao_Paulo

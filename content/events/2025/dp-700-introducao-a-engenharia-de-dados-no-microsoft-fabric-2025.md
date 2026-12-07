@@ -2,6 +2,7 @@
 name: "DP-700: Introdução à engenharia de dados no Microsoft Fabric (2025)"
 slug: dp-700-introducao-a-engenharia-de-dados-no-microsoft-fabric-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-07"
 endDate: null
 timezone: America/Sao_Paulo

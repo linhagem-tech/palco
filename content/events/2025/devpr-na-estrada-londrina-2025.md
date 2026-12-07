@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Londrina (2025)"
 slug: devpr-na-estrada-londrina-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-13"
 endDate: null
 timezone: America/Sao_Paulo

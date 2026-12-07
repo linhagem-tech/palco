@@ -2,6 +2,7 @@
 name: FIAP MEETUP - Game Dev & Inteligência Artificial (2024)
 slug: fiap-meetup-game-dev-inteligencia-artificial-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-04"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Meetup Construindo para o Futuro: Desafios e Soluções na Escalabilidade c/Microserviços (2024)"
 slug: meetup-construindo-para-o-futuro-desafios-e-solucoes-na-escalabilidade-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-30"
 endDate: null
 timezone: America/Sao_Paulo

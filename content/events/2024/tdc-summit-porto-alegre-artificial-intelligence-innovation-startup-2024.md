@@ -2,6 +2,7 @@
 name: "TDC Summit Porto Alegre: Artificial Intelligence, Innovation & Startup, Agility and You (2024)"
 slug: tdc-summit-porto-alegre-artificial-intelligence-innovation-startup-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-04"
 endDate: "2024-12-05"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Princípios básicos e conceitos de nuvem (2025)
 slug: principios-basicos-e-conceitos-de-nuvem-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-15"
 endDate: null
 timezone: America/Sao_Paulo

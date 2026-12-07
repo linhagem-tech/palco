@@ -2,6 +2,7 @@
 name: "Elas na IA: Live Inaugural - Apresentação do Programa - Painel sobre carreira em Data & AI (2025)"
 slug: elas-na-ia-live-inaugural-apresentacao-do-programa-painel-sobre-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-19"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: DevOpsDays Belo Horizonte 2027
 slug: devopsdays-belo-horizonte-2027
 status: confirmed
+kind: conference
 startDate: "2027-05-15T09:00:00-03:00"
 endDate: "2027-05-15T18:00:00-03:00"
 timezone: America/Sao_Paulo

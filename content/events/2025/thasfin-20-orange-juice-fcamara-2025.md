@@ -2,6 +2,7 @@
 name: "Thasfin #20 | Orange Juice | Fcamara (2025)"
 slug: thasfin-20-orange-juice-fcamara-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-23"
 endDate: null
 timezone: America/Sao_Paulo

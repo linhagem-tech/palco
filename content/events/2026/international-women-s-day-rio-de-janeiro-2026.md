@@ -2,6 +2,7 @@
 name: International Women's Day Rio de Janeiro
 slug: international-women-s-day-rio-de-janeiro-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-21T08:00:00-03:00"
 endDate: "2026-03-21T13:00:00-03:00"
 timezone: America/Sao_Paulo

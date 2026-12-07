@@ -2,6 +2,7 @@
 name: Confraria ZN - Bitcoin & web3 (2025)
 slug: confraria-zn-bitcoin-web3-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-08"
 endDate: null
 timezone: America/Sao_Paulo

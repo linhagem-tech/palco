@@ -2,6 +2,7 @@
 name: Meetup de Devs do Vale do Paranhana (2025)
 slug: meetup-de-devs-do-vale-do-paranhana-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-24"
 endDate: null
 timezone: America/Sao_Paulo

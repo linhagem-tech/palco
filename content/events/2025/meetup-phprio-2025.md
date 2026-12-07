@@ -2,6 +2,7 @@
 name: Meetup PHPRio
 slug: meetup-phprio-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-26T22:00:00+00:00"
 endDate: "2025-06-27T00:00:00+00:00"
 timezone: America/Sao_Paulo

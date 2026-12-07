@@ -2,6 +2,7 @@
 name: "Live: Rails Girls (2024)"
 slug: live-rails-girls-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-07"
 endDate: null
 timezone: America/Sao_Paulo

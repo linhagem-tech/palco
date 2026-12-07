@@ -2,6 +2,7 @@
 name: "Build With AI: Open Sessions"
 slug: build-with-ai-open-sessions-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-02T09:15:25-03:00"
 endDate: "2026-04-02T09:15:32-03:00"
 timezone: America/Sao_Paulo

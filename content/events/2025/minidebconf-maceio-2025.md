@@ -2,6 +2,7 @@
 name: MiniDebConf Maceió 2025
 slug: minidebconf-maceio-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-01"
 endDate: "2025-05-04"
 timezone: America/Sao_Paulo

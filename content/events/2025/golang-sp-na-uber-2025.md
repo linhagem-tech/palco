@@ -2,6 +2,7 @@
 name: Golang SP na Uber (2025)
 slug: golang-sp-na-uber-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-12"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Conecta Tech (Comunidade Nortejs) - Introdução a Next. js
 slug: conecta-tech-comunidade-nortejs-introducao-a-next-js-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-05"
 endDate: null
 timezone: America/Sao_Paulo

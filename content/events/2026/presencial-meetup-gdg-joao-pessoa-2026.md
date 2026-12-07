@@ -2,6 +2,7 @@
 name: "[Presencial] Meetup GDG João Pessoa"
 slug: presencial-meetup-gdg-joao-pessoa-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-09T19:20:28-03:00"
 endDate: "2026-06-09T20:40:28-03:00"
 timezone: America/Fortaleza

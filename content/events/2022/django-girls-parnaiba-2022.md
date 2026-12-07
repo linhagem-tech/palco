@@ -2,6 +2,7 @@
 name: Django Girls Parnaíba (2022)
 slug: django-girls-parnaiba-2022
 status: confirmed
+kind: meetup
 startDate: "2022-11-19"
 endDate: null
 timezone: America/Sao_Paulo

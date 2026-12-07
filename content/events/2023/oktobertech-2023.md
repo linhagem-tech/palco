@@ -2,6 +2,7 @@
 name: OktoberTech 2023
 slug: oktobertech-2023
 status: confirmed
+kind: conference
 startDate: "2023-10-05"
 endDate: "2023-10-20"
 timezone: America/Sao_Paulo

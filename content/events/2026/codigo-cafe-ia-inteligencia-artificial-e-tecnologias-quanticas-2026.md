@@ -2,6 +2,7 @@
 name: "Código, Café & IA: Inteligência Artificial e Tecnologias Quânticas"
 slug: codigo-cafe-ia-inteligencia-artificial-e-tecnologias-quanticas-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-10T20:00:00-03:00"
 endDate: "2026-11-10T21:30:00-03:00"
 timezone: America/Sao_Paulo

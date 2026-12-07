@@ -2,6 +2,7 @@
 name: IA Network Summit (2026)
 slug: ia-network-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-08"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Além do Código: Criatividade, Games e o Futuro das Carreiras"
 slug: alem-do-codigo-criatividade-games-e-o-futuro-das-carreiras-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-01T19:00:26-03:00"
 endDate: "2026-10-01T21:30:26-03:00"
 timezone: America/Sao_Paulo

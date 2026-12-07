@@ -2,6 +2,7 @@
 name: agentes • data • go [AQUECE DevFest Porto Alegre 2026]
 slug: agentes-data-go-aquece-devfest-porto-alegre-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-07T19:30:50-03:00"
 endDate: "2026-10-07T21:30:50-03:00"
 timezone: America/Sao_Paulo

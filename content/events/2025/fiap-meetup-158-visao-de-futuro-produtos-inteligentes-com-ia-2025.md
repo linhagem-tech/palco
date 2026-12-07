@@ -2,6 +2,7 @@
 name: "FIAP Meetup #158 - Visão de Futuro: produtos inteligentes com IA (2025)"
 slug: fiap-meetup-158-visao-de-futuro-produtos-inteligentes-com-ia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-26"
 endDate: null
 timezone: America/Sao_Paulo

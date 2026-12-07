@@ -2,6 +2,7 @@
 name: CarnaTech GDG Arapiraca 🎭
 slug: carnatech-gdg-arapiraca-2026
 status: confirmed
+kind: conference
 startDate: "2026-01-30T18:00:00-03:00"
 endDate: "2026-01-30T22:00:00-03:00"
 timezone: America/Maceio

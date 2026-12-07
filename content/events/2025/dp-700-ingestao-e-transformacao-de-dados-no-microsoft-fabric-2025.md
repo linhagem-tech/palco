@@ -2,6 +2,7 @@
 name: "DP-700: Ingestão e Transformação de Dados no Microsoft Fabric (2025)"
 slug: dp-700-ingestao-e-transformacao-de-dados-no-microsoft-fabric-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-18"
 endDate: null
 timezone: America/Sao_Paulo

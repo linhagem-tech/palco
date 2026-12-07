@@ -2,6 +2,7 @@
 name: 22ª SBIB - Semana Brasileira de Informática Biomédica - UFPR (2024)
 slug: 22-sbib-semana-brasileira-de-informatica-biomedica-ufpr-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-23"
 endDate: "2024-09-27"
 timezone: America/Sao_Paulo

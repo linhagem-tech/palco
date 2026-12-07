@@ -2,6 +2,7 @@
 name: "Workshop: Build With AI — Do Perfil Profissional à Seleção Inteligente com IA"
 slug: workshop-build-with-ai-do-perfil-profissional-a-selecao-inteligente-com-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-26T09:00:00-03:00"
 endDate: "2026-09-26T12:00:00-03:00"
 timezone: America/Bahia

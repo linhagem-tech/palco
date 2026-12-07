@@ -2,6 +2,7 @@
 name: Meetup SouJava Brasília - Edição Especial (2 dias de evento)
 slug: meetup-soujava-brasilia-edicao-especial-2-dias-de-evento-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-18"
 endDate: null
 timezone: America/Sao_Paulo

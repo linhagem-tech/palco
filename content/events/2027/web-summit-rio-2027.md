@@ -2,6 +2,7 @@
 name: Web Summit Rio
 slug: web-summit-rio-2027
 status: confirmed
+kind: conference
 startDate: "2027-06-14"
 endDate: "2027-06-17"
 timezone: America/Sao_Paulo

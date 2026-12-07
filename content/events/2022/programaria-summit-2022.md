@@ -2,6 +2,7 @@
 name: Programaria Summit (2022)
 slug: programaria-summit-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-17"
 endDate: "2022-11-19"
 timezone: America/Sao_Paulo

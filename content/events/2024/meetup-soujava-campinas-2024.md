@@ -2,6 +2,7 @@
 name: Meetup SouJava Campinas (2024)
 slug: meetup-soujava-campinas-2024
 status: confirmed
+kind: meetup
 startDate: "2024-02-26"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Hack In Cariri - 2025
 slug: hack-in-cariri-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-15"
 endDate: null
 timezone: America/Sao_Paulo

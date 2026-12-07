@@ -2,6 +2,7 @@
 name: UXConf BR 2024
 slug: uxconf-br-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-18"
 endDate: "2024-10-19"
 timezone: America/Sao_Paulo

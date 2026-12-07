@@ -2,6 +2,7 @@
 name: X Sulcomp 2022
 slug: x-sulcomp-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-09"
 endDate: "2022-11-12"
 timezone: America/Sao_Paulo

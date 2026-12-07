@@ -2,6 +2,7 @@
 name: "Além do Campus: Construindo uma carreira sem fronteiras! - 2ª Feira de Carreiras UCB"
 slug: alem-do-campus-construindo-uma-carreira-sem-fronteiras-2-feira-de-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-14T20:30:00-03:00"
 endDate: "2026-05-14T21:30:00-03:00"
 timezone: America/Sao_Paulo

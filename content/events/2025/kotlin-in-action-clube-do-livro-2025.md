@@ -2,6 +2,7 @@
 name: Kotlin in Action - Clube do Livro
 slug: kotlin-in-action-clube-do-livro-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-25T21:30:00+00:00"
 endDate: "2025-06-25T22:30:00+00:00"
 timezone: America/Sao_Paulo

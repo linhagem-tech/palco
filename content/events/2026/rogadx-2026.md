@@ -2,6 +2,7 @@
 name: RogaDX (2026)
 slug: rogadx-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-14"
 endDate: "2026-08-15"
 timezone: America/Sao_Paulo

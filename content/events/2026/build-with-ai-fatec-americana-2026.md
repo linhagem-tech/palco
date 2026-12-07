@@ -2,6 +2,7 @@
 name: Build With AI Fatec Americana
 slug: build-with-ai-fatec-americana-2026
 status: confirmed
+kind: meetup
 startDate: "2026-10-10T13:30:00-03:00"
 endDate: "2026-10-10T17:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "FIAP + Alura - Tecnologia Compartilhada: ecossistemas que impulsionam inovação (2025)"
 slug: fiap-alura-tecnologia-compartilhada-ecossistemas-que-impulsionam-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-20"
 endDate: null
 timezone: America/Sao_Paulo

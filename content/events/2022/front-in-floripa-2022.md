@@ -2,6 +2,7 @@
 name: Front in Floripa (2022)
 slug: front-in-floripa-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-19"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Boa semana web 3 Meetup Online de Segunda-feira (2025)
 slug: boa-semana-web-3-meetup-online-de-segunda-feira-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-27"
 endDate: null
 timezone: America/Sao_Paulo

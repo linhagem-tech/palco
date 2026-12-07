@@ -2,6 +2,7 @@
 name: Feature Flags com GitLab (2024)
 slug: feature-flags-com-gitlab-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-26"
 endDate: null
 timezone: America/Sao_Paulo

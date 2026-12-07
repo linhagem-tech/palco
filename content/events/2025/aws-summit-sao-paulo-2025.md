@@ -2,6 +2,7 @@
 name: AWS Summit São Paulo (2025)
 slug: aws-summit-sao-paulo-2025
 status: confirmed
+kind: conference
 startDate: "2025-08-13"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Meetup Red Hat São Paulo e comunidade ElasticSearch (2024)
 slug: meetup-red-hat-sao-paulo-e-comunidade-elasticsearch-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-04"
 endDate: null
 timezone: America/Sao_Paulo

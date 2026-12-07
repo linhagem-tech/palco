@@ -2,6 +2,7 @@
 name: "DP-700: Implementar inteligência em tempo real no Microsoft Fabric (2025)"
 slug: dp-700-implementar-inteligencia-em-tempo-real-no-microsoft-fabric-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-09"
 endDate: null
 timezone: America/Sao_Paulo

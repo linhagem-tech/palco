@@ -2,6 +2,7 @@
 name: JoinCommunity (2024)
 slug: joincommunity-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-20"
 endDate: "2024-09-21"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: KubeAuto Day São Paulo
 slug: kubeauto-day-sao-paulo-2027
 status: confirmed
+kind: conference
 startDate: "2027-03-03"
 endDate: "2027-03-03"
 timezone: America/Sao_Paulo

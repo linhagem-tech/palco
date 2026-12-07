@@ -2,6 +2,7 @@
 name: MySQL BR Conf 2025
 slug: mysql-br-conf-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-04"
 endDate: null
 timezone: America/Sao_Paulo

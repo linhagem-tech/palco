@@ -2,6 +2,7 @@
 name: PHP Conference Brasil 2026
 slug: php-conference-brasil-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-19"
 endDate: "2026-10-24"
 timezone: America/Sao_Paulo

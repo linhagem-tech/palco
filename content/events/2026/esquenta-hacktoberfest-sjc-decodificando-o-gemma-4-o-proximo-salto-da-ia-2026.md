@@ -2,6 +2,7 @@
 name: "ESQUENTA HACKTOBERFEST SJC: Decodificando o Gemma 4: O próximo salto da IA"
 slug: esquenta-hacktoberfest-sjc-decodificando-o-gemma-4-o-proximo-salto-da-ia-2026
 status: confirmed
+kind: meetup
 startDate: "2026-10-24T18:00:00-03:00"
 endDate: "2026-10-24T19:30:00-03:00"
 timezone: America/Sao_Paulo

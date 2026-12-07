@@ -2,6 +2,7 @@
 name: "Agile Trends 2025 - Inteligência Artificial: agilidade e transformação"
 slug: agile-trends-2025-inteligencia-artificial-agilidade-e-transformacao-2025
 status: confirmed
+kind: conference
 startDate: "2025-04-08"
 endDate: "2025-04-11"
 timezone: America/Sao_Paulo

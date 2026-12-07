@@ -2,6 +2,7 @@
 name: "GitHub Actions: Automatizando IaC com Terraform (2025)"
 slug: github-actions-automatizando-iac-com-terraform-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-03"
 endDate: null
 timezone: America/Sao_Paulo

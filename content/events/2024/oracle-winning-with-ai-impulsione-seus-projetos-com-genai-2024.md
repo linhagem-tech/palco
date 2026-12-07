@@ -2,6 +2,7 @@
 name: "Oracle - Winning with AI: Impulsione seus projetos com GenAI! (2024)"
 slug: oracle-winning-with-ai-impulsione-seus-projetos-com-genai-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-28"
 endDate: null
 timezone: America/Sao_Paulo

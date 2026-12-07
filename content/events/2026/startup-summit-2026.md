@@ -2,6 +2,7 @@
 name: Startup Summit 2026
 slug: startup-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-26"
 endDate: "2026-08-28"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "REAGENDADO: Iniciando com IA: Bate-papo Tecnológico"
 slug: reagendado-iniciando-com-ia-bate-papo-tecnologico-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-09T20:00:00-03:00"
 endDate: "2026-05-09T21:00:00-03:00"
 timezone: America/Sao_Paulo

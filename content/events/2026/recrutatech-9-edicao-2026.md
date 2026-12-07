@@ -2,6 +2,7 @@
 name: RecrutaTech 9ª edição (2026)
 slug: recrutatech-9-edicao-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-20"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Workshop: Build With AI - GDG Jobs"
 slug: workshop-build-with-ai-gdg-jobs-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-05T09:00:00-03:00"
 endDate: "2026-09-05T12:00:00-03:00"
 timezone: America/Bahia

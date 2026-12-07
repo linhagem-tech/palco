@@ -2,6 +2,7 @@
 name: GDG Build With AI - Joinville (2024)
 slug: gdg-build-with-ai-joinville-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-04"
 endDate: null
 timezone: America/Sao_Paulo

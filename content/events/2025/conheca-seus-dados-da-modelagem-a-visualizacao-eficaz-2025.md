@@ -2,6 +2,7 @@
 name: "Conheça Seus Dados: Da Modelagem à Visualização Eficaz (2025)"
 slug: conheca-seus-dados-da-modelagem-a-visualizacao-eficaz-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-05"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Como Construímos Produtos 10x Com IA
 slug: como-construimos-produtos-10x-com-ia-2026
 status: confirmed
+kind: conference
 startDate: "2026-01-28T19:00:00-03:00"
 endDate: "2026-01-28T21:00:00-03:00"
 timezone: America/Sao_Paulo

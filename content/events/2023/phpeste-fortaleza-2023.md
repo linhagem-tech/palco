@@ -2,6 +2,7 @@
 name: PHPeste - Fortaleza 2023
 slug: phpeste-fortaleza-2023
 status: confirmed
+kind: conference
 startDate: "2023-10-06"
 endDate: "2023-10-07"
 timezone: America/Sao_Paulo

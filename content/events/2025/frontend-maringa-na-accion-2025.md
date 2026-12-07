@@ -2,6 +2,7 @@
 name: Frontend Maringá na Accion (2025)
 slug: frontend-maringa-na-accion-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-26"
 endDate: null
 timezone: America/Sao_Paulo

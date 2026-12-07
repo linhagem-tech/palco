@@ -2,6 +2,7 @@
 name: Platforms Talks no BB - Banco do Brasil (2025)
 slug: platforms-talks-no-bb-banco-do-brasil-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-27"
 endDate: null
 timezone: America/Sao_Paulo

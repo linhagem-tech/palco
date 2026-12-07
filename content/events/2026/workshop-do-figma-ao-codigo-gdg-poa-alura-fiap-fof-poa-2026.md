@@ -2,6 +2,7 @@
 name: "Workshop: Do Figma ao código | GDG Poa + Alura + Fiap + FOF Poa"
 slug: workshop-do-figma-ao-codigo-gdg-poa-alura-fiap-fof-poa-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-11T14:00:00-03:00"
 endDate: "2026-04-11T18:00:00-03:00"
 timezone: America/Sao_Paulo

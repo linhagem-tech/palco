@@ -2,6 +2,7 @@
 name: Cloud Connect
 slug: cloud-connect-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-30T08:30:00-03:00"
 endDate: "2026-05-30T13:30:00-03:00"
 timezone: America/Sao_Paulo

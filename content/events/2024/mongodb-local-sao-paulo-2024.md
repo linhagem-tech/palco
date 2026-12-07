@@ -2,6 +2,7 @@
 name: MongoDB.local São Paulo (2024)
 slug: mongodb-local-sao-paulo-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-30"
 endDate: null
 timezone: America/Sao_Paulo

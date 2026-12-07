@@ -2,6 +2,7 @@
 name: GenAI com MongoDB e Google Cloud (2024)
 slug: genai-com-mongodb-e-google-cloud-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-12"
 endDate: null
 timezone: America/Sao_Paulo

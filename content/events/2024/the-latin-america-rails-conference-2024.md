@@ -2,6 +2,7 @@
 name: The Latin America Rails Conference (2024)
 slug: the-latin-america-rails-conference-2024
 status: confirmed
+kind: conference
 startDate: "2024-04-04"
 endDate: "2024-04-05"
 timezone: America/Sao_Paulo

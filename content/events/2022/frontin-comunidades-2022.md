@@ -2,6 +2,7 @@
 name: FrontIn Comunidades (2022)
 slug: frontin-comunidades-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-22"
 endDate: null
 timezone: America/Sao_Paulo

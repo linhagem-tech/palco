@@ -2,6 +2,7 @@
 name: Cumbuca Dev Floripa (2025)
 slug: cumbuca-dev-floripa-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-31"
 endDate: null
 timezone: America/Sao_Paulo

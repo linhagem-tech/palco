@@ -2,6 +2,7 @@
 name: "AZ-204: Azure Developer Associate (2024)"
 slug: az-204-azure-developer-associate-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-12"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Encontro PyLadies e Grupy SP (2024)
 slug: encontro-pyladies-e-grupy-sp-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-19"
 endDate: null
 timezone: America/Sao_Paulo

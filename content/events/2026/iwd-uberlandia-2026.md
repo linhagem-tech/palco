@@ -2,6 +2,7 @@
 name: IWD Uberlândia 2026
 slug: iwd-uberlandia-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-28T08:00:00-03:00"
 endDate: "2026-03-28T18:00:00-03:00"
 timezone: America/Sao_Paulo

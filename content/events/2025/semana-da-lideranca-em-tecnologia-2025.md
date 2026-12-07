@@ -2,6 +2,7 @@
 name: Semana da Liderança em Tecnologia (2025)
 slug: semana-da-lideranca-em-tecnologia-2025
 status: confirmed
+kind: conference
 startDate: "2025-03-11"
 endDate: "2025-03-13"
 timezone: America/Sao_Paulo

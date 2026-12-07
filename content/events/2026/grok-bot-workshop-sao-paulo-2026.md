@@ -2,6 +2,7 @@
 name: Grok Bot Workshop São Paulo (2026)
 slug: grok-bot-workshop-sao-paulo-2026
 status: confirmed
+kind: meetup
 startDate: "2026-12-04T17:00:00Z"
 endDate: null
 timezone: America/Sao_Paulo

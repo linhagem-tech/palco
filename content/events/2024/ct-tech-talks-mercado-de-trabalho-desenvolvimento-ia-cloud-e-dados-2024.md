@@ -2,6 +2,7 @@
 name: "CT Tech Talks: Mercado de Trabalho - Desenvolvimento, IA, Cloud e Dados (2024)"
 slug: ct-tech-talks-mercado-de-trabalho-desenvolvimento-ia-cloud-e-dados-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-04"
 endDate: null
 timezone: America/Sao_Paulo

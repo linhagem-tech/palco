@@ -2,6 +2,7 @@
 name: Webinar Oracle - GenAI com HeatWave MySQL sem usar GPU! (2024)
 slug: webinar-oracle-genai-com-heatwave-mysql-sem-usar-gpu-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-17"
 endDate: null
 timezone: America/Sao_Paulo

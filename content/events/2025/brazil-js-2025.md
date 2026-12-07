@@ -2,6 +2,7 @@
 name: Brazil JS 2025
 slug: brazil-js-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-24"
 endDate: null
 timezone: America/Sao_Paulo

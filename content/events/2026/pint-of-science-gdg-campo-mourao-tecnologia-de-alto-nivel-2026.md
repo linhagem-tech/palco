@@ -2,6 +2,7 @@
 name: "Pint of Science + GDG Campo Mourão: Tecnologia de Alto Nível"
 slug: pint-of-science-gdg-campo-mourao-tecnologia-de-alto-nivel-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-19T19:00:00-03:00"
 endDate: "2026-05-19T22:00:00-03:00"
 timezone: America/Sao_Paulo

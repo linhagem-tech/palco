@@ -2,6 +2,7 @@
 name: GTS e GTER (2025)
 slug: gts-e-gter-2025
 status: confirmed
+kind: conference
 startDate: "2025-12-15"
 endDate: "2025-12-16"
 timezone: America/Sao_Paulo

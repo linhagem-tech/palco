@@ -2,6 +2,7 @@
 name: Laboratório de Inteligência Artificial Generativa (2024)
 slug: laboratorio-de-inteligencia-artificial-generativa-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-11"
 endDate: null
 timezone: America/Sao_Paulo

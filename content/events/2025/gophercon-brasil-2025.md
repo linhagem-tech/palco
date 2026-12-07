@@ -2,6 +2,7 @@
 name: GopherCon Brasil 2025
 slug: gophercon-brasil-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-05"
 endDate: "2025-05-06"
 timezone: America/Sao_Paulo

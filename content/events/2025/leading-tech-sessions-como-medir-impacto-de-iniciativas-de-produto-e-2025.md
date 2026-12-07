@@ -2,6 +2,7 @@
 name: "Leading Tech Sessions: Como medir impacto de iniciativas de Produto e Tech (2025)"
 slug: leading-tech-sessions-como-medir-impacto-de-iniciativas-de-produto-e-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-08"
 endDate: null
 timezone: America/Sao_Paulo

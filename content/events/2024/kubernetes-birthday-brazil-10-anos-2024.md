@@ -2,6 +2,7 @@
 name: Kubernetes Birthday Brazil - 10 anos (2024)
 slug: kubernetes-birthday-brazil-10-anos-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-07"
 endDate: null
 timezone: America/Sao_Paulo

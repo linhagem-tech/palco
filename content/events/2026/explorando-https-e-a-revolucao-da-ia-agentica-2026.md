@@ -2,6 +2,7 @@
 name: Explorando HTTPs e a Revolução da IA Agêntica
 slug: explorando-https-e-a-revolucao-da-ia-agentica-2026
 status: confirmed
+kind: meetup
 startDate: "2026-11-24T13:00:00-03:00"
 endDate: "2026-11-24T14:10:00-03:00"
 timezone: America/Sao_Paulo

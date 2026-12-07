@@ -2,6 +2,7 @@
 name: DevParaná Conf (2023)
 slug: devparana-conf-2023
 status: confirmed
+kind: conference
 startDate: "2023-03-11"
 endDate: null
 timezone: America/Sao_Paulo

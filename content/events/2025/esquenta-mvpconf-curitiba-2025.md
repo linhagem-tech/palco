@@ -2,6 +2,7 @@
 name: Esquenta MVPConf - Curitiba (2025)
 slug: esquenta-mvpconf-curitiba-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-27"
 endDate: null
 timezone: America/Sao_Paulo

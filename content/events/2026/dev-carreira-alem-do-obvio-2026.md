@@ -2,6 +2,7 @@
 name: "Dev Carreira: Além do Óbvio"
 slug: dev-carreira-alem-do-obvio-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-24T19:00:00-03:00"
 endDate: "2026-09-24T22:00:00-03:00"
 timezone: America/Sao_Paulo

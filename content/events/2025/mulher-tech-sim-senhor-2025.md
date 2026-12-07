@@ -2,6 +2,7 @@
 name: Mulher Tech Sim Senhor (2025)
 slug: mulher-tech-sim-senhor-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-15"
 endDate: null
 timezone: America/Sao_Paulo

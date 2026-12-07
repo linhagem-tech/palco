@@ -2,6 +2,7 @@
 name: "[Esquenta JSConf Brasil] Algoritmos de Escalonamento e Otimização para Manutenção Aeronáutica"
 slug: esquenta-jsconf-brasil-algoritmos-de-escalonamento-e-otimizacao-para-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-16T22:00:00+00:00"
 endDate: "2026-09-16T23:00:00+00:00"
 timezone: America/Sao_Paulo

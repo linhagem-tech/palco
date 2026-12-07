@@ -2,6 +2,7 @@
 name: HackTown (2023)
 slug: hacktown-2023
 status: confirmed
+kind: conference
 startDate: "2023-08-17"
 endDate: "2023-08-20"
 timezone: America/Sao_Paulo

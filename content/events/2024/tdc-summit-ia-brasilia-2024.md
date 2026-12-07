@@ -2,6 +2,7 @@
 name: TDC Summit IA Brasília (2024)
 slug: tdc-summit-ia-brasilia-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-23"
 endDate: "2024-10-24"
 timezone: America/Sao_Paulo

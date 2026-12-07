@@ -2,6 +2,7 @@
 name: AWS Summit São Paulo (2026)
 slug: aws-summit-sao-paulo-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-03"
 endDate: null
 timezone: America/Sao_Paulo

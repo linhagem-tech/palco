@@ -2,6 +2,7 @@
 name: GDG Build With AI - Edição em Sorocaba (2024)
 slug: gdg-build-with-ai-edicao-em-sorocaba-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-04"
 endDate: null
 timezone: America/Sao_Paulo

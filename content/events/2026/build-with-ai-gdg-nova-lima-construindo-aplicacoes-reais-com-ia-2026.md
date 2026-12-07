@@ -2,6 +2,7 @@
 name: Build With AI | GDG Nova Lima – Construindo aplicações reais com IA
 slug: build-with-ai-gdg-nova-lima-construindo-aplicacoes-reais-com-ia-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-28T09:00:00-03:00"
 endDate: "2026-03-28T12:00:00-03:00"
 timezone: America/Sao_Paulo

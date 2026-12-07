@@ -2,6 +2,7 @@
 name: Build With AI - Definindo o Problema LP
 slug: build-with-ai-definindo-o-problema-lp-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-16T08:00:00-04:00"
 endDate: "2026-04-16T17:00:00-04:00"
 timezone: America/Porto_Velho

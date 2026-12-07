@@ -2,6 +2,7 @@
 name: "FIAP & PM3 - IA e Dados: estratégias para antecipar clientes e gerar produção (2025)"
 slug: fiap-pm3-ia-e-dados-estrategias-para-antecipar-clientes-e-gerar-producao-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-20"
 endDate: null
 timezone: America/Sao_Paulo

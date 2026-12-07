@@ -2,6 +2,7 @@
 name: 1º Desafio de Inovação – Unimed Metropolitana do Agreste (2024)
 slug: 1-desafio-de-inovacao-unimed-metropolitana-do-agreste-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-20"
 endDate: "2024-09-22"
 timezone: America/Sao_Paulo

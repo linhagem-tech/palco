@@ -2,6 +2,7 @@
 name: Tech Hub Conf JF (2025)
 slug: tech-hub-conf-jf-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-31"
 endDate: null
 timezone: America/Sao_Paulo

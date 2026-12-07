@@ -2,6 +2,7 @@
 name: SecOps Summit 2025
 slug: secops-summit-2025
 status: confirmed
+kind: conference
 startDate: "2025-03-19"
 endDate: "2025-03-21"
 timezone: America/Sao_Paulo

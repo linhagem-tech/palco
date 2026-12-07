@@ -2,6 +2,7 @@
 name: OpenForum Academy (OFA) Symposium
 slug: openforum-academy-ofa-symposium-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-18"
 endDate: "2025-11-19"
 timezone: America/Sao_Paulo

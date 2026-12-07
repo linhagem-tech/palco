@@ -2,6 +2,7 @@
 name: "[Clojure BR] Como eu me preparei para chegar bem no Nubank com Alberto Souza (2025)"
 slug: clojure-br-como-eu-me-preparei-para-chegar-bem-no-nubank-com-alberto-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-20"
 endDate: null
 timezone: America/Sao_Paulo

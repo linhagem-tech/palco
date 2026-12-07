@@ -2,6 +2,7 @@
 name: Inteligência Artificial na Gestão e Análise de Contratos e Processos (2024)
 slug: inteligencia-artificial-na-gestao-e-analise-de-contratos-e-processos-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-17"
 endDate: null
 timezone: America/Sao_Paulo

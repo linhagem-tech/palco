@@ -2,6 +2,7 @@
 name: NullByte Security Conference 2026
 slug: nullbyte-security-conference-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-07"
 endDate: "2026-11-07"
 timezone: America/Sao_Paulo

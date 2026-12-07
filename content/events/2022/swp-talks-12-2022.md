@@ -2,6 +2,7 @@
 name: "SWP Talks #12 (2022)"
 slug: swp-talks-12-2022
 status: confirmed
+kind: meetup
 startDate: "2022-11-17"
 endDate: null
 timezone: America/Sao_Paulo

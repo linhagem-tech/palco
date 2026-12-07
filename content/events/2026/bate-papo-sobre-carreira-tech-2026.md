@@ -2,6 +2,7 @@
 name: Bate papo sobre Carreira Tech
 slug: bate-papo-sobre-carreira-tech-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-18T19:00:00-03:00"
 endDate: "2026-11-18T21:00:00-03:00"
 timezone: America/Sao_Paulo

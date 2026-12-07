@@ -2,6 +2,7 @@
 name: Campus Party Boa Vista 2022 – CPBOAVISTA
 slug: campus-party-boa-vista-2022-cpboavista-2022
 status: confirmed
+kind: conference
 startDate: "2022-05-14"
 endDate: null
 timezone: America/Sao_Paulo

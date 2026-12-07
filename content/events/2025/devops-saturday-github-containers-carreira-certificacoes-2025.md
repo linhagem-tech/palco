@@ -2,6 +2,7 @@
 name: "DevOps Saturday: GitHub, Containers, Carreira, Certificações (2025)"
 slug: devops-saturday-github-containers-carreira-certificacoes-2025
 status: confirmed
+kind: conference
 startDate: "2025-03-15"
 endDate: null
 timezone: America/Sao_Paulo

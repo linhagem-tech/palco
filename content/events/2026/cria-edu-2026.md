@@ -2,6 +2,7 @@
 name: Cria.Edu (2026)
 slug: cria-edu-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-24"
 endDate: "2026-11-25"
 timezone: America/Sao_Paulo

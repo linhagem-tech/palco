@@ -2,6 +2,7 @@
 name: "Elas na IA: Aula 2: Introdução ao Aprendizado de Máquina e Inteligência Artificial (2025)"
 slug: elas-na-ia-aula-2-introducao-ao-aprendizado-de-maquina-e-inteligencia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-26"
 endDate: null
 timezone: America/Sao_Paulo

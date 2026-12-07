@@ -2,6 +2,7 @@
 name: Cursor Meetup Rio de Janeiro (2026)
 slug: cursor-meetup-rio-de-janeiro-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-08"
 endDate: null
 timezone: America/Sao_Paulo

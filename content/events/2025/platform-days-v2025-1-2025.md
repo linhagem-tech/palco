@@ -2,6 +2,7 @@
 name: Platform Days v2025.1 (2025)
 slug: platform-days-v2025-1-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-16"
 endDate: null
 timezone: America/Sao_Paulo

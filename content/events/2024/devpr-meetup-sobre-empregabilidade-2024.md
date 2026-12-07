@@ -2,6 +2,7 @@
 name: "DevPR: Meetup sobre empregabilidade (2024)"
 slug: devpr-meetup-sobre-empregabilidade-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-19"
 endDate: null
 timezone: America/Sao_Paulo

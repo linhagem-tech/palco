@@ -2,6 +2,7 @@
 name: CS4CA LatAm 2026
 slug: cs4ca-latam-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-27"
 endDate: "2026-10-28"
 timezone: America/Sao_Paulo

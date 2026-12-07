@@ -2,6 +2,7 @@
 name: 'Women in Engineering Day Natal 2026 - "Tecnologia com Propósito: Inovar com Responsabilidade, Inspirar Globalmente, Liderar com Integridade"'
 slug: women-in-engineering-day-natal-2026-tecnologia-com-proposito-inovar-com-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-27T08:00:00-03:00"
 endDate: "2026-06-27T18:00:00-03:00"
 timezone: America/Fortaleza

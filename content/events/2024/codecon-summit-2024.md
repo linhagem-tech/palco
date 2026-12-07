@@ -2,6 +2,7 @@
 name: Codecon Summit 2024
 slug: codecon-summit-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-06"
 endDate: "2024-09-07"
 timezone: America/Sao_Paulo

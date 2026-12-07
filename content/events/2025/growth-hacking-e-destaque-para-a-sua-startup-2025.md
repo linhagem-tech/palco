@@ -2,6 +2,7 @@
 name: Growth Hacking e Destaque para a sua Startup (2025)
 slug: growth-hacking-e-destaque-para-a-sua-startup-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-19"
 endDate: null
 timezone: America/Sao_Paulo

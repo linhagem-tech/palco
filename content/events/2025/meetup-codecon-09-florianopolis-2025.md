@@ -2,6 +2,7 @@
 name: "Meetup Codecon - #09 Florianópolis (2025)"
 slug: meetup-codecon-09-florianopolis-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-21"
 endDate: null
 timezone: America/Sao_Paulo

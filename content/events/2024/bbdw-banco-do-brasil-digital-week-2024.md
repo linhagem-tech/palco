@@ -2,6 +2,7 @@
 name: BBDW - Banco do Brasil Digital Week (2024)
 slug: bbdw-banco-do-brasil-digital-week-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-29"
 endDate: "2024-10-31"
 timezone: America/Sao_Paulo

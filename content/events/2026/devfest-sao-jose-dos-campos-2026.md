@@ -2,6 +2,7 @@
 name: DevFest São José dos Campos 2026
 slug: devfest-sao-jose-dos-campos-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-05T09:00:00-03:00"
 endDate: "2026-12-05T17:00:00-03:00"
 timezone: America/Sao_Paulo

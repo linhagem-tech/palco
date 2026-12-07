@@ -2,6 +2,7 @@
 name: 17.º Bitdevs (2026)
 slug: 17-bitdevs-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-16"
 endDate: null
 timezone: America/Sao_Paulo

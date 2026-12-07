@@ -2,6 +2,7 @@
 name: GDG Londrina | Meetup Maio/2026
 slug: gdg-londrina-meetup-maio-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-30T09:00:00-03:00"
 endDate: "2026-05-30T12:00:00-03:00"
 timezone: America/Sao_Paulo

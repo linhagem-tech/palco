@@ -2,6 +2,7 @@
 name: "🛡️ OWASP BH apresenta: Transformando Sua Pipeline CI com Segurança Proativa (2024)"
 slug: owasp-bh-apresenta-transformando-sua-pipeline-ci-com-seguranca-proativa-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-01"
 endDate: null
 timezone: America/Sao_Paulo

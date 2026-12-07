@@ -2,6 +2,7 @@
 name: Google Cloud Infrastructure for AWS Professionals - Webinar (2026)
 slug: google-cloud-infrastructure-for-aws-professionals-webinar-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-19"
 endDate: "2026-03-20"
 timezone: America/Sao_Paulo

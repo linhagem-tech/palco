@@ -2,6 +2,7 @@
 name: Build with AI 2026
 slug: build-with-ai-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-15T19:30:00-03:00"
 endDate: "2026-04-15T21:00:00-03:00"
 timezone: America/Sao_Paulo

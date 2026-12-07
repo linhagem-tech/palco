@@ -2,6 +2,7 @@
 name: Esquenta CSBC 2025
 slug: esquenta-csbc-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-05"
 endDate: null
 timezone: America/Sao_Paulo

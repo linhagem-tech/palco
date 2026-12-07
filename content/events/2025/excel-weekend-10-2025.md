@@ -2,6 +2,7 @@
 name: Excel Weekend 10 (2025)
 slug: excel-weekend-10-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-07"
 endDate: null
 timezone: America/Sao_Paulo

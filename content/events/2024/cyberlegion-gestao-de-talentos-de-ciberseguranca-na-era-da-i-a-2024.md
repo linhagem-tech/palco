@@ -2,6 +2,7 @@
 name: CYBERLEGION - Gestão de Talentos de Cibersegurança na era da I.A. (2024)
 slug: cyberlegion-gestao-de-talentos-de-ciberseguranca-na-era-da-i-a-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-10"
 endDate: null
 timezone: America/Sao_Paulo

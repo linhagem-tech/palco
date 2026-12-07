@@ -2,6 +2,7 @@
 name: Semana da Computação UFRJ (2025)
 slug: semana-da-computacao-ufrj-2025
 status: confirmed
+kind: conference
 startDate: "2025-04-01"
 endDate: "2025-04-04"
 timezone: America/Sao_Paulo

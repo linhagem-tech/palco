@@ -2,6 +2,7 @@
 name: Data Festival Revolução da Informação (2024)
 slug: data-festival-revolucao-da-informacao-2024
 status: confirmed
+kind: conference
 startDate: "2024-03-07"
 endDate: "2024-03-27"
 timezone: America/Sao_Paulo

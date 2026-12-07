@@ -2,6 +2,7 @@
 name: Front in Floripa (2023)
 slug: front-in-floripa-2023
 status: confirmed
+kind: conference
 startDate: "2023-11-25"
 endDate: null
 timezone: America/Sao_Paulo

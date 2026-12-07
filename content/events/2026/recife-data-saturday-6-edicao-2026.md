@@ -2,6 +2,7 @@
 name: Recife Data Saturday - 6ª Edição (2026)
 slug: recife-data-saturday-6-edicao-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-19T09:00:00-03:00"
 endDate: "2026-12-19T16:30:00-03:00"
 timezone: America/Sao_Paulo

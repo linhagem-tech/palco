@@ -2,6 +2,7 @@
 name: GitTogether - Junho/São Paulo (2024)
 slug: gittogether-junho-sao-paulo-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-28"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Pyladies SP - Desvendando automações RPA com o poder do Python (2024)
 slug: pyladies-sp-desvendando-automacoes-rpa-com-o-poder-do-python-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-27"
 endDate: null
 timezone: America/Sao_Paulo

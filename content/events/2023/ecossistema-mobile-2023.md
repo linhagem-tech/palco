@@ -2,6 +2,7 @@
 name: Ecossistema Mobile 2023
 slug: ecossistema-mobile-2023
 status: confirmed
+kind: meetup
 startDate: "2023-10-14"
 endDate: null
 timezone: America/Sao_Paulo

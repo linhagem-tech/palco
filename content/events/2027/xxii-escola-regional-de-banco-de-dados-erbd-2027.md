@@ -2,6 +2,7 @@
 name: XXII Escola Regional de Banco de Dados (ERBD 2027)
 slug: xxii-escola-regional-de-banco-de-dados-erbd-2027
 status: confirmed
+kind: conference
 startDate: "2027-05-01"
 endDate: "2027-05-01"
 timezone: America/Sao_Paulo

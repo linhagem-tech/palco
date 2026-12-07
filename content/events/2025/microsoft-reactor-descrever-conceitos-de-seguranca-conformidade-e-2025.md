@@ -2,6 +2,7 @@
 name: "Microsoft Reactor: Descrever conceitos de segurança, conformidade e identidade (2025)"
 slug: microsoft-reactor-descrever-conceitos-de-seguranca-conformidade-e-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-24"
 endDate: null
 timezone: America/Sao_Paulo

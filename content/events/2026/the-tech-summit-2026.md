@@ -2,6 +2,7 @@
 name: The Tech Summit (2026)
 slug: the-tech-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-11"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: HACKTUDO - Festival de cultura digital (2023)
 slug: hacktudo-festival-de-cultura-digital-2023
 status: confirmed
+kind: conference
 startDate: "2023-10-26"
 endDate: "2023-10-29"
 timezone: America/Sao_Paulo

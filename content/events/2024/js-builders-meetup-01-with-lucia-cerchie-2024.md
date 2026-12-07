@@ -2,6 +2,7 @@
 name: "JS Builders meetup #01 with Lucia Cerchie"
 slug: js-builders-meetup-01-with-lucia-cerchie-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-05T21:00:00+00:00"
 endDate: "2024-06-05T22:00:00+00:00"
 timezone: America/Sao_Paulo

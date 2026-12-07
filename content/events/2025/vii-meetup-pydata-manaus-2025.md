@@ -2,6 +2,7 @@
 name: VII Meetup PyData Manaus (2025)
 slug: vii-meetup-pydata-manaus-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-01"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: DevFest Parnaíba 2026
 slug: devfest-parnaiba-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-05T13:30:00-03:00"
 endDate: "2026-12-05T19:00:00-03:00"
 timezone: America/Fortaleza

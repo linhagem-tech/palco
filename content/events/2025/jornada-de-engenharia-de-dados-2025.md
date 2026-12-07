@@ -2,6 +2,7 @@
 name: Jornada de Engenharia de Dados (2025)
 slug: jornada-de-engenharia-de-dados-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-10"
 endDate: "2025-06-11"
 timezone: America/Sao_Paulo

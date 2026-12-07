@@ -2,6 +2,7 @@
 name: Devs Que Criaram Startups 🚀 - NodeBR (2024)
 slug: devs-que-criaram-startups-nodebr-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-08"
 endDate: null
 timezone: America/Sao_Paulo

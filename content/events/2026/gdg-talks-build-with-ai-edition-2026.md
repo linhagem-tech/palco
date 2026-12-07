@@ -2,6 +2,7 @@
 name: GDG Talks - Build with AI edition
 slug: gdg-talks-build-with-ai-edition-2026
 status: confirmed
+kind: meetup
 startDate: "2026-02-25T19:00:00-03:00"
 endDate: "2026-02-25T20:00:00-03:00"
 timezone: America/Sao_Paulo

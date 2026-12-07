@@ -2,6 +2,7 @@
 name: 8.8 Matrix Brasil (2025)
 slug: 8-8-matrix-brasil-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-14"
 endDate: "2025-11-15"
 timezone: America/Sao_Paulo

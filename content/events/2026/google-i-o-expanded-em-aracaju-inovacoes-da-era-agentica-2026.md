@@ -2,6 +2,7 @@
 name: "Google I/O Expanded em Aracaju: Inovações da Era Agêntica"
 slug: google-i-o-expanded-em-aracaju-inovacoes-da-era-agentica-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-06T08:00:00-03:00"
 endDate: "2026-06-06T11:45:00-03:00"
 timezone: America/Maceio

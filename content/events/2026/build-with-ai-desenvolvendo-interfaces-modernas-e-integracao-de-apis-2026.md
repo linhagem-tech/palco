@@ -2,6 +2,7 @@
 name: "Build With AI: Desenvolvendo Interfaces Modernas e Integração de APIs"
 slug: build-with-ai-desenvolvendo-interfaces-modernas-e-integracao-de-apis-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-23T13:00:00-03:00"
 endDate: "2026-05-23T17:00:00-03:00"
 timezone: America/Sao_Paulo

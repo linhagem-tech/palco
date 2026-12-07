@@ -2,6 +2,7 @@
 name: 23º Encontro de Gerenciamento de Projetos 2024
 slug: 23-encontro-de-gerenciamento-de-projetos-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-26"
 endDate: "2024-11-28"
 timezone: America/Sao_Paulo

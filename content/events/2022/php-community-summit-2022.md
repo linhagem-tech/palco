@@ -2,6 +2,7 @@
 name: PHP Community Summit (2022)
 slug: php-community-summit-2022
 status: confirmed
+kind: conference
 startDate: "2022-10-20"
 endDate: "2022-10-21"
 timezone: America/Sao_Paulo

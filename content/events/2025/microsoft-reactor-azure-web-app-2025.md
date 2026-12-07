@@ -2,6 +2,7 @@
 name: "Microsoft Reactor: Azure Web App (2025)"
 slug: microsoft-reactor-azure-web-app-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-01"
 endDate: null
 timezone: America/Sao_Paulo

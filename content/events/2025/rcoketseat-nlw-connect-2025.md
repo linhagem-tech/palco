@@ -2,6 +2,7 @@
 name: Rcoketseat NLW Connect (2025)
 slug: rcoketseat-nlw-connect-2025
 status: confirmed
+kind: conference
 startDate: "2025-02-17"
 endDate: "2025-02-20"
 timezone: America/Sao_Paulo

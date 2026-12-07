@@ -2,6 +2,7 @@
 name: TDC Experience São Carlos (2026)
 slug: tdc-experience-sao-carlos-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-26"
 endDate: "2026-08-27"
 timezone: America/Sao_Paulo

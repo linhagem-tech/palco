@@ -2,6 +2,7 @@
 name: ROGADX (2024)
 slug: rogadx-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-30"
 endDate: "2024-08-31"
 timezone: America/Sao_Paulo

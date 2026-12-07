@@ -2,6 +2,7 @@
 name: Meetup Mulheres em Foco
 slug: meetup-mulheres-em-foco-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-13T18:00:00-03:00"
 endDate: "2026-03-13T21:30:00-03:00"
 timezone: America/Sao_Paulo

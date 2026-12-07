@@ -2,6 +2,7 @@
 name: AWS Community Day Brasil — Edição Norte (2026)
 slug: aws-community-day-brasil-edicao-norte-2026
 status: confirmed
+kind: meetup
 startDate: "2026-10-31"
 endDate: "2026-10-31"
 timezone: America/Sao_Paulo

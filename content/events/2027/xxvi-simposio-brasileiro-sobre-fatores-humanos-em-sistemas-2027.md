@@ -2,6 +2,7 @@
 name: XXVI Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais (IHC 2027)
 slug: xxvi-simposio-brasileiro-sobre-fatores-humanos-em-sistemas-2027
 status: confirmed
+kind: conference
 startDate: "2027-10-18"
 endDate: "2027-10-22"
 timezone: America/Sao_Paulo

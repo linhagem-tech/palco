@@ -2,6 +2,7 @@
 name: AWS Summit (2024)
 slug: aws-summit-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-15"
 endDate: null
 timezone: America/Sao_Paulo

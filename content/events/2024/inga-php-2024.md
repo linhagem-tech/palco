@@ -2,6 +2,7 @@
 name: Ingá.php (2024)
 slug: inga-php-2024
 status: confirmed
+kind: meetup
 startDate: "2024-08-29"
 endDate: null
 timezone: America/Sao_Paulo

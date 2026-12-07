@@ -2,6 +2,7 @@
 name: The Developer's Life Weekend (2023)
 slug: the-developer-s-life-weekend-2023
 status: confirmed
+kind: conference
 startDate: "2023-11-09"
 endDate: "2023-11-11"
 timezone: America/Sao_Paulo

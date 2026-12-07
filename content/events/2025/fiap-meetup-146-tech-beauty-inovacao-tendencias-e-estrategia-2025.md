@@ -2,6 +2,7 @@
 name: "FIAP Meetup #146: Tech Beauty: Inovação, tendências e estratégia (2025)"
 slug: fiap-meetup-146-tech-beauty-inovacao-tendencias-e-estrategia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-10"
 endDate: null
 timezone: America/Sao_Paulo

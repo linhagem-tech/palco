@@ -2,6 +2,7 @@
 name: "Security Girls 2025: Função, os tipos de identidade e as capacidades de autenticação do Entra"
 slug: security-girls-2025-funcao-os-tipos-de-identidade-e-as-capacidades-de-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-26"
 endDate: null
 timezone: America/Sao_Paulo

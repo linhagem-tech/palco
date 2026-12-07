@@ -2,6 +2,7 @@
 name: DevOpsDays Goiânia (2023)
 slug: devopsdays-goiania-2023
 status: confirmed
+kind: conference
 startDate: "2023-03-03"
 endDate: "2023-03-04"
 timezone: America/Sao_Paulo

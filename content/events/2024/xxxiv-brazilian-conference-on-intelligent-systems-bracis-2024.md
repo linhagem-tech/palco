@@ -2,6 +2,7 @@
 name: XXXIV Brazilian Conference on Intelligent Systems (BRACIS 2024)
 slug: xxxiv-brazilian-conference-on-intelligent-systems-bracis-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-18"
 endDate: "2024-11-23"
 timezone: America/Sao_Paulo

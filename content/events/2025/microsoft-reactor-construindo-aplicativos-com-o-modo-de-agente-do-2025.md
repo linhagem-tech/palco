@@ -2,6 +2,7 @@
 name: "Microsoft Reactor: Construindo aplicativos com o modo de agente do GitHub Copilot (2025)"
 slug: microsoft-reactor-construindo-aplicativos-com-o-modo-de-agente-do-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-08"
 endDate: null
 timezone: America/Sao_Paulo

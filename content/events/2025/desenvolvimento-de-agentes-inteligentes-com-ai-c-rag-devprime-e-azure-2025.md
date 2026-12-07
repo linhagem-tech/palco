@@ -2,6 +2,7 @@
 name: Desenvolvimento de Agentes Inteligentes com AI, C#, RAG, Devprime e Azure OpenAI (2025)
 slug: desenvolvimento-de-agentes-inteligentes-com-ai-c-rag-devprime-e-azure-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-21"
 endDate: null
 timezone: America/Sao_Paulo

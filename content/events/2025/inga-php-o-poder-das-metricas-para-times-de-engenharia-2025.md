@@ -2,6 +2,7 @@
 name: "[Ingá.php] O poder das métricas para times de engenharia (2025)"
 slug: inga-php-o-poder-das-metricas-para-times-de-engenharia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-27"
 endDate: null
 timezone: America/Sao_Paulo

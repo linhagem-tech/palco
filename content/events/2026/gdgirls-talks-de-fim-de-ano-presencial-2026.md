@@ -2,6 +2,7 @@
 name: GDGirls talks de fim de ano [presencial] (2026)
 slug: gdgirls-talks-de-fim-de-ano-presencial-2026
 status: confirmed
+kind: meetup
 startDate: "2026-11-28"
 endDate: null
 timezone: America/Sao_Paulo

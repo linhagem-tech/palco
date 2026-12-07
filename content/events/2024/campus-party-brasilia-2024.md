@@ -2,6 +2,7 @@
 name: Campus Party Brasília 2024
 slug: campus-party-brasilia-2024
 status: confirmed
+kind: conference
 startDate: "2024-03-27"
 endDate: "2024-03-31"
 timezone: America/Sao_Paulo

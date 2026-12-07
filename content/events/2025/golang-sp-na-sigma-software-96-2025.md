@@ -2,6 +2,7 @@
 name: "Golang SP na Sigma Software - #96 (2025)"
 slug: golang-sp-na-sigma-software-96-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-15"
 endDate: null
 timezone: America/Sao_Paulo

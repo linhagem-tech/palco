@@ -2,6 +2,7 @@
 name: LINUXtips.local - Fortaleza (2024)
 slug: linuxtips-local-fortaleza-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-09"
 endDate: null
 timezone: America/Sao_Paulo

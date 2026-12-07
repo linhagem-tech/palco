@@ -2,6 +2,7 @@
 name: Google Build with AI São Paulo
 slug: google-build-with-ai-sao-paulo-2026
 status: confirmed
+kind: meetup
 startDate: "2026-12-11T09:00:00-03:00"
 endDate: "2026-12-11T15:30:00-03:00"
 timezone: America/Sao_Paulo

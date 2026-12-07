@@ -1,6 +1,7 @@
 ---
 name: TDC Summit Inteligência Artificial 2027
 status: announced
+kind: conference
 startDate: "2027-04-08"
 endDate: "2027-04-09"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Escola de Verão 2025 - Unimontes/IFNMG
 slug: escola-de-verao-2025-unimontes-ifnmg-2025
 status: confirmed
+kind: conference
 startDate: "2025-02-24"
 endDate: "2025-02-27"
 timezone: America/Sao_Paulo

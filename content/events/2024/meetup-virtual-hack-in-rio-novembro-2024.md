@@ -2,6 +2,7 @@
 name: Meetup Virtual - Hack In Rio - Novembro
 slug: meetup-virtual-hack-in-rio-novembro-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-27T22:00:00+00:00"
 endDate: "2024-11-28T01:00:00+00:00"
 timezone: America/Sao_Paulo

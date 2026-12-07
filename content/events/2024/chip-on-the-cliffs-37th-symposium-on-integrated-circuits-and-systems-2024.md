@@ -2,6 +2,7 @@
 name: "Chip on the Cliffs: 37th Symposium on Integrated Circuits and Systems Design (SBCCI 2024)"
 slug: chip-on-the-cliffs-37th-symposium-on-integrated-circuits-and-systems-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-02"
 endDate: "2024-09-06"
 timezone: America/Sao_Paulo

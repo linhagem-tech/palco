@@ -2,6 +2,7 @@
 name: Insurtech Brasil (2026)
 slug: insurtech-brasil-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-28"
 endDate: null
 timezone: America/Sao_Paulo

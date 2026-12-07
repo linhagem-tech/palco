@@ -2,6 +2,7 @@
 name: "FIAP Meetup - Carreira em Java: insigths e desafios do mundo profissional (2024)"
 slug: fiap-meetup-carreira-em-java-insigths-e-desafios-do-mundo-profissional-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-05"
 endDate: null
 timezone: America/Sao_Paulo

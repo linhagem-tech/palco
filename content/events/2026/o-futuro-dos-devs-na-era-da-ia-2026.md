@@ -2,6 +2,7 @@
 name: O futuro dos devs na era da IA
 slug: o-futuro-dos-devs-na-era-da-ia-2026
 status: confirmed
+kind: meetup
 startDate: "2026-12-02T19:15:00-03:00"
 endDate: "2026-12-02T20:30:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Introdução à Site Reliability Engineering (SRE) com o Google Cloud Platform
 slug: introducao-a-site-reliability-engineering-sre-com-o-google-cloud-2026
 status: confirmed
+kind: meetup
 startDate: "2026-07-11T08:00:00-03:00"
 endDate: "2026-07-11T12:00:00-03:00"
 timezone: America/Recife

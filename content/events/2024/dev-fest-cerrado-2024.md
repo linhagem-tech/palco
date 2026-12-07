@@ -2,6 +2,7 @@
 name: Dev Fest Cerrado (2024)
 slug: dev-fest-cerrado-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-23"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Azure Talks - Back-End - APIs, Serverless, dicas, problemas comuns (2025)
 slug: azure-talks-back-end-apis-serverless-dicas-problemas-comuns-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-07"
 endDate: null
 timezone: America/Sao_Paulo

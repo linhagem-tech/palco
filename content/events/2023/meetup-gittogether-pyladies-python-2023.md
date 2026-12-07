@@ -2,6 +2,7 @@
 name: Meetup - GitTogether + Pyladies + Python (2023)
 slug: meetup-gittogether-pyladies-python-2023
 status: confirmed
+kind: meetup
 startDate: "2023-06-15"
 endDate: "2023-06-16"
 timezone: America/Sao_Paulo

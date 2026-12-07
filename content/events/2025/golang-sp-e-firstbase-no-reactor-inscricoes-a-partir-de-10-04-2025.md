@@ -2,6 +2,7 @@
 name: Golang SP e Firstbase no Reactor (inscrições a partir de 10/04)
 slug: golang-sp-e-firstbase-no-reactor-inscricoes-a-partir-de-10-04-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-24"
 endDate: null
 timezone: America/Sao_Paulo

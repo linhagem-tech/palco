@@ -2,6 +2,7 @@
 name: Web Summit Rio - SaaS Summit (2026)
 slug: web-summit-rio-saas-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-07-08"
 endDate: "2026-07-11"
 timezone: America/Sao_Paulo

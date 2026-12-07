@@ -2,6 +2,7 @@
 name: DevConverge LATAM (2024)
 slug: devconverge-latam-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-25"
 endDate: null
 timezone: America/Sao_Paulo

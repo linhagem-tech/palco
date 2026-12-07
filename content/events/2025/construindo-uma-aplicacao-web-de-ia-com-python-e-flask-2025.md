@@ -2,6 +2,7 @@
 name: Construindo uma Aplicação Web de IA com Python e Flask (2025)
 slug: construindo-uma-aplicacao-web-de-ia-com-python-e-flask-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-06"
 endDate: null
 timezone: America/Sao_Paulo

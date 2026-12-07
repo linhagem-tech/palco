@@ -2,6 +2,7 @@
 name: Python Nordeste 2025
 slug: python-nordeste-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-20"
 endDate: "2025-06-22"
 timezone: America/Sao_Paulo

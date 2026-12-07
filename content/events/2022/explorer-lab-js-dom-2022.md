@@ -2,6 +2,7 @@
 name: Explorer Lab - JS DOM (2022)
 slug: explorer-lab-js-dom-2022
 status: confirmed
+kind: conference
 startDate: "2022-10-17"
 endDate: "2022-10-19"
 timezone: America/Sao_Paulo

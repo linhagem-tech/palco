@@ -2,6 +2,7 @@
 name: 1º Workshop sobre Inteligência artificial do IFSul - 2024
 slug: 1-workshop-sobre-inteligencia-artificial-do-ifsul-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-14"
 endDate: "2024-10-15"
 timezone: America/Sao_Paulo

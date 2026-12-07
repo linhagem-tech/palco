@@ -2,6 +2,7 @@
 name: "Workshop: Enterprise GenAI com Java: Construindo Arquiteturas RAG em Larga Escala"
 slug: workshop-enterprise-genai-com-java-construindo-arquiteturas-rag-em-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-12T09:00:00-03:00"
 endDate: "2026-09-12T12:00:00-03:00"
 timezone: America/Sao_Paulo

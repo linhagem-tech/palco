@@ -2,6 +2,7 @@
 name: DevOpsDays Juiz de Fora 2026
 slug: devopsdays-juiz-de-fora-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-17"
 endDate: "2026-10-17"
 timezone: America/Sao_Paulo

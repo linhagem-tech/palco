@@ -2,6 +2,7 @@
 name: Estratégia de estudos para evoluir em Dev RPA (2024)
 slug: estrategia-de-estudos-para-evoluir-em-dev-rpa-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-31"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Meetup de Comunidade: Do desenvolvimento à proteção, construindo aplicações PHP com consciência (2025)"
 slug: meetup-de-comunidade-do-desenvolvimento-a-protecao-construindo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-13"
 endDate: null
 timezone: America/Sao_Paulo

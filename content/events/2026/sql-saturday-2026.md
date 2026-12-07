@@ -2,6 +2,7 @@
 name: SQL Saturday (2026)
 slug: sql-saturday-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-28"
 endDate: "2026-03-28"
 timezone: America/Sao_Paulo

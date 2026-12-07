@@ -2,6 +2,7 @@
 name: Microsoft AI Tour (2024)
 slug: microsoft-ai-tour-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-21"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Google I/O Extended João Pessoa
 slug: google-i-o-extended-joao-pessoa-2026
 status: confirmed
+kind: meetup
 startDate: "2026-07-18T08:00:00-03:00"
 endDate: "2026-07-18T17:00:00-03:00"
 timezone: America/Fortaleza

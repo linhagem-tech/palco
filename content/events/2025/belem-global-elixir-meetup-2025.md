@@ -2,6 +2,7 @@
 name: Belém Global Elixir Meetup (2025)
 slug: belem-global-elixir-meetup-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-25"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Python Brasil 2023
 slug: python-brasil-2023
 status: confirmed
+kind: conference
 startDate: "2023-11-01"
 endDate: "2023-11-05"
 timezone: America/Sao_Paulo

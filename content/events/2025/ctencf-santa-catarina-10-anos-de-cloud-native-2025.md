@@ -2,6 +2,7 @@
 name: "cTENcf Santa Catarina: 10 Anos de Cloud Native (2025)"
 slug: ctencf-santa-catarina-10-anos-de-cloud-native-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-25"
 endDate: null
 timezone: America/Sao_Paulo

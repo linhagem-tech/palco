@@ -2,6 +2,7 @@
 name: "Thasfin #15 | Novatec (2024)"
 slug: thasfin-15-novatec-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-23"
 endDate: null
 timezone: America/Sao_Paulo

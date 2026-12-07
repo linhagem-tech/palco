@@ -2,6 +2,7 @@
 name: "Café Quântico: Introdução às Tecnologias Quânticas - O Futuro está chegando - Quantum Brasil (2025)"
 slug: cafe-quantico-introducao-as-tecnologias-quanticas-o-futuro-esta-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-19"
 endDate: null
 timezone: America/Sao_Paulo

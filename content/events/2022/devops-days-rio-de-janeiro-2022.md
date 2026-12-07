@@ -2,6 +2,7 @@
 name: DevOps Days Rio de Janeiro (2022)
 slug: devops-days-rio-de-janeiro-2022
 status: confirmed
+kind: meetup
 startDate: "2022-11-05"
 endDate: null
 timezone: America/Sao_Paulo

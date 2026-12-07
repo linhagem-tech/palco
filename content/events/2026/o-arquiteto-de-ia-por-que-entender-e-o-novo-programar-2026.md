@@ -2,6 +2,7 @@
 name: 'O Arquiteto de IA: Por que "Entender" é o novo "Programar"'
 slug: o-arquiteto-de-ia-por-que-entender-e-o-novo-programar-2026
 status: confirmed
+kind: conference
 startDate: "2026-04-11T20:15:58-03:00"
 endDate: "2026-04-11T22:15:00-03:00"
 timezone: America/Sao_Paulo

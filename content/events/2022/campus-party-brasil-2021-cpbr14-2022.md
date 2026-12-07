@@ -2,6 +2,7 @@
 name: Campus Party Brasil 2021 – CPBR14
 slug: campus-party-brasil-2021-cpbr14-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-11"
 endDate: "2022-11-15"
 timezone: America/Sao_Paulo

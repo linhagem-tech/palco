@@ -2,6 +2,7 @@
 name: TDC Florianópolis (2024)
 slug: tdc-florianopolis-2024
 status: confirmed
+kind: conference
 startDate: "2024-06-12"
 endDate: "2024-06-14"
 timezone: America/Sao_Paulo

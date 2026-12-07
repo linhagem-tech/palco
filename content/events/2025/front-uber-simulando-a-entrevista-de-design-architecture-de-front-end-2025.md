@@ -2,6 +2,7 @@
 name: "[Front @ Uber] Simulando a entrevista de Design & Architecture de front-end (2025)"
 slug: front-uber-simulando-a-entrevista-de-design-architecture-de-front-end-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-06"
 endDate: null
 timezone: America/Sao_Paulo

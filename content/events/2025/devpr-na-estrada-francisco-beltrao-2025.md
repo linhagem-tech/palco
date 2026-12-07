@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Francisco Beltrão (2025)"
 slug: devpr-na-estrada-francisco-beltrao-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-12"
 endDate: null
 timezone: America/Sao_Paulo

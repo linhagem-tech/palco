@@ -2,6 +2,7 @@
 name: Data Science Summit 2025
 slug: data-science-summit-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-28"
 endDate: "2025-10-31"
 timezone: America/Sao_Paulo

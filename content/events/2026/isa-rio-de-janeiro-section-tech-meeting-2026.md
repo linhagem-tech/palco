@@ -2,6 +2,7 @@
 name: ISA Rio de Janeiro Section Tech Meeting 2026
 slug: isa-rio-de-janeiro-section-tech-meeting-2026
 status: confirmed
+kind: meetup
 startDate: "2026-12-03T08:00:00-03:00"
 endDate: "2026-12-03T17:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Front in Floripa 2025
 slug: front-in-floripa-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-15"
 endDate: null
 timezone: America/Sao_Paulo

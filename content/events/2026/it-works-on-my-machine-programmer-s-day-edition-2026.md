@@ -2,6 +2,7 @@
 name: IT WORKS ON MY MACHINE - Programmer's Day Edition
 slug: it-works-on-my-machine-programmer-s-day-edition-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-12T10:00:00-03:00"
 endDate: "2026-09-12T15:00:00-03:00"
 timezone: America/Sao_Paulo

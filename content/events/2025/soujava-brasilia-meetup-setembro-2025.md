@@ -2,6 +2,7 @@
 name: SouJava Brasília meetup setembro 2025
 slug: soujava-brasilia-meetup-setembro-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-30"
 endDate: null
 timezone: America/Sao_Paulo

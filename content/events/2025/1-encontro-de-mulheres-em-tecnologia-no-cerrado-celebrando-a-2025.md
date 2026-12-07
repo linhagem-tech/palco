@@ -2,6 +2,7 @@
 name: 1º Encontro de Mulheres em Tecnologia no Cerrado - Celebrando a diversidade fem (2025)
 slug: 1-encontro-de-mulheres-em-tecnologia-no-cerrado-celebrando-a-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-29"
 endDate: null
 timezone: America/Sao_Paulo

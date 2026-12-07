@@ -2,6 +2,7 @@
 name: Semana Tecnológica ETEC SBO
 slug: semana-tecnologica-etec-sbo-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-20T13:30:00-03:00"
 endDate: "2026-10-20T16:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Build With AI Belo Horizonte - Presencial
 slug: build-with-ai-belo-horizonte-presencial-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-30T08:30:00-03:00"
 endDate: "2026-05-30T12:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Leading Tech Sessions: Aplicando DORA Metrics e DevEx na gestão de times (2025)"
 slug: leading-tech-sessions-aplicando-dora-metrics-e-devex-na-gestao-de-times-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-27"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Cascavel (2025)"
 slug: devpr-na-estrada-cascavel-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-10"
 endDate: null
 timezone: America/Sao_Paulo

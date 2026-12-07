@@ -2,6 +2,7 @@
 name: Hacktown (2024)
 slug: hacktown-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-01"
 endDate: "2024-08-04"
 timezone: America/Sao_Paulo

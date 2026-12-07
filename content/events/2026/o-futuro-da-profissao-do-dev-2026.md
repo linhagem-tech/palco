@@ -2,6 +2,7 @@
 name: O futuro da profissão do dev
 slug: o-futuro-da-profissao-do-dev-2026
 status: confirmed
+kind: meetup
 startDate: "2026-02-26T18:45:00-03:00"
 endDate: "2026-02-26T20:15:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: PGDay Blumenau 2025
 slug: pgday-blumenau-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-24"
 endDate: null
 timezone: America/Sao_Paulo

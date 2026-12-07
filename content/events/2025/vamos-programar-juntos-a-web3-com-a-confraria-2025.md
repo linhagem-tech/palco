@@ -2,6 +2,7 @@
 name: Vamos Programar Juntos a Web3 com a Confraria. (2025)
 slug: vamos-programar-juntos-a-web3-com-a-confraria-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-24"
 endDate: null
 timezone: America/Sao_Paulo

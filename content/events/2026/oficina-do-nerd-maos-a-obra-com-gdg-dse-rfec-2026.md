@@ -2,6 +2,7 @@
 name: "Oficina do NERD: Mãos à Obra com GDG - DSE - RFEC"
 slug: oficina-do-nerd-maos-a-obra-com-gdg-dse-rfec-2026
 status: confirmed
+kind: meetup
 startDate: "2026-11-11T15:00:00-03:00"
 endDate: "2026-11-11T18:24:33-03:00"
 timezone: America/Recife

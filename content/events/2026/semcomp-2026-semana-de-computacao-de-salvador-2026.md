@@ -2,6 +2,7 @@
 name: SEMCOMP 2026 - Semana de Computação de Salvador
 slug: semcomp-2026-semana-de-computacao-de-salvador-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-24"
 endDate: "2026-08-28"
 timezone: America/Sao_Paulo

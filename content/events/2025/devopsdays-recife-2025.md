@@ -2,6 +2,7 @@
 name: DevOpsDays Recife 2025
 slug: devopsdays-recife-2025
 status: confirmed
+kind: conference
 startDate: "2025-12-13"
 endDate: null
 timezone: America/Sao_Paulo

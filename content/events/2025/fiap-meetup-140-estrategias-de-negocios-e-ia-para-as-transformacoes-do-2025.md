@@ -2,6 +2,7 @@
 name: "FIAP Meetup #140: Estratégias de negócios e IA para as transformações do mercado (2025)"
 slug: fiap-meetup-140-estrategias-de-negocios-e-ia-para-as-transformacoes-do-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-18"
 endDate: null
 timezone: America/Sao_Paulo

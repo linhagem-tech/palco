@@ -2,6 +2,7 @@
 name: DevOpsDays Juiz de Fora 2024
 slug: devopsdays-juiz-de-fora-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-05"
 endDate: "2024-07-06"
 timezone: America/Sao_Paulo

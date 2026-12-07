@@ -2,6 +2,7 @@
 name: Tech Woman (2025)
 slug: tech-woman-2025
 status: confirmed
+kind: meetup
 startDate: "2025-07-26"
 endDate: null
 timezone: America/Sao_Paulo

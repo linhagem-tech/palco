@@ -2,6 +2,7 @@
 name: DevFest Triângulo 2026
 slug: devfest-triangulo-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-31"
 endDate: "2026-10-31"
 timezone: America/Sao_Paulo

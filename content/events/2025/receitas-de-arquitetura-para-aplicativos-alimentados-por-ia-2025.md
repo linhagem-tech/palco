@@ -2,6 +2,7 @@
 name: Receitas de arquitetura para aplicativos alimentados por IA (2025)
 slug: receitas-de-arquitetura-para-aplicativos-alimentados-por-ia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-17"
 endDate: null
 timezone: America/Sao_Paulo

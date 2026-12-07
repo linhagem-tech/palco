@@ -2,6 +2,7 @@
 name: Papo sobre AGNO e o incidente OpenAI x Hugging Face
 slug: papo-sobre-agno-e-o-incidente-openai-x-hugging-face-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-17T20:00:00-03:00"
 endDate: "2026-12-17T22:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: EmTech Brasil 2026
 slug: emtech-brasil-2026
 status: confirmed
+kind: meetup
 startDate: "2026-11-16"
 endDate: null
 timezone: America/Sao_Paulo

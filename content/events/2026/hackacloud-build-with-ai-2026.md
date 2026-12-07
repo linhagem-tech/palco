@@ -2,6 +2,7 @@
 name: Hackacloud + Build With AI
 slug: hackacloud-build-with-ai-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-08T19:00:00-03:00"
 endDate: "2026-05-09T10:30:00-03:00"
 timezone: America/Sao_Paulo

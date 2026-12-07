@@ -2,6 +2,7 @@
 name: Mind The Sec (2024)
 slug: mind-the-sec-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-17"
 endDate: "2024-09-19"
 timezone: America/Sao_Paulo

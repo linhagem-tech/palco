@@ -2,6 +2,7 @@
 name: Front in Floripa 2026
 slug: front-in-floripa-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-28"
 endDate: "2026-11-28"
 timezone: America/Sao_Paulo

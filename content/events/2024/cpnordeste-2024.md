@@ -2,6 +2,7 @@
 name: CPNordeste 2024
 slug: cpnordeste-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-04"
 endDate: "2024-09-08"
 timezone: America/Sao_Paulo

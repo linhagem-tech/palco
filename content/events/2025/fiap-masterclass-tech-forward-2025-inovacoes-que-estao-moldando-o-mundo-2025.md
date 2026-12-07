@@ -2,6 +2,7 @@
 name: "FIAP - Masterclass Tech Forward 2025: inovações que estão moldando o mundo"
 slug: fiap-masterclass-tech-forward-2025-inovacoes-que-estao-moldando-o-mundo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-26"
 endDate: null
 timezone: America/Sao_Paulo

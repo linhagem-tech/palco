@@ -2,6 +2,7 @@
 name: "JS Builder meetup #03 with Rizel Scarlett"
 slug: js-builder-meetup-03-with-rizel-scarlett-2024
 status: confirmed
+kind: meetup
 startDate: "2024-07-17T21:00:00+00:00"
 endDate: "2024-07-17T22:00:00+00:00"
 timezone: America/Sao_Paulo

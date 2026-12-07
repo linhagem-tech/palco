@@ -2,6 +2,7 @@
 name: TDC Experience Rio Innovation Week | Píer Mauá (2026)
 slug: tdc-experience-rio-innovation-week-pier-maua-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-05"
 endDate: "2026-08-06"
 timezone: America/Sao_Paulo

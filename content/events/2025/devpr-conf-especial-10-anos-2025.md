@@ -2,6 +2,7 @@
 name: DevPR Conf - Especial 10 anos (2025)
 slug: devpr-conf-especial-10-anos-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-13"
 endDate: null
 timezone: America/Sao_Paulo

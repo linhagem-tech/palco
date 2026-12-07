@@ -2,6 +2,7 @@
 name: Devfest + The Developer's Life Weekend - Edição Campo Mourão
 slug: devfest-the-developer-s-life-weekend-edicao-campo-mourao-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-15T09:00:32-03:00"
 endDate: "2026-10-17T18:00:32-03:00"
 timezone: America/Sao_Paulo

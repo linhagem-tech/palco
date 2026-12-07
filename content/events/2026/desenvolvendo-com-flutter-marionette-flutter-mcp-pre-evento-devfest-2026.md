@@ -2,6 +2,7 @@
 name: Desenvolvendo com Flutter + marionette_flutter MCP  [ Pré-evento DevFest Pelotas 2026 ]
 slug: desenvolvendo-com-flutter-marionette-flutter-mcp-pre-evento-devfest-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-06T20:00:00-03:00"
 endDate: "2026-10-06T21:30:00-03:00"
 timezone: America/Sao_Paulo

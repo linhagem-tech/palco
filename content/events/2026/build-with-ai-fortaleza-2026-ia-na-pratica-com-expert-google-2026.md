@@ -2,6 +2,7 @@
 name: Build With AI - Fortaleza 2026 IA na prática com Expert Google
 slug: build-with-ai-fortaleza-2026-ia-na-pratica-com-expert-google-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-04T08:30:00-03:00"
 endDate: "2026-04-04T12:00:00-03:00"
 timezone: America/Fortaleza

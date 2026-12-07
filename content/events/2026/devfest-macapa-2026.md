@@ -2,6 +2,7 @@
 name: DevFest Macapá
 slug: devfest-macapa-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-28T09:00:00-03:00"
 endDate: "2026-11-28T17:00:00-03:00"
 timezone: America/Belem

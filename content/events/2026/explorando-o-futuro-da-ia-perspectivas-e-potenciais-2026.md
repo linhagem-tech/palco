@@ -2,6 +2,7 @@
 name: "Explorando o Futuro da IA: Perspectivas e Potenciais"
 slug: explorando-o-futuro-da-ia-perspectivas-e-potenciais-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-17T12:09:52-03:00"
 endDate: "2026-09-17T13:09:52-03:00"
 timezone: America/Sao_Paulo

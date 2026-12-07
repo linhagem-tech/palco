@@ -2,6 +2,7 @@
 name: Build With IA - Product Blueprint!
 slug: build-with-ia-product-blueprint-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-30T08:00:34-04:00"
 endDate: "2026-04-30T18:00:00-04:00"
 timezone: America/Porto_Velho

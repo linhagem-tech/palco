@@ -2,6 +2,7 @@
 name: XLIV Congresso da Sociedade Brasileira de Computação (CSBC 2024)
 slug: xliv-congresso-da-sociedade-brasileira-de-computacao-csbc-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-21"
 endDate: "2024-07-25"
 timezone: America/Sao_Paulo

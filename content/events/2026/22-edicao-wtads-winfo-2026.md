@@ -2,6 +2,7 @@
 name: 22º EDIÇÃO - WTADS/WINFO
 slug: 22-edicao-wtads-winfo-2026
 status: confirmed
+kind: conference
 startDate: "2026-07-07T09:00:00-03:00"
 endDate: "2026-07-09T20:00:00-03:00"
 timezone: America/Fortaleza

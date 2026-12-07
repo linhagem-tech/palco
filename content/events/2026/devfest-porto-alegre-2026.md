@@ -2,6 +2,7 @@
 name: DevFest Porto Alegre 2026
 slug: devfest-porto-alegre-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-31"
 endDate: null
 timezone: America/Sao_Paulo

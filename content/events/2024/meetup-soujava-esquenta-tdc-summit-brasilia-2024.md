@@ -2,6 +2,7 @@
 name: Meetup SouJava + Esquenta TDC Summit Brasília (2024)
 slug: meetup-soujava-esquenta-tdc-summit-brasilia-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-09"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: SGRio 2023
 slug: sgrio-2023
 status: confirmed
+kind: conference
 startDate: "2023-03-09"
 endDate: "2023-03-11"
 timezone: America/Sao_Paulo

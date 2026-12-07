@@ -2,6 +2,7 @@
 name: "Build With AI: Hands-on Codelab Experience"
 slug: build-with-ai-hands-on-codelab-experience-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-23T09:00:00-03:00"
 endDate: "2026-05-23T13:00:00-03:00"
 timezone: America/Bahia

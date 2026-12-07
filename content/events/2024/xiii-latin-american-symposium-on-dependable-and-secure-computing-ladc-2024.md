@@ -2,6 +2,7 @@
 name: XIII Latin-American Symposium on Dependable and Secure Computing (LADC 2024)
 slug: xiii-latin-american-symposium-on-dependable-and-secure-computing-ladc-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-26"
 endDate: "2024-11-29"
 timezone: America/Sao_Paulo

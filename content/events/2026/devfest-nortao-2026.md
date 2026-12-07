@@ -2,6 +2,7 @@
 name: DevFest Nortão 2026
 slug: devfest-nortao-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-04T18:00:35-04:00"
 endDate: "2026-12-05T18:00:00-04:00"
 timezone: America/Cuiaba

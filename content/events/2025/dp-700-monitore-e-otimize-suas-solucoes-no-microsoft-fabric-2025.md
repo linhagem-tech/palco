@@ -2,6 +2,7 @@
 name: "DP-700: Monitore e Otimize suas Soluções no Microsoft Fabric (2025)"
 slug: dp-700-monitore-e-otimize-suas-solucoes-no-microsoft-fabric-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-19"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: KCD Floripa 2024
 slug: kcd-floripa-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-06"
 endDate: null
 timezone: America/Sao_Paulo

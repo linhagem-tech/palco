@@ -2,6 +2,7 @@
 name: 16th Brazilian Symposium on Robotics (SBR 2024)
 slug: 16th-brazilian-symposium-on-robotics-sbr-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-13"
 endDate: "2024-11-15"
 timezone: America/Sao_Paulo

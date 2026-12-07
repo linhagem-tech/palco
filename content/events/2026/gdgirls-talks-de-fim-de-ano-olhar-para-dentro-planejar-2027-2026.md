@@ -2,6 +2,7 @@
 name: "GDGirls talks de fim de ano: olhar para dentro, planejar 2027"
 slug: gdgirls-talks-de-fim-de-ano-olhar-para-dentro-planejar-2027-2026
 status: confirmed
+kind: meetup
 startDate: "2026-11-28T14:00:00-03:00"
 endDate: "2026-11-28T17:00:13-03:00"
 timezone: America/Sao_Paulo

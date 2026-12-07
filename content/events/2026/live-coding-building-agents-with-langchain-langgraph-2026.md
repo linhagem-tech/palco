@@ -2,6 +2,7 @@
 name: "Live coding: building agents with LangChain/LangGraph"
 slug: live-coding-building-agents-with-langchain-langgraph-2026
 status: confirmed
+kind: conference
 startDate: "2026-02-17T20:00:00-03:00"
 endDate: "2026-02-17T21:30:00-03:00"
 timezone: America/Sao_Paulo

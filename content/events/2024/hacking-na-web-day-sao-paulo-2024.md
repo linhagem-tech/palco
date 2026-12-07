@@ -2,6 +2,7 @@
 name: Hacking na Web Day São Paulo (2024)
 slug: hacking-na-web-day-sao-paulo-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-21"
 endDate: null
 timezone: America/Sao_Paulo

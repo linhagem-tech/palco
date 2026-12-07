@@ -2,6 +2,7 @@
 name: "Microsoft Reactor: AI Agents Hackathon Kickoff (2025)"
 slug: microsoft-reactor-ai-agents-hackathon-kickoff-2025
 status: confirmed
+kind: hackathon
 startDate: "2025-04-08"
 endDate: null
 timezone: America/Sao_Paulo

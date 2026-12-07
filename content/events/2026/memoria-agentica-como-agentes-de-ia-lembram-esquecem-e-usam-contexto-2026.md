@@ -2,6 +2,7 @@
 name: "Memória Agêntica: como agentes de IA lembram, esquecem e usam contexto"
 slug: memoria-agentica-como-agentes-de-ia-lembram-esquecem-e-usam-contexto-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-05T19:00:12-03:00"
 endDate: "2026-09-05T20:30:12-03:00"
 timezone: America/Recife

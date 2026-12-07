@@ -2,6 +2,7 @@
 name: Weni XP (2023)
 slug: weni-xp-2023
 status: confirmed
+kind: meetup
 startDate: "2023-01-28"
 endDate: null
 timezone: America/Sao_Paulo

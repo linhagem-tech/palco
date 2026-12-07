@@ -2,6 +2,7 @@
 name: Tosconf (2023)
 slug: tosconf-2023
 status: confirmed
+kind: conference
 startDate: "2023-03-18"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: XibéSec 2024
 slug: xibesec-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-23"
 endDate: null
 timezone: America/Sao_Paulo

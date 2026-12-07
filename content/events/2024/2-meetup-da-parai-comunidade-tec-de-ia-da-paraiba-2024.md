@@ -2,6 +2,7 @@
 name: 2º Meetup da PARAÍ - Comunidade Téc. de IA da Paraíba (2024)
 slug: 2-meetup-da-parai-comunidade-tec-de-ia-da-paraiba-2024
 status: confirmed
+kind: meetup
 startDate: "2024-02-20"
 endDate: null
 timezone: America/Sao_Paulo

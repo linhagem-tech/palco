@@ -2,6 +2,7 @@
 name: LINUXtips.local - Belém (2024)
 slug: linuxtips-local-belem-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-10"
 endDate: null
 timezone: America/Sao_Paulo

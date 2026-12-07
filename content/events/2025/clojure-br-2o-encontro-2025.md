@@ -2,6 +2,7 @@
 name: "[Clojure BR] 2o Encontro (2025)"
 slug: clojure-br-2o-encontro-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-22"
 endDate: null
 timezone: America/Sao_Paulo

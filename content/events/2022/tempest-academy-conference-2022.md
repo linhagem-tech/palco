@@ -2,6 +2,7 @@
 name: Tempest Academy Conference (2022)
 slug: tempest-academy-conference-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-22"
 endDate: "2022-11-23"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "HashiTalks: Deploy (2022)"
 slug: hashitalks-deploy-2022
 status: confirmed
+kind: conference
 startDate: "2022-12-07"
 endDate: "2022-12-08"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Licenciamento, Arquitetura e IA com Go - #97 (2025)"
 slug: licenciamento-arquitetura-e-ia-com-go-97-2025
 status: confirmed
+kind: meetup
 startDate: "2025-07-10"
 endDate: null
 timezone: America/Sao_Paulo

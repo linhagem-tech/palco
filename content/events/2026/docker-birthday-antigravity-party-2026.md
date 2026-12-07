@@ -2,6 +2,7 @@
 name: 🎂 Docker Birthday & Antigravity Party 🚀
 slug: docker-birthday-antigravity-party-2026
 status: confirmed
+kind: conference
 startDate: "2026-04-29T19:00:00-03:00"
 endDate: "2026-04-29T21:00:00-03:00"
 timezone: America/Sao_Paulo

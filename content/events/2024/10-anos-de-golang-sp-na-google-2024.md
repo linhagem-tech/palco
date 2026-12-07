@@ -2,6 +2,7 @@
 name: 10 Anos de Golang SP na Google (2024)
 slug: 10-anos-de-golang-sp-na-google-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-11"
 endDate: null
 timezone: America/Sao_Paulo

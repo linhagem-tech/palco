@@ -2,6 +2,7 @@
 name: PHPeste 2024
 slug: phpeste-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-23"
 endDate: "2024-11-24"
 timezone: America/Sao_Paulo

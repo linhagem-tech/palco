@@ -2,6 +2,7 @@
 name: AWS Community Day in Brasil (2022)
 slug: aws-community-day-in-brasil-2022
 status: confirmed
+kind: meetup
 startDate: "2022-11-05"
 endDate: null
 timezone: America/Sao_Paulo

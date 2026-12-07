@@ -2,6 +2,7 @@
 name: II SEMANA DA CIÊNCIA, TECNOLOGIA E ENGENHARIA - Unimontes/MG (2026)
 slug: ii-semana-da-ciencia-tecnologia-e-engenharia-unimontes-mg-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-18"
 endDate: "2026-05-22"
 timezone: America/Sao_Paulo

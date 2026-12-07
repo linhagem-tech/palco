@@ -2,6 +2,7 @@
 name: Código Carioca - 3ª Edição (2024)
 slug: codigo-carioca-3-edicao-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-23"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "DevFest Lauro de Freitas 2026: The Agentic Era"
 slug: devfest-lauro-de-freitas-2026-the-agentic-era-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-07T08:30:00-03:00"
 endDate: "2026-11-07T17:30:00-03:00"
 timezone: America/Bahia

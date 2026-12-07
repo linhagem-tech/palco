@@ -2,6 +2,7 @@
 name: XXXIX Simpósio Brasileiro de Banco de Dados (SBBD 2024)
 slug: xxxix-simposio-brasileiro-de-banco-de-dados-sbbd-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-14"
 endDate: "2024-10-17"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Build with AI: 1º Hackathon Cidade Sustentável – GDG Porto Velho"
 slug: build-with-ai-1-hackathon-cidade-sustentavel-gdg-porto-velho-2026
 status: confirmed
+kind: hackathon
 startDate: "2026-05-09T08:00:00-04:00"
 endDate: "2026-05-09T20:00:00-04:00"
 timezone: America/Porto_Velho

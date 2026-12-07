@@ -2,6 +2,7 @@
 name: CONFLOSS 2025
 slug: confloss-2025
 status: confirmed
+kind: conference
 startDate: "2025-08-18"
 endDate: "2025-08-23"
 timezone: America/Sao_Paulo

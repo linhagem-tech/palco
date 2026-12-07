@@ -2,6 +2,7 @@
 name: Simpósio Brasileiro de Cibersegurança - SBSeg 2025
 slug: simposio-brasileiro-de-ciberseguranca-sbseg-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-01"
 endDate: "2025-09-04"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Hacking Na Web Day - Florianópolis - 2025
 slug: hacking-na-web-day-florianopolis-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-16"
 endDate: null
 timezone: America/Sao_Paulo

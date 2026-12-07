@@ -2,6 +2,7 @@
 name: RubyConf (2022)
 slug: rubyconf-2022
 status: confirmed
+kind: meetup
 startDate: "2022-09-09"
 endDate: null
 timezone: America/Sao_Paulo

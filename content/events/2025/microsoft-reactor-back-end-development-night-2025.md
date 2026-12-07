@@ -2,6 +2,7 @@
 name: "Microsoft Reactor: Back-End Development Night 2025"
 slug: microsoft-reactor-back-end-development-night-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-11"
 endDate: null
 timezone: America/Sao_Paulo

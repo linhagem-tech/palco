@@ -2,6 +2,7 @@
 name: "SWP Summit #11 (2025)"
 slug: swp-summit-11-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-28"
 endDate: null
 timezone: America/Sao_Paulo

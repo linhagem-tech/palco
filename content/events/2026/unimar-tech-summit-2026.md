@@ -2,6 +2,7 @@
 name: Unimar Tech Summit 2026
 slug: unimar-tech-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-14T19:30:00-03:00"
 endDate: "2026-09-18T23:00:00-03:00"
 timezone: America/Sao_Paulo

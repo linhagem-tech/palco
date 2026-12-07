@@ -2,6 +2,7 @@
 name: iMendes Day 2026
 slug: imendes-day-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-26"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "DevFest Rio de Janeiro 2026: Inovação e Tecnologia"
 slug: devfest-rio-de-janeiro-2026-inovacao-e-tecnologia-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-14T08:00:00-03:00"
 endDate: "2026-11-14T18:00:00-03:00"
 timezone: Brazil/East

@@ -2,6 +2,7 @@
 name: Python Norte 2024
 slug: python-norte-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-27"
 endDate: "2024-09-28"
 timezone: America/Sao_Paulo

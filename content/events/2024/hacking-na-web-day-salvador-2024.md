@@ -2,6 +2,7 @@
 name: Hacking na Web Day Salvador (2024)
 slug: hacking-na-web-day-salvador-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-04"
 endDate: null
 timezone: America/Sao_Paulo

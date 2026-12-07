@@ -2,6 +2,7 @@
 name: "#1 Encontro Clojure BR - Nubank/SP (2024)"
 slug: 1-encontro-clojure-br-nubank-sp-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-13"
 endDate: null
 timezone: America/Sao_Paulo

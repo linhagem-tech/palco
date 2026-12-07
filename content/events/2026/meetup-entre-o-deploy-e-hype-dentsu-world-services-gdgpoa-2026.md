@@ -2,6 +2,7 @@
 name: "[meetup] Entre o deploy e hype | dentsu world services & gdgpoa"
 slug: meetup-entre-o-deploy-e-hype-dentsu-world-services-gdgpoa-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-17T19:00:00-03:00"
 endDate: "2026-09-17T22:00:00-03:00"
 timezone: America/Sao_Paulo

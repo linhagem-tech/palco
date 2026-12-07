@@ -2,6 +2,7 @@
 name: Frontin Elas Programam (2023)
 slug: frontin-elas-programam-2023
 status: confirmed
+kind: meetup
 startDate: "2023-04-29"
 endDate: null
 timezone: America/Sao_Paulo

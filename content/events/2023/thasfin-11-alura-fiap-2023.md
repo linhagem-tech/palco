@@ -2,6 +2,7 @@
 name: "Thasfin #11 | ALURA + FIAP (2023)"
 slug: thasfin-11-alura-fiap-2023
 status: confirmed
+kind: meetup
 startDate: "2023-10-31"
 endDate: null
 timezone: America/Sao_Paulo

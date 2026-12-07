@@ -2,6 +2,7 @@
 name: Criptofunk (2022)
 slug: criptofunk-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-11"
 endDate: "2022-11-12"
 timezone: America/Sao_Paulo

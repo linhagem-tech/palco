@@ -2,6 +2,7 @@
 name: Paraibajs (2026)
 slug: paraibajs-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-12"
 endDate: null
 timezone: America/Sao_Paulo

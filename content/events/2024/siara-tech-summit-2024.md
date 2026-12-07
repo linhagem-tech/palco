@@ -2,6 +2,7 @@
 name: Siará Tech Summit (2024)
 slug: siara-tech-summit-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-23"
 endDate: "2024-10-25"
 timezone: America/Sao_Paulo

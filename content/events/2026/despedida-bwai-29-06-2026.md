@@ -2,6 +2,7 @@
 name: Despedida BWAI - 29/06
 slug: despedida-bwai-29-06-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-29T19:15:00-03:00"
 endDate: "2026-06-29T21:45:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Cora Tech Meetup: IA no Desenvolvimento de Software (2026)"
 slug: cora-tech-meetup-ia-no-desenvolvimento-de-software-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-09T19:00:00-03:00"
 endDate: "2026-12-09T21:15:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: GDG Build with AI Caraguatatuba (2024)
 slug: gdg-build-with-ai-caraguatatuba-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-04"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: CPWeekendAracaju 2025
 slug: cpweekendaracaju-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-25"
 endDate: "2025-10-26"
 timezone: America/Sao_Paulo

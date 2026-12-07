@@ -2,6 +2,7 @@
 name: TDC Future (2022)
 slug: tdc-future-2022
 status: confirmed
+kind: conference
 startDate: "2022-12-06"
 endDate: "2022-12-08"
 timezone: America/Sao_Paulo

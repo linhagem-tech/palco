@@ -2,6 +2,7 @@
 name: JSConf Brasil 2026
 slug: jsconf-brasil-2026
 status: confirmed
+kind: meetup
 startDate: "2026-11-28"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: AWS Innovate Generative AI + Data (2024)
 slug: aws-innovate-generative-ai-data-2024
 status: confirmed
+kind: conference
 startDate: "2024-04-23"
 endDate: "2024-04-24"
 timezone: America/Sao_Paulo

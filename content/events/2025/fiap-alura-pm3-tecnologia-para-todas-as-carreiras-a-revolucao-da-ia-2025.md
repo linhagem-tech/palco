@@ -2,6 +2,7 @@
 name: "FIAP + Alura + PM3: Tecnologia para todas as carreiras - a revolução da IA (2025)"
 slug: fiap-alura-pm3-tecnologia-para-todas-as-carreiras-a-revolucao-da-ia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-21"
 endDate: null
 timezone: America/Sao_Paulo

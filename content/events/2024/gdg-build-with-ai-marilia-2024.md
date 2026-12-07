@@ -2,6 +2,7 @@
 name: GDG Build With AI Marília (2024)
 slug: gdg-build-with-ai-marilia-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-09"
 endDate: null
 timezone: America/Sao_Paulo

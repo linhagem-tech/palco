@@ -2,6 +2,7 @@
 name: Construindo produtos com IA Generativa (2025)
 slug: construindo-produtos-com-ia-generativa-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-06"
 endDate: null
 timezone: America/Sao_Paulo

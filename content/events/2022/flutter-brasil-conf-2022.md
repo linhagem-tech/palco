@@ -2,6 +2,7 @@
 name: Flutter Brasil Conf 2022
 slug: flutter-brasil-conf-2022
 status: confirmed
+kind: conference
 startDate: "2022-10-06"
 endDate: null
 timezone: America/Sao_Paulo

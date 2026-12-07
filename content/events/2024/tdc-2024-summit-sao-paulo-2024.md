@@ -2,6 +2,7 @@
 name: TDC 2024 Summit - São Paulo
 slug: tdc-2024-summit-sao-paulo-2024
 status: confirmed
+kind: conference
 startDate: "2024-03-26"
 endDate: "2024-03-27"
 timezone: America/Sao_Paulo

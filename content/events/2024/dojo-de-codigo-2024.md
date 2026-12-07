@@ -2,6 +2,7 @@
 name: Dojo de Código (2024)
 slug: dojo-de-codigo-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-09"
 endDate: null
 timezone: America/Sao_Paulo

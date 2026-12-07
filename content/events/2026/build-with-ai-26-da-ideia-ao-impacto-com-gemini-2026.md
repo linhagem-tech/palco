@@ -2,6 +2,7 @@
 name: "Build with AI'26: Da Ideia ao Impacto com Gemini 🚀"
 slug: build-with-ai-26-da-ideia-ao-impacto-com-gemini-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-22T14:00:00-03:00"
 endDate: "2026-06-22T17:30:00-03:00"
 timezone: America/Fortaleza

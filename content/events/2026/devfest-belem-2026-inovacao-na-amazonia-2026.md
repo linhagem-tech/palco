@@ -2,6 +2,7 @@
 name: "Devfest Belém 2026: Inovação na Amazônia"
 slug: devfest-belem-2026-inovacao-na-amazonia-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-28T08:00:43-03:00"
 endDate: "2026-11-28T18:00:00-03:00"
 timezone: America/Belem

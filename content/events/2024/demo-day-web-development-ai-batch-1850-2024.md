@@ -2,6 +2,7 @@
 name: "DEMO DAY: Web Development & AI - Batch #1850 (2024)"
 slug: demo-day-web-development-ai-batch-1850-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-13"
 endDate: null
 timezone: America/Sao_Paulo

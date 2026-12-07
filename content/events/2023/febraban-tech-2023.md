@@ -2,6 +2,7 @@
 name: FEBRABAN TECH (2023)
 slug: febraban-tech-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-27"
 endDate: "2023-06-29"
 timezone: America/Sao_Paulo

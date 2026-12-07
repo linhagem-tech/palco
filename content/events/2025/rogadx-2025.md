@@ -2,6 +2,7 @@
 name: RogaDX (2025)
 slug: rogadx-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-12"
 endDate: null
 timezone: America/Sao_Paulo

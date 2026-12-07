@@ -2,6 +2,7 @@
 name: TRINCA Talks | Carreiras na TI (2024)
 slug: trinca-talks-carreiras-na-ti-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-13"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Meetup Cloud Girls - FiberX - Huawei (2022)
 slug: meetup-cloud-girls-fiberx-huawei-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-18"
 endDate: null
 timezone: America/Sao_Paulo

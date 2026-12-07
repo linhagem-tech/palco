@@ -2,6 +2,7 @@
 name: Staff+ Conference_BR (2024)
 slug: staff-conference-br-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-03"
 endDate: "2024-10-04"
 timezone: America/Sao_Paulo

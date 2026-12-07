@@ -2,6 +2,7 @@
 name: 112º Meetup AWS UG SP - O Jogo da Inspeção na AWS (2025)
 slug: 112-meetup-aws-ug-sp-o-jogo-da-inspecao-na-aws-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-29"
 endDate: null
 timezone: America/Sao_Paulo

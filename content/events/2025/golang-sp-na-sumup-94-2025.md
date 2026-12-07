@@ -2,6 +2,7 @@
 name: "Golang SP na SumUp - #94 (2025)"
 slug: golang-sp-na-sumup-94-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-26"
 endDate: null
 timezone: America/Sao_Paulo

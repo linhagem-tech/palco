@@ -2,6 +2,7 @@
 name: Tecnopuc Experience 2025
 slug: tecnopuc-experience-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-30"
 endDate: null
 timezone: America/Sao_Paulo

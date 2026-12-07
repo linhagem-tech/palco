@@ -2,6 +2,7 @@
 name: Codecon Summit (2025)
 slug: codecon-summit-2025
 status: confirmed
+kind: conference
 startDate: "2025-07-18"
 endDate: "2025-07-19"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Febraban Tech 2024
 slug: febraban-tech-2024
 status: confirmed
+kind: conference
 startDate: "2024-06-25"
 endDate: "2024-06-27"
 timezone: America/Sao_Paulo

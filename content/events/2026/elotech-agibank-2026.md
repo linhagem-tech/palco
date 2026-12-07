@@ -2,6 +2,7 @@
 name: EloTech Agibank
 slug: elotech-agibank-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-01T08:00:00-03:00"
 endDate: "2026-08-01T13:00:00-03:00"
 timezone: America/Sao_Paulo

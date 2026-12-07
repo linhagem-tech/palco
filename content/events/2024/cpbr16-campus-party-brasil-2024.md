@@ -2,6 +2,7 @@
 name: CPBR16 | Campus Party Brasil 2024
 slug: cpbr16-campus-party-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-09"
 endDate: "2024-07-14"
 timezone: America/Sao_Paulo

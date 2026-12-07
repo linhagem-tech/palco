@@ -2,6 +2,7 @@
 name: DevFest Rio de Janeiro 2025
 slug: devfest-rio-de-janeiro-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-08"
 endDate: null
 timezone: America/Sao_Paulo

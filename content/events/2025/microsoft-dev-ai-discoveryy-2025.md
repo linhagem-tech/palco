@@ -2,6 +2,7 @@
 name: Microsoft Dev & AI discoveryy (2025)
 slug: microsoft-dev-ai-discoveryy-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-11"
 endDate: "2025-06-12"
 timezone: America/Sao_Paulo

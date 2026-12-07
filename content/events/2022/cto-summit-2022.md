@@ -2,6 +2,7 @@
 name: CTO Summit (2022)
 slug: cto-summit-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-08"
 endDate: "2022-11-09"
 timezone: America/Sao_Paulo

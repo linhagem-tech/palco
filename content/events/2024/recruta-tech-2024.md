@@ -2,6 +2,7 @@
 name: Recruta Tech (2024)
 slug: recruta-tech-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-05"
 endDate: null
 timezone: America/Sao_Paulo

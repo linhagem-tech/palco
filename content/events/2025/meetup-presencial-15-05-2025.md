@@ -2,6 +2,7 @@
 name: Meetup Presencial - 15/05
 slug: meetup-presencial-15-05-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-15T22:00:00+00:00"
 endDate: "2025-05-16T01:00:00+00:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: FrontEnd Day - Fortaleza 2025
 slug: frontend-day-fortaleza-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-20"
 endDate: null
 timezone: America/Sao_Paulo

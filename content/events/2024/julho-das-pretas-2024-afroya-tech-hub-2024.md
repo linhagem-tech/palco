@@ -2,6 +2,7 @@
 name: Julho das Pretas 2024 - Afroya Tech Hub
 slug: julho-das-pretas-2024-afroya-tech-hub-2024
 status: confirmed
+kind: meetup
 startDate: "2024-07-24"
 endDate: null
 timezone: America/Sao_Paulo

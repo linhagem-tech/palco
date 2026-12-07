@@ -2,6 +2,7 @@
 name: Agile Trends 2027
 slug: agile-trends-2027
 status: confirmed
+kind: conference
 startDate: "2027-05-04"
 endDate: "2027-05-07"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Google Build with AI Agreste’26 Kickoff
 slug: google-build-with-ai-agreste-26-kickoff-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-15T14:00:00-03:00"
 endDate: "2026-04-15T17:00:00-03:00"
 timezone: America/Fortaleza

@@ -2,6 +2,7 @@
 name: GDG Build With AI - Jaraguá do Sul (2024)
 slug: gdg-build-with-ai-jaragua-do-sul-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-03"
 endDate: null
 timezone: America/Sao_Paulo

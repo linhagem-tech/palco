@@ -2,6 +2,7 @@
 name: "GitHub: Open Source Friday Brasil, com Bruno Rocha, mantenedor do Marmite (2025)"
 slug: github-open-source-friday-brasil-com-bruno-rocha-mantenedor-do-marmite-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-18"
 endDate: null
 timezone: America/Sao_Paulo

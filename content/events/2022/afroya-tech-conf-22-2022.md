@@ -2,6 +2,7 @@
 name: Afroya Tech Conf 22
 slug: afroya-tech-conf-22-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-05"
 endDate: null
 timezone: America/Sao_Paulo

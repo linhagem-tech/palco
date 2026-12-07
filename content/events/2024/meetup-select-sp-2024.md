@@ -2,6 +2,7 @@
 name: Meetup Select SP (2024)
 slug: meetup-select-sp-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-26"
 endDate: null
 timezone: America/Sao_Paulo

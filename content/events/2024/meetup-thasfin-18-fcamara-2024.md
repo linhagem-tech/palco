@@ -2,6 +2,7 @@
 name: "Meetup Thasfin #18 | Fcamara (2024)"
 slug: meetup-thasfin-18-fcamara-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-20"
 endDate: null
 timezone: America/Sao_Paulo

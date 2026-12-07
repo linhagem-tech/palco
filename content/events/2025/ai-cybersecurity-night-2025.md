@@ -2,6 +2,7 @@
 name: AI Cybersecurity Night 2025
 slug: ai-cybersecurity-night-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-14"
 endDate: null
 timezone: America/Sao_Paulo

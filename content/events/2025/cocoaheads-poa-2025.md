@@ -2,6 +2,7 @@
 name: CocoaHeads POA (2025)
 slug: cocoaheads-poa-2025
 status: confirmed
+kind: meetup
 startDate: "2025-12-18"
 endDate: null
 timezone: America/Sao_Paulo

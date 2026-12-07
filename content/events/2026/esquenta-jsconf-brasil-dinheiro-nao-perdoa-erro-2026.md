@@ -2,6 +2,7 @@
 name: "[Esquenta JSConf Brasil] Dinheiro Não Perdoa Erro"
 slug: esquenta-jsconf-brasil-dinheiro-nao-perdoa-erro-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-02T22:00:00+00:00"
 endDate: "2026-09-02T23:00:00+00:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Uso consciente de IA: da construção de carreira à Análise de Dados"
 slug: uso-consciente-de-ia-da-construcao-de-carreira-a-analise-de-dados-2026
 status: confirmed
+kind: conference
 startDate: "2026-02-24T19:00:00-03:00"
 endDate: "2026-02-24T21:30:00-03:00"
 timezone: America/Maceio

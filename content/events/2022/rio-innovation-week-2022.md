@@ -2,6 +2,7 @@
 name: Rio Innovation Week (2022)
 slug: rio-innovation-week-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-08"
 endDate: "2022-11-11"
 timezone: America/Sao_Paulo

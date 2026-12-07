@@ -2,6 +2,7 @@
 name: Imersão Presencial em Análise de dados (2024)
 slug: imersao-presencial-em-analise-de-dados-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-28"
 endDate: "2024-09-29"
 timezone: America/Sao_Paulo

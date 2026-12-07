@@ -2,6 +2,7 @@
 name: The Developer's Life Weekend (2024)
 slug: the-developer-s-life-weekend-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-09"
 endDate: null
 timezone: America/Sao_Paulo

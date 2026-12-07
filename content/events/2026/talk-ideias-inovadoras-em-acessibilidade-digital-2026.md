@@ -2,6 +2,7 @@
 name: "Talk: Ideias Inovadoras em Acessibilidade Digital"
 slug: talk-ideias-inovadoras-em-acessibilidade-digital-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-27T19:00:00-03:00"
 endDate: "2026-03-27T21:00:00-03:00"
 timezone: America/Fortaleza

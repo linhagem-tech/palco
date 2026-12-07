@@ -2,6 +2,7 @@
 name: Front in Sampa (2024)
 slug: front-in-sampa-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-19"
 endDate: null
 timezone: America/Sao_Paulo

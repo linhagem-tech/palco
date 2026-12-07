@@ -2,6 +2,7 @@
 name: Ignite Lab - React (2022)
 slug: ignite-lab-react-2022
 status: confirmed
+kind: conference
 startDate: "2022-10-10"
 endDate: "2022-10-12"
 timezone: America/Sao_Paulo

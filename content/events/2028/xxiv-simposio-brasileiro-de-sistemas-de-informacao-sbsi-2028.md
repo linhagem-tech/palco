@@ -2,6 +2,7 @@
 name: XXIV Simpósio Brasileiro de Sistemas de Informação (SBSI 2028)
 slug: xxiv-simposio-brasileiro-de-sistemas-de-informacao-sbsi-2028
 status: confirmed
+kind: conference
 startDate: "2028-05-22"
 endDate: "2028-05-25"
 timezone: America/Sao_Paulo

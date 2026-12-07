@@ -2,6 +2,7 @@
 name: "Conexão com o Mercado: Desenvolvedores em Vitória da Conquista"
 slug: conexao-com-o-mercado-desenvolvedores-em-vitoria-da-conquista-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-01T19:00:00-03:00"
 endDate: "2026-11-01T22:00:00-03:00"
 timezone: America/Sao_Paulo

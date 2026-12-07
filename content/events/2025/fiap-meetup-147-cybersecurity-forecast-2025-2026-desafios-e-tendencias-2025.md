@@ -2,6 +2,7 @@
 name: "FIAP Meetup #147: Cybersecurity Forecast 2025/2026: desafios e tendências"
 slug: fiap-meetup-147-cybersecurity-forecast-2025-2026-desafios-e-tendencias-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-14"
 endDate: null
 timezone: America/Sao_Paulo

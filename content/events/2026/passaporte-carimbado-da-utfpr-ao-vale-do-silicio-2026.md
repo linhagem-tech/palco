@@ -2,6 +2,7 @@
 name: "Passaporte Carimbado: Da UTFPR ao Vale do Silício"
 slug: passaporte-carimbado-da-utfpr-ao-vale-do-silicio-2026
 status: confirmed
+kind: meetup
 startDate: "2026-07-08T19:00:00-03:00"
 endDate: "2026-07-08T20:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Build with AI - São José dos Campos (Tarde)
 slug: build-with-ai-sao-jose-dos-campos-tarde-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-23T14:00:00-03:00"
 endDate: "2026-05-23T17:00:00-03:00"
 timezone: America/Sao_Paulo

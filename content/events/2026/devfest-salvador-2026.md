@@ -2,6 +2,7 @@
 name: Devfest Salvador 2026
 slug: devfest-salvador-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-12T08:00:37-03:00"
 endDate: "2026-12-12T17:30:37-03:00"
 timezone: America/Bahia

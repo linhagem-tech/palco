@@ -2,6 +2,7 @@
 name: Bahia Tech Experience - BTX25 (2025)
 slug: bahia-tech-experience-btx25-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-02"
 endDate: "2025-10-04"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Mapas de calor (Heatmaps) com R
 slug: mapas-de-calor-heatmaps-com-r-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-14"
 endDate: null
 timezone: America/Sao_Paulo

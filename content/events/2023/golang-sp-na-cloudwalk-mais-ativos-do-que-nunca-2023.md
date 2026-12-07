@@ -2,6 +2,7 @@
 name: "Golang SP na Cloudwalk: Mais ativos do que nunca (2023)"
 slug: golang-sp-na-cloudwalk-mais-ativos-do-que-nunca-2023
 status: confirmed
+kind: meetup
 startDate: "2023-10-18"
 endDate: null
 timezone: America/Sao_Paulo

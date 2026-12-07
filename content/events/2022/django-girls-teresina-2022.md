@@ -2,6 +2,7 @@
 name: Django Girls Teresina (2022)
 slug: django-girls-teresina-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-15"
 endDate: null
 timezone: America/Sao_Paulo

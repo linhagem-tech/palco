@@ -2,6 +2,7 @@
 name: TDC Innovation (2023)
 slug: tdc-innovation-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-14"
 endDate: "2023-06-16"
 timezone: America/Sao_Paulo

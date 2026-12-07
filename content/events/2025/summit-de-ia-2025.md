@@ -2,6 +2,7 @@
 name: Summit de IA (2025)
 slug: summit-de-ia-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-05"
 endDate: null
 timezone: America/Sao_Paulo

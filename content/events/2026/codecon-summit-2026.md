@@ -2,6 +2,7 @@
 name: Codecon Summit 2026
 slug: codecon-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-14"
 endDate: "2026-08-15"
 timezone: America/Sao_Paulo

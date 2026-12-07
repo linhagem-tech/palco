@@ -2,6 +2,7 @@
 name: DevFest Rio de Janeiro 2026
 slug: devfest-rio-de-janeiro-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-14"
 endDate: "2026-11-14"
 timezone: America/Sao_Paulo

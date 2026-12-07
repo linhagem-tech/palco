@@ -2,6 +2,7 @@
 name: XXIV Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS 2024)
 slug: xxiv-simposio-brasileiro-de-computacao-aplicada-a-saude-sbcas-2024
 status: confirmed
+kind: conference
 startDate: "2024-06-25"
 endDate: "2024-06-28"
 timezone: America/Sao_Paulo

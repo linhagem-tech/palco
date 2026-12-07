@@ -2,6 +2,7 @@
 name: "Dev Paraná: Frontend Maringá na One Portaria (2025)"
 slug: dev-parana-frontend-maringa-na-one-portaria-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-29"
 endDate: null
 timezone: America/Sao_Paulo

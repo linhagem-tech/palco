@@ -2,6 +2,7 @@
 name: Da Preparação a uma Carreira Relevante
 slug: da-preparacao-a-uma-carreira-relevante-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-12T19:00:00-03:00"
 endDate: "2026-08-12T21:30:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: GDG Live - O Padrão Gringo | Introdução ao MuleSoft e construção de APIs com Anypoint Platform
 slug: gdg-live-o-padrao-gringo-introducao-ao-mulesoft-e-construcao-de-apis-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-28T19:00:00-03:00"
 endDate: "2026-04-28T20:30:00-03:00"
 timezone: America/Sao_Paulo

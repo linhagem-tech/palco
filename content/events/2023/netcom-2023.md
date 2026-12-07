@@ -2,6 +2,7 @@
 name: NETCOM (2023)
 slug: netcom-2023
 status: confirmed
+kind: conference
 startDate: "2023-08-01"
 endDate: "2023-08-03"
 timezone: America/Sao_Paulo

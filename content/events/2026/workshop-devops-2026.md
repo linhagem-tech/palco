@@ -2,6 +2,7 @@
 name: Workshop - devops
 slug: workshop-devops-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-29T08:00:17-03:00"
 endDate: "2026-08-29T13:00:17-03:00"
 timezone: America/Belem

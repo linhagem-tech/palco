@@ -2,6 +2,7 @@
 name: devTEC 2023
 slug: devtec-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-19"
 endDate: "2023-06-21"
 timezone: America/Sao_Paulo

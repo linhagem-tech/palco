@@ -2,6 +2,7 @@
 name: DevFest Presidente Prudente 2026
 slug: devfest-presidente-prudente-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-27T19:15:16-03:00"
 endDate: "2026-10-29T22:00:00-03:00"
 timezone: America/Sao_Paulo

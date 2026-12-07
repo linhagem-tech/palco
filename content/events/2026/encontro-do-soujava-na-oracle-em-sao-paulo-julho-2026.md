@@ -2,6 +2,7 @@
 name: Encontro do SouJava na Oracle em São Paulo - Julho/2026
 slug: encontro-do-soujava-na-oracle-em-sao-paulo-julho-2026
 status: confirmed
+kind: conference
 startDate: "2026-07-15T22:00:00+00:00"
 endDate: "2026-07-16T01:00:00+00:00"
 timezone: America/Sao_Paulo

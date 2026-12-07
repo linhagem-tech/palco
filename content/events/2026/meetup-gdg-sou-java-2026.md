@@ -2,6 +2,7 @@
 name: Meetup GDG + Sou Java
 slug: meetup-gdg-sou-java-2026
 status: confirmed
+kind: meetup
 startDate: "2026-02-07T09:00:00-03:00"
 endDate: "2026-02-07T12:00:00-03:00"
 timezone: America/Sao_Paulo

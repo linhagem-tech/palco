@@ -2,6 +2,7 @@
 name: RPA e AI CONGRESS RJ 2024
 slug: rpa-e-ai-congress-rj-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-20"
 endDate: "2024-08-21"
 timezone: America/Sao_Paulo

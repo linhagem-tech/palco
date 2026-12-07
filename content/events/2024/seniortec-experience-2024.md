@@ -2,6 +2,7 @@
 name: SeniorTec Experience 2024
 slug: seniortec-experience-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-25"
 endDate: null
 timezone: America/Sao_Paulo

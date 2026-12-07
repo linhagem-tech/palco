@@ -2,6 +2,7 @@
 name: DevOpsDays Porto Alegre 2025
 slug: devopsdays-porto-alegre-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-29"
 endDate: null
 timezone: America/Sao_Paulo

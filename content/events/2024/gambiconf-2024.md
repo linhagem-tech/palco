@@ -2,6 +2,7 @@
 name: GambiConf 2024
 slug: gambiconf-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-02"
 endDate: "2024-11-03"
 timezone: America/Sao_Paulo

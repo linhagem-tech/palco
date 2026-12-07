@@ -2,6 +2,7 @@
 name: DevOps Days Goiânia 2025
 slug: devops-days-goiania-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-15"
 endDate: null
 timezone: America/Sao_Paulo

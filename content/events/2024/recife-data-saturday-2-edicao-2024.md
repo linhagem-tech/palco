@@ -2,6 +2,7 @@
 name: Recife Data Saturday - 2ª Edição (2024)
 slug: recife-data-saturday-2-edicao-2024
 status: confirmed
+kind: conference
 startDate: "2024-03-16"
 endDate: null
 timezone: America/Sao_Paulo

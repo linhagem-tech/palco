@@ -2,6 +2,7 @@
 name: ElixirDays (2024)
 slug: elixirdays-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-25"
 endDate: "2024-05-26"
 timezone: America/Sao_Paulo

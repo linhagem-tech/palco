@@ -2,6 +2,7 @@
 name: Simpósio Brasileiro de Cibersegurança 2026
 slug: simposio-brasileiro-de-ciberseguranca-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-01"
 endDate: null
 timezone: America/Sao_Paulo

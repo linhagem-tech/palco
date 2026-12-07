@@ -2,6 +2,7 @@
 name: "[ MeetUp ] - 2º Tech Day do GDG Blumenau"
 slug: meetup-2-tech-day-do-gdg-blumenau-2026
 status: confirmed
+kind: meetup
 startDate: "2026-11-21T10:00:00-03:00"
 endDate: "2026-11-21T12:00:00-03:00"
 timezone: America/Sao_Paulo

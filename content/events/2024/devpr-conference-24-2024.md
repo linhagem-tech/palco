@@ -2,6 +2,7 @@
 name: DevPR Conference 24
 slug: devpr-conference-24-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-27"
 endDate: "2024-07-28"
 timezone: America/Sao_Paulo

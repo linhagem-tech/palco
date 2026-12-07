@@ -2,6 +2,7 @@
 name: Brasil - Imersão IA em Java! (2024)
 slug: brasil-imersao-ia-em-java-2024
 status: confirmed
+kind: meetup
 startDate: "2024-05-04"
 endDate: null
 timezone: America/Sao_Paulo

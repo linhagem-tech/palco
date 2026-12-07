@@ -2,6 +2,7 @@
 name: "FIAP Meetup - Chief Information Security Officer: desafios e experiências (2024)"
 slug: fiap-meetup-chief-information-security-officer-desafios-e-experiencias-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-27"
 endDate: null
 timezone: America/Sao_Paulo

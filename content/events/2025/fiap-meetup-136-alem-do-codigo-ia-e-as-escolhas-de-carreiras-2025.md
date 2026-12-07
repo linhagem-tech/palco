@@ -2,6 +2,7 @@
 name: "FIAP Meetup #136 - Além do código: IA e as escolhas de carreiras (2025)"
 slug: fiap-meetup-136-alem-do-codigo-ia-e-as-escolhas-de-carreiras-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-11"
 endDate: null
 timezone: America/Sao_Paulo

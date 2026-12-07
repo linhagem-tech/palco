@@ -2,6 +2,7 @@
 name: XXVI Symposium on Virtual and Augmented Reality (SVR 2024)
 slug: xxvi-symposium-on-virtual-and-augmented-reality-svr-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-01"
 endDate: "2024-10-03"
 timezone: America/Sao_Paulo

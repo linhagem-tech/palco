@@ -2,6 +2,7 @@
 name: PGConf.Brasil (2024)
 slug: pgconf-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-07"
 endDate: "2024-11-08"
 timezone: America/Sao_Paulo

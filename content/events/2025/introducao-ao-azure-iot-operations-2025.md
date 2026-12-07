@@ -2,6 +2,7 @@
 name: Introdução ao Azure IoT Operations (2025)
 slug: introducao-ao-azure-iot-operations-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-29"
 endDate: null
 timezone: America/Sao_Paulo

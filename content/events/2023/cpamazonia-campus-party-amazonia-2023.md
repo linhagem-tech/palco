@@ -2,6 +2,7 @@
 name: CPAmazônia – Campus Party Amazônia 2023
 slug: cpamazonia-campus-party-amazonia-2023
 status: confirmed
+kind: conference
 startDate: "2023-10-11"
 endDate: "2023-10-15"
 timezone: America/Sao_Paulo

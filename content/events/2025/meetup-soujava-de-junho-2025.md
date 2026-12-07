@@ -2,6 +2,7 @@
 name: Meetup SouJava de Junho (2025)
 slug: meetup-soujava-de-junho-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-16"
 endDate: null
 timezone: America/Sao_Paulo

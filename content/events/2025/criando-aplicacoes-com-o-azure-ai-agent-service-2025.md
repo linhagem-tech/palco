@@ -2,6 +2,7 @@
 name: Criando aplicações com o Azure AI Agent Service (2025)
 slug: criando-aplicacoes-com-o-azure-ai-agent-service-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-09"
 endDate: null
 timezone: America/Sao_Paulo

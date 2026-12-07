@@ -2,6 +2,7 @@
 name: Qlik Meetup Recife - Tudo o que você sempre quis saber sobre o AutoML (2025)
 slug: qlik-meetup-recife-tudo-o-que-voce-sempre-quis-saber-sobre-o-automl-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-25"
 endDate: null
 timezone: America/Sao_Paulo

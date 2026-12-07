@@ -2,6 +2,7 @@
 name: II Modelagem Computacional Sertão Mineiro (2025)
 slug: ii-modelagem-computacional-sertao-mineiro-2025
 status: confirmed
+kind: conference
 startDate: "2025-08-14"
 endDate: "2025-08-16"
 timezone: America/Sao_Paulo

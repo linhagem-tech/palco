@@ -2,6 +2,7 @@
 name: JoomlaDay Brasil 2024
 slug: joomladay-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-16"
 endDate: "2024-11-17"
 timezone: America/Sao_Paulo

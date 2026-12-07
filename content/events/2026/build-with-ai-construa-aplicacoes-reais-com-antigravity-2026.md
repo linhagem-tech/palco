@@ -2,6 +2,7 @@
 name: Build with AI - Construa aplicações reais com Antigravity
 slug: build-with-ai-construa-aplicacoes-reais-com-antigravity-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-11T13:00:00-03:00"
 endDate: "2026-04-11T19:00:00-03:00"
 timezone: America/Sao_Paulo

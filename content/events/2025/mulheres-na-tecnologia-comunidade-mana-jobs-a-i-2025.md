@@ -2,6 +2,7 @@
 name: Mulheres na Tecnologia - Comunidade Mana Jobs A.I (2025)
 slug: mulheres-na-tecnologia-comunidade-mana-jobs-a-i-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-04"
 endDate: null
 timezone: America/Sao_Paulo

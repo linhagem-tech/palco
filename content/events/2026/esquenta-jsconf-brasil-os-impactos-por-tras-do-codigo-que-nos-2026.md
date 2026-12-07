@@ -2,6 +2,7 @@
 name: "[Esquenta JSConf Brasil] Os impactos por trás do código que nós construímos"
 slug: esquenta-jsconf-brasil-os-impactos-por-tras-do-codigo-que-nos-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-29T22:00:00+00:00"
 endDate: "2026-09-29T23:00:00+00:00"
 timezone: America/Sao_Paulo

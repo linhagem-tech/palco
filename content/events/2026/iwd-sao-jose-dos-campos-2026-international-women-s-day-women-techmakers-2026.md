@@ -2,6 +2,7 @@
 name: IWD São José dos Campos 2026 – International Women’s Day | Women Techmakers
 slug: iwd-sao-jose-dos-campos-2026-international-women-s-day-women-techmakers-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-28T08:30:00-03:00"
 endDate: "2026-03-28T13:30:00-03:00"
 timezone: America/Sao_Paulo

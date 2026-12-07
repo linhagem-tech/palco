@@ -2,6 +2,7 @@
 name: Natal do SouJava na Oracle (2024)
 slug: natal-do-soujava-na-oracle-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-18"
 endDate: null
 timezone: America/Sao_Paulo

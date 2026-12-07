@@ -2,6 +2,7 @@
 name: XV Escola Regional de Alto Desempenho de São Paulo (ERAD-SP 2024)
 slug: xv-escola-regional-de-alto-desempenho-de-sao-paulo-erad-sp-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-16"
 endDate: "2024-05-18"
 timezone: America/Sao_Paulo

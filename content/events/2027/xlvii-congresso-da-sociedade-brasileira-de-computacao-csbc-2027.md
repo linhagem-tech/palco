@@ -2,6 +2,7 @@
 name: XLVII Congresso da Sociedade Brasileira de Computação (CSBC 2027)
 slug: xlvii-congresso-da-sociedade-brasileira-de-computacao-csbc-2027
 status: confirmed
+kind: conference
 startDate: "2027-08-01"
 endDate: "2027-08-05"
 timezone: America/Sao_Paulo

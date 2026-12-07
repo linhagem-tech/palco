@@ -2,6 +2,7 @@
 name: "DevPR: Meetup C# (2024)"
 slug: devpr-meetup-c-2024
 status: confirmed
+kind: meetup
 startDate: "2024-09-11"
 endDate: null
 timezone: America/Sao_Paulo

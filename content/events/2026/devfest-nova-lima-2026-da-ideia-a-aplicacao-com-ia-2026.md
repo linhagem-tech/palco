@@ -2,6 +2,7 @@
 name: "DevFest Nova Lima 2026: Da ideia à aplicação com IA"
 slug: devfest-nova-lima-2026-da-ideia-a-aplicacao-com-ia-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-12T09:00:00-03:00"
 endDate: "2026-12-12T15:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Analytics Summit Presencial 2026
 slug: analytics-summit-presencial-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-10T09:00:00-03:00"
 endDate: "2026-12-10T18:00:00-03:00"
 timezone: America/Sao_Paulo

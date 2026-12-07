@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Guarapuava (2025)"
 slug: devpr-na-estrada-guarapuava-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-11"
 endDate: null
 timezone: America/Sao_Paulo

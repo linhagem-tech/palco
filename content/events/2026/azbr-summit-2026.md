@@ -2,6 +2,7 @@
 name: AZBR Summit 2026
 slug: azbr-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-14"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Mercado Livre Hacking Event 2025
 slug: mercado-livre-hacking-event-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-25"
 endDate: "2025-10-31"
 timezone: America/Sao_Paulo

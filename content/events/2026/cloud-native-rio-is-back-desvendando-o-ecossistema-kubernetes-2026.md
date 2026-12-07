@@ -2,6 +2,7 @@
 name: Cloud Native Rio is Back! Desvendando o Ecossistema Kubernetes
 slug: cloud-native-rio-is-back-desvendando-o-ecossistema-kubernetes-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-16T19:00:07-03:00"
 endDate: "2026-09-16T21:00:07-03:00"
 timezone: America/Sao_Paulo

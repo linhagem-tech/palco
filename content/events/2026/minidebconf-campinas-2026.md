@@ -2,6 +2,7 @@
 name: MiniDebconf Campinas 2026
 slug: minidebconf-campinas-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-25"
 endDate: null
 timezone: America/Sao_Paulo

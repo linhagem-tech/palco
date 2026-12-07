@@ -2,6 +2,7 @@
 name: GitTogether São Paulo (2025)
 slug: gittogether-sao-paulo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-27"
 endDate: null
 timezone: America/Sao_Paulo

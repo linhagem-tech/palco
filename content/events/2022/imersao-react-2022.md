@@ -2,6 +2,7 @@
 name: Imersão React (2022)
 slug: imersao-react-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-07"
 endDate: "2022-11-14"
 timezone: America/Sao_Paulo

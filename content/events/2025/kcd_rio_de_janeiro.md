@@ -2,6 +2,7 @@
 name: KCD Rio de Janeiro 2025
 slug: kcd-rio-de-janeiro-2025-cloud-2025
 status: confirmed
+kind: conference
 startDate: "2025-03-22T09:00:00-03:00"
 endDate: "2025-03-22T18:00:00-03:00"
 timezone: America/Sao_Paulo

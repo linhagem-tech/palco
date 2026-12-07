@@ -2,6 +2,7 @@
 name: PHP Community Summit (2023)
 slug: php-community-summit-2023
 status: confirmed
+kind: conference
 startDate: "2023-09-28"
 endDate: "2023-09-29"
 timezone: America/Sao_Paulo

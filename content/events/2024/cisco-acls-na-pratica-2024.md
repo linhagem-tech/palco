@@ -2,6 +2,7 @@
 name: Cisco ACLs na prática (2024)
 slug: cisco-acls-na-pratica-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-09"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Oracle Kube Connect (2024)
 slug: oracle-kube-connect-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-21"
 endDate: null
 timezone: America/Sao_Paulo

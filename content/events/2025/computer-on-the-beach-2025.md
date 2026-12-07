@@ -2,6 +2,7 @@
 name: Computer on the beach (2025)
 slug: computer-on-the-beach-2025
 status: confirmed
+kind: conference
 startDate: "2025-04-02"
 endDate: "2025-04-05"
 timezone: America/Sao_Paulo

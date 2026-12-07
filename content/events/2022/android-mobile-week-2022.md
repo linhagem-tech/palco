@@ -2,6 +2,7 @@
 name: Android Mobile Week (2022)
 slug: android-mobile-week-2022
 status: confirmed
+kind: conference
 startDate: "2022-10-18"
 endDate: "2022-10-19"
 timezone: America/Sao_Paulo

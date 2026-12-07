@@ -2,6 +2,7 @@
 name: App Growth Summit São Paulo 2024
 slug: app-growth-summit-sao-paulo-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-11"
 endDate: null
 timezone: America/Sao_Paulo

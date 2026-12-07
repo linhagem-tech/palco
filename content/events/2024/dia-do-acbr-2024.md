@@ -2,6 +2,7 @@
 name: Dia do ACBr (2024)
 slug: dia-do-acbr-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-08"
 endDate: "2024-11-09"
 timezone: America/Sao_Paulo

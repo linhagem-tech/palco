@@ -2,6 +2,7 @@
 name: "AI-Driven Pipeline: Construindo uma Solução de Dados com Databricks, GenAI e RAG (2025)"
 slug: ai-driven-pipeline-construindo-uma-solucao-de-dados-com-databricks-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-06"
 endDate: null
 timezone: America/Sao_Paulo

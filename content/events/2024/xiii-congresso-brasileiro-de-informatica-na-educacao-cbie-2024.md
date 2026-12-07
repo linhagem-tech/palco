@@ -2,6 +2,7 @@
 name: XIII Congresso Brasileiro de Informática na Educação (CBIE 2024)
 slug: xiii-congresso-brasileiro-de-informatica-na-educacao-cbie-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-04"
 endDate: "2024-11-08"
 timezone: America/Sao_Paulo

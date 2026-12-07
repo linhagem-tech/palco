@@ -2,6 +2,7 @@
 name: Latinoware 2026
 slug: latinoware-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-14"
 endDate: "2026-10-16"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Latinoware (2025)
 slug: latinoware-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-22"
 endDate: "2025-10-25"
 timezone: America/Sao_Paulo

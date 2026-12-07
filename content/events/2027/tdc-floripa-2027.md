@@ -1,6 +1,7 @@
 ---
 name: TDC Floripa 2027
 status: announced
+kind: conference
 startDate: "2027-09-28"
 endDate: "2027-09-29"
 timezone: America/Sao_Paulo

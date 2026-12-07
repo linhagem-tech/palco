@@ -1,6 +1,7 @@
 ---
 name: TDC Summit SP 2025
 status: confirmed
+kind: conference
 startDate: "2025-03-26T09:00:00-03:00"
 endDate: "2025-03-27T19:00:00-03:00"
 format: in-person

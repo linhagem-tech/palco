@@ -2,6 +2,7 @@
 name: Build With AI - WebTech Days
 slug: build-with-ai-webtech-days-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-27T08:00:00-03:00"
 endDate: "2026-06-27T16:30:00-03:00"
 timezone: America/Sao_Paulo

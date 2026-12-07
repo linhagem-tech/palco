@@ -2,6 +2,7 @@
 name: Datacon 2025
 slug: datacon-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-06"
 endDate: null
 timezone: America/Sao_Paulo

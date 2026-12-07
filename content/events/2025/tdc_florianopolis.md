@@ -2,6 +2,7 @@
 name: TDC Florianópolis 2025
 slug: tdc-floripa-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-11T09:00:00-03:00"
 endDate: "2025-06-13T19:00:00-03:00"
 timezone: America/Sao_Paulo

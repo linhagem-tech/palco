@@ -2,6 +2,7 @@
 name: "Leading Tech Sessions: Como Criar e Gerir uma Estratégia de Produto na Prática (2025)"
 slug: leading-tech-sessions-como-criar-e-gerir-uma-estrategia-de-produto-na-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-01"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: One day GDG CM - Ideas Hub
 slug: one-day-gdg-cm-ideas-hub-2026
 status: confirmed
+kind: meetup
 startDate: "2026-02-27T19:00:00-03:00"
 endDate: "2026-02-27T20:30:00-03:00"
 timezone: America/Sao_Paulo

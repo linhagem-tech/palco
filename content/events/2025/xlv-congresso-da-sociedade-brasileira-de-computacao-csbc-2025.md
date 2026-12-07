@@ -2,6 +2,7 @@
 name: XLV Congresso da Sociedade Brasileira de Computação - CSBC 2025
 slug: xlv-congresso-da-sociedade-brasileira-de-computacao-csbc-2025
 status: confirmed
+kind: conference
 startDate: "2025-07-20"
 endDate: "2025-07-24"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: DevFest Americana 2026
 slug: devfest-americana-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-31T08:30:00-03:00"
 endDate: "2026-10-31T19:00:00-03:00"
 timezone: America/Sao_Paulo

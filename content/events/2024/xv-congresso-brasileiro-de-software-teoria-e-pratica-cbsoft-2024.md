@@ -2,6 +2,7 @@
 name: "XV Congresso Brasileiro de Software: Teoria e Prática (CBSoft 2024)"
 slug: xv-congresso-brasileiro-de-software-teoria-e-pratica-cbsoft-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-01"
 endDate: "2024-10-04"
 timezone: America/Sao_Paulo

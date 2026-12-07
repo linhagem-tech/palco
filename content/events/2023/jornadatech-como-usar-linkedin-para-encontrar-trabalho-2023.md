@@ -2,6 +2,7 @@
 name: "JornadaTech: Como usar LinkedIn para encontrar trabalho (2023)"
 slug: jornadatech-como-usar-linkedin-para-encontrar-trabalho-2023
 status: confirmed
+kind: meetup
 startDate: "2023-02-23"
 endDate: null
 timezone: America/Sao_Paulo

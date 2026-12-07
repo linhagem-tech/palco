@@ -2,6 +2,7 @@
 name: MVP CONF REGIONAL FLORIANÓPOLIS (2026)
 slug: mvp-conf-regional-florianopolis-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-07"
 endDate: null
 timezone: America/Sao_Paulo

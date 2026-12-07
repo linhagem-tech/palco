@@ -2,6 +2,7 @@
 name: Caipira Ágil 2024
 slug: caipira-agil-2024
 status: confirmed
+kind: meetup
 startDate: "2024-07-20"
 endDate: null
 timezone: America/Sao_Paulo

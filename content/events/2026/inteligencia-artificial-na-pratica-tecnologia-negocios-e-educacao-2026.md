@@ -2,6 +2,7 @@
 name: Inteligência Artificial na Prática Tecnologia, Negócios e Educação
 slug: inteligencia-artificial-na-pratica-tecnologia-negocios-e-educacao-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-25T08:30:54-03:00"
 endDate: "2026-06-25T12:00:54-03:00"
 timezone: America/Sao_Paulo

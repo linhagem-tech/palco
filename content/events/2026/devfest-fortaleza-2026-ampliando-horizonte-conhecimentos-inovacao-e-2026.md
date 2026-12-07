@@ -2,6 +2,7 @@
 name: "DevFest Fortaleza 2026: ampliando horizonte, conhecimentos, inovação e tecnologia."
 slug: devfest-fortaleza-2026-ampliando-horizonte-conhecimentos-inovacao-e-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-14T09:00:00-03:00"
 endDate: "2026-11-14T16:30:00-03:00"
 timezone: America/Fortaleza

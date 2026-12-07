@@ -2,6 +2,7 @@
 name: The Principal Dev – Masterclass for Tech Leads
 slug: the-principal-dev-masterclass-for-tech-leads-2027
 status: confirmed
+kind: conference
 startDate: "2027-05-20"
 endDate: "2027-05-21"
 timezone: America/Sao_Paulo

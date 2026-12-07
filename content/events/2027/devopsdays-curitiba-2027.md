@@ -2,6 +2,7 @@
 name: DevOpsDays Curitiba 2027
 slug: devopsdays-curitiba-2027
 status: confirmed
+kind: conference
 startDate: "2027-08-21T08:00:00-03:00"
 endDate: "2027-08-21T18:00:00-03:00"
 timezone: America/Sao_Paulo

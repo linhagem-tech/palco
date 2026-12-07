@@ -2,6 +2,7 @@
 name: "Live: Dicas de carreira para pessoas desenvolvedoras de RPA (2025)"
 slug: live-dicas-de-carreira-para-pessoas-desenvolvedoras-de-rpa-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-13"
 endDate: null
 timezone: America/Sao_Paulo

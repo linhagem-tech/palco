@@ -2,6 +2,7 @@
 name: Bits&Bytes Unicarioca - Estrutura de Controle - Tipos de Dados - Operadores - Técnicas de Programação (2024)
 slug: bits-bytes-unicarioca-estrutura-de-controle-tipos-de-dados-operadores-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-04"
 endDate: "2024-05-18"
 timezone: America/Sao_Paulo

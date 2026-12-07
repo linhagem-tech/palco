@@ -2,6 +2,7 @@
 name: SSI 2026 - Semana de Sistemas de Informação
 slug: ssi-2026-semana-de-sistemas-de-informacao-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-24"
 endDate: "2026-08-28"
 timezone: America/Sao_Paulo

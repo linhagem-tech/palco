@@ -2,6 +2,7 @@
 name: Snowflake World Tour São Paulo (2026)
 slug: snowflake-world-tour-sao-paulo-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-07"
 endDate: "2026-10-07"
 timezone: America/Sao_Paulo

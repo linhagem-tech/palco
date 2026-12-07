@@ -2,6 +2,7 @@
 name: AWS Summit (2023)
 slug: aws-summit-2023
 status: confirmed
+kind: conference
 startDate: "2023-08-03"
 endDate: null
 timezone: America/Sao_Paulo

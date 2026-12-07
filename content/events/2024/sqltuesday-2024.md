@@ -2,6 +2,7 @@
 name: SQLTuesday (2024)
 slug: sqltuesday-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-17"
 endDate: null
 timezone: America/Sao_Paulo

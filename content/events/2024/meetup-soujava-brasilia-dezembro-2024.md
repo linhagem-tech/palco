@@ -2,6 +2,7 @@
 name: Meetup SouJava Brasília Dezembro (2024)
 slug: meetup-soujava-brasilia-dezembro-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-03"
 endDate: null
 timezone: America/Sao_Paulo

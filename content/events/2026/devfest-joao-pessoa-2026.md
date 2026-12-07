@@ -2,6 +2,7 @@
 name: DevFest João Pessoa 2026
 slug: devfest-joao-pessoa-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-20T08:00:00-03:00"
 endDate: "2026-11-21T17:30:00-03:00"
 timezone: America/Fortaleza

@@ -2,6 +2,7 @@
 name: "[Esquenta JSConf Brasil] Desmistificando Agentes : o que são, para que servem e como entregar mais"
 slug: esquenta-jsconf-brasil-desmistificando-agentes-o-que-sao-para-que-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-09T22:00:00+00:00"
 endDate: "2026-09-09T23:00:00+00:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Front Week (2022)
 slug: front-week-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-06"
 endDate: "2022-11-09"
 timezone: America/Sao_Paulo

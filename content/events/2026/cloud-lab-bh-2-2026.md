@@ -2,6 +2,7 @@
 name: "Cloud Lab BH #2"
 slug: cloud-lab-bh-2-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-01T19:00:00-03:00"
 endDate: "2026-12-01T21:00:00-03:00"
 timezone: America/Sao_Paulo

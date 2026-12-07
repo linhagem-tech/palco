@@ -2,6 +2,7 @@
 name: Workshop Validação de Mercado para produtos com IA
 slug: workshop-validacao-de-mercado-para-produtos-com-ia-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-27T14:55:03-04:00"
 endDate: "2026-08-27T16:00:00-04:00"
 timezone: America/Porto_Velho

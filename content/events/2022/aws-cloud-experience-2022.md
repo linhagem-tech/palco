@@ -2,6 +2,7 @@
 name: AWS Cloud Experience (2022)
 slug: aws-cloud-experience-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-27"
 endDate: null
 timezone: America/Sao_Paulo

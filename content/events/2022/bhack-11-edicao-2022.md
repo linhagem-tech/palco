@@ -2,6 +2,7 @@
 name: BHack - 11ª Edição (2022)
 slug: bhack-11-edicao-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-26"
 endDate: "2022-11-27"
 timezone: America/Sao_Paulo

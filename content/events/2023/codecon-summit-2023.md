@@ -2,6 +2,7 @@
 name: codecon<summit> (2023)
 slug: codecon-summit-2023
 status: confirmed
+kind: conference
 startDate: "2023-08-26"
 endDate: null
 timezone: America/Sao_Paulo

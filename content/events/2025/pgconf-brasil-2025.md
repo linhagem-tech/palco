@@ -2,6 +2,7 @@
 name: PGConf Brasil 2025
 slug: pgconf-brasil-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-03"
 endDate: "2025-09-05"
 timezone: America/Sao_Paulo

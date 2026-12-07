@@ -2,6 +2,7 @@
 name: Hacking Na Web Day - Recife - 2025
 slug: hacking-na-web-day-recife-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-12"
 endDate: null
 timezone: America/Sao_Paulo

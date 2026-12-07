@@ -2,6 +2,7 @@
 name: 25° Conferência Internacional sobre Inteligência Artifical na Educação (AIED 2024 | July 8-12)
 slug: 25-conferencia-internacional-sobre-inteligencia-artifical-na-educacao-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-08"
 endDate: "2024-07-12"
 timezone: America/Sao_Paulo

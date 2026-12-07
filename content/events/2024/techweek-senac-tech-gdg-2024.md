@@ -2,6 +2,7 @@
 name: TechWeek Senac Tech & GDG (2024)
 slug: techweek-senac-tech-gdg-2024
 status: confirmed
+kind: meetup
 startDate: "2024-08-08"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: CPGoiás4 2024
 slug: cpgoias4-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-27"
 endDate: "2024-12-01"
 timezone: America/Sao_Paulo

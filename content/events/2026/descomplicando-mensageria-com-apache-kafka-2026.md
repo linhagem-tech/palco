@@ -2,6 +2,7 @@
 name: Descomplicando Mensageria com Apache Kafka
 slug: descomplicando-mensageria-com-apache-kafka-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-29T19:30:00-03:00"
 endDate: "2026-10-29T21:30:00-03:00"
 timezone: America/Sao_Paulo

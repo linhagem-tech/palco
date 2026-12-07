@@ -2,6 +2,7 @@
 name: Encontro de Fevereiro no Núcleo de Tecnologia do MTST (2025)
 slug: encontro-de-fevereiro-no-nucleo-de-tecnologia-do-mtst-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-06"
 endDate: null
 timezone: America/Sao_Paulo

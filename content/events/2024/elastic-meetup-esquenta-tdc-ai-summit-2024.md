@@ -2,6 +2,7 @@
 name: "Elastic Meetup: Esquenta TDC AI Summit 2024"
 slug: elastic-meetup-esquenta-tdc-ai-summit-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-22"
 endDate: null
 timezone: America/Sao_Paulo

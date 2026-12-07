@@ -2,6 +2,7 @@
 name: "Microsoft Reactor - Obtenha a certificação: prepare-se para o seu exame de Fabric e Q&A (2025)"
 slug: microsoft-reactor-obtenha-a-certificacao-prepare-se-para-o-seu-exame-de-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-28"
 endDate: null
 timezone: America/Sao_Paulo

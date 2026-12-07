@@ -2,6 +2,7 @@
 name: Django Girls Parnaíba 2023 - PyLadies Parnaíba
 slug: django-girls-parnaiba-2023-pyladies-parnaiba-2023
 status: confirmed
+kind: meetup
 startDate: "2023-11-25"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: AWS UG MOC - Aumentando a Produtividade em Iac com IA (2025)
 slug: aws-ug-moc-aumentando-a-produtividade-em-iac-com-ia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-07-01"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: International Women's Day Belo Horizonte
 slug: international-women-s-day-belo-horizonte-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-14T08:00:00-03:00"
 endDate: "2026-03-14T12:30:00-03:00"
 timezone: America/Sao_Paulo

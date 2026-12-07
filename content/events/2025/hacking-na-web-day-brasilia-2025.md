@@ -2,6 +2,7 @@
 name: Hacking Na Web Day - Brasília - 2025
 slug: hacking-na-web-day-brasilia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-15"
 endDate: null
 timezone: America/Sao_Paulo

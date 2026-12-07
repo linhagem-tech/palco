@@ -2,6 +2,7 @@
 name: XLII Simpósio Brasileiro de Banco de Dados (SBBD 2027) / BRACIS, ENIAC e STIL
 slug: xlii-simposio-brasileiro-de-banco-de-dados-sbbd-2027-bracis-eniac-e-stil-2027
 status: confirmed
+kind: conference
 startDate: "2027-10-20"
 endDate: "2027-10-23"
 timezone: America/Sao_Paulo

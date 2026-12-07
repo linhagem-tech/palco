@@ -2,6 +2,7 @@
 name: 17º Meetup Elug CE (Cancelado)
 slug: 17-meetup-elug-ce-cancelado-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-11T21:30:00+00:00"
 endDate: "2025-02-11T23:30:00+00:00"
 timezone: America/Fortaleza

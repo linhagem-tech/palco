@@ -2,6 +2,7 @@
 name: SQL Saturday Belo Horizonte 2026
 slug: sql-saturday-belo-horizonte-2026
 status: confirmed
+kind: conference
 startDate: "2026-02-28"
 endDate: null
 timezone: America/Sao_Paulo

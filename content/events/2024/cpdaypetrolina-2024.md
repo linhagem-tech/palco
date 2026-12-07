@@ -2,6 +2,7 @@
 name: CPDayPetrolina 2024
 slug: cpdaypetrolina-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-16"
 endDate: "2024-08-17"
 timezone: America/Sao_Paulo

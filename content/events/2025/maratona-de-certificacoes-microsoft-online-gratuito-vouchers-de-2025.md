@@ -2,6 +2,7 @@
 name: Maratona de Certificações Microsoft- online gratuito + vouchers de certificações (2025)
 slug: maratona-de-certificacoes-microsoft-online-gratuito-vouchers-de-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-06"
 endDate: null
 timezone: America/Sao_Paulo

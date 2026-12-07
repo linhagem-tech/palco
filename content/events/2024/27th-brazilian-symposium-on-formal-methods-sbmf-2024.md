@@ -2,6 +2,7 @@
 name: 27th Brazilian Symposium on Formal Methods (SBMF 2024)
 slug: 27th-brazilian-symposium-on-formal-methods-sbmf-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-03"
 endDate: "2024-12-06"
 timezone: America/Sao_Paulo

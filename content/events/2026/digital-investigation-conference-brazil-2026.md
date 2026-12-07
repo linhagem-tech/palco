@@ -2,6 +2,7 @@
 name: Digital Investigation Conference Brazil 2026
 slug: digital-investigation-conference-brazil-2026
 status: confirmed
+kind: conference
 startDate: "2026-02-26"
 endDate: "2026-02-27"
 timezone: America/Sao_Paulo

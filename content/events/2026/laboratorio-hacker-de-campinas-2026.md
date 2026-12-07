@@ -2,6 +2,7 @@
 name: Laboratório Hacker de Campinas (2026)
 slug: laboratorio-hacker-de-campinas-2026
 status: confirmed
+kind: meetup
 startDate: "2026-10-07"
 endDate: null
 timezone: America/Sao_Paulo

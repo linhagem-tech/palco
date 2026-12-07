@@ -2,6 +2,7 @@
 name: CI/CD na prática com Mobile
 slug: ci-cd-na-pratica-com-mobile-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-30T19:00:00-03:00"
 endDate: "2026-09-30T20:00:00-03:00"
 timezone: America/Sao_Paulo

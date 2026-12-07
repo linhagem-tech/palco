@@ -2,6 +2,7 @@
 name: Build With AI Marília 2026
 slug: build-with-ai-marilia-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-23T19:30:48-03:00"
 endDate: "2026-04-24T22:00:48-03:00"
 timezone: America/Sao_Paulo

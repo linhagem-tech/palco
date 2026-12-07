@@ -2,6 +2,7 @@
 name: Hacking na Web Day Rio de Janeiro (2024)
 slug: hacking-na-web-day-rio-de-janeiro-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-15"
 endDate: null
 timezone: America/Sao_Paulo

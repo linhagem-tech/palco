@@ -2,6 +2,7 @@
 name: Nubank DS & ML Meetup (2024)
 slug: nubank-ds-ml-meetup-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-26"
 endDate: null
 timezone: America/Sao_Paulo

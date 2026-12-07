@@ -2,6 +2,7 @@
 name: "Build With AI: IFRO Launchpad Kickoff"
 slug: build-with-ai-ifro-launchpad-kickoff-2026
 status: confirmed
+kind: meetup
 startDate: "2026-02-26T09:00:40-04:00"
 endDate: "2026-02-26T17:30:40-04:00"
 timezone: America/Porto_Velho

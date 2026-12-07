@@ -2,6 +2,7 @@
 name: "GDG Talks: Construindo o Futuro com IA e Dados / Engenharia no Mundo da IA"
 slug: gdg-talks-construindo-o-futuro-com-ia-e-dados-engenharia-no-mundo-da-ia-2026
 status: confirmed
+kind: conference
 startDate: "2026-04-22T19:00:00-03:00"
 endDate: "2026-04-22T22:00:00-03:00"
 timezone: America/Sao_Paulo

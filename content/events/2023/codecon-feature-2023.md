@@ -2,6 +2,7 @@
 name: codecon<feature> (2023)
 slug: codecon-feature-2023
 status: confirmed
+kind: meetup
 startDate: "2023-10-28"
 endDate: null
 timezone: America/Sao_Paulo

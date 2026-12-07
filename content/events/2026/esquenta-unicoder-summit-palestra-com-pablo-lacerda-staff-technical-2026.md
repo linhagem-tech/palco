@@ -2,6 +2,7 @@
 name: Esquenta Unicoder Summit - Palestra com Pablo Lacerda - Staff Technical Lead Manager do Google nos Estados Unidos (2026)
 slug: esquenta-unicoder-summit-palestra-com-pablo-lacerda-staff-technical-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-23"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Segurança em aplicações + Dataviz / Power BI (2025)
 slug: seguranca-em-aplicacoes-dataviz-power-bi-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-24"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "FIAP Meetup POA - Mulheres na Tecnologia: Conectando, Inspirando e Transformando (2025)"
 slug: fiap-meetup-poa-mulheres-na-tecnologia-conectando-inspirando-e-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-10"
 endDate: null
 timezone: America/Sao_Paulo

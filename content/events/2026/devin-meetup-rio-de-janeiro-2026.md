@@ -2,6 +2,7 @@
 name: Devin Meetup Rio de Janeiro (2026)
 slug: devin-meetup-rio-de-janeiro-2026
 status: confirmed
+kind: meetup
 startDate: "2026-09-26"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: 1ª Jornada Internacional de Tecnologia e Inovação da PGE/BA (2024)
 slug: 1-jornada-internacional-de-tecnologia-e-inovacao-da-pge-ba-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-15"
 endDate: "2024-10-18"
 timezone: America/Sao_Paulo

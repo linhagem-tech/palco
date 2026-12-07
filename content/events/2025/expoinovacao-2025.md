@@ -2,6 +2,7 @@
 name: Expoinovação (2025)
 slug: expoinovacao-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-17"
 endDate: "2025-09-18"
 timezone: America/Sao_Paulo

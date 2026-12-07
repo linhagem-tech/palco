@@ -2,6 +2,7 @@
 name: Cloud Summit Cerrado (2024)
 slug: cloud-summit-cerrado-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-15"
 endDate: "2024-05-16"
 timezone: America/Sao_Paulo

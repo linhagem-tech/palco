@@ -2,6 +2,7 @@
 name: Desenvolvendo Functions App Seguros com Identidade Gerenciada e Service Connecto (2024)
 slug: desenvolvendo-functions-app-seguros-com-identidade-gerenciada-e-service-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-19"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: 4Dev Connect Rio Grande do Sul 2024
 slug: 4dev-connect-rio-grande-do-sul-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-14"
 endDate: null
 timezone: America/Sao_Paulo

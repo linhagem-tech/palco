@@ -2,6 +2,7 @@
 name: XibéSec - 2025
 slug: xibesec-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-13"
 endDate: null
 timezone: America/Sao_Paulo

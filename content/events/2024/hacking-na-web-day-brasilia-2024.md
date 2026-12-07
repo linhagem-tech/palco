@@ -2,6 +2,7 @@
 name: Hacking na Web Day Brasília (2024)
 slug: hacking-na-web-day-brasilia-2024
 status: confirmed
+kind: meetup
 startDate: "2024-04-13"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Onde mulheres desenvolvedoras crescem, se conectam e florescem
 slug: onde-mulheres-desenvolvedoras-crescem-se-conectam-e-florescem-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-26T19:30:00-03:00"
 endDate: "2026-03-26T21:30:00-03:00"
 timezone: America/Sao_Paulo

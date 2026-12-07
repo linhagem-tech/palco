@@ -2,6 +2,7 @@
 name: CPWeekendPiauí2 | Campus Party Weekend Piauí 2025
 slug: cpweekendpiaui2-campus-party-weekend-piaui-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-10"
 endDate: "2025-10-12"
 timezone: America/Sao_Paulo

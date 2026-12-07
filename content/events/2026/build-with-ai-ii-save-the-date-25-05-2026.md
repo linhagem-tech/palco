@@ -2,6 +2,7 @@
 name: Build with AI - II - SAVE THE DATE 25/05
 slug: build-with-ai-ii-save-the-date-25-05-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-25T19:00:00-03:00"
 endDate: "2026-05-25T21:00:00-03:00"
 timezone: America/Sao_Paulo

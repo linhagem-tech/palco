@@ -2,6 +2,7 @@
 name: "Conecta Tech - JavaScript + IA: Como o Dev Moderno Está Mudando Sua Rotina e Suas Entregas (2026)"
 slug: conecta-tech-javascript-ia-como-o-dev-moderno-esta-mudando-sua-rotina-e-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-26"
 endDate: null
 timezone: America/Sao_Paulo

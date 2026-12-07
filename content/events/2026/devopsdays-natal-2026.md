@@ -2,6 +2,7 @@
 name: Devopsdays Natal (2026)
 slug: devopsdays-natal-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-16"
 endDate: null
 timezone: America/Sao_Paulo

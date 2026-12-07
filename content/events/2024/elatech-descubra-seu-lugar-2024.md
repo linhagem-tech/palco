@@ -2,6 +2,7 @@
 name: ElaTech - Descubra seu Lugar (2024)
 slug: elatech-descubra-seu-lugar-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-23"
 endDate: null
 timezone: America/Sao_Paulo

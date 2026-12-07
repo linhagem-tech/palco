@@ -2,6 +2,7 @@
 name: SBGames 2024 - XXIII Simpósio Brasileiro de Jogos e Entretenimento Digital
 slug: sbgames-2024-xxiii-simposio-brasileiro-de-jogos-e-entretenimento-digital-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-01"
 endDate: "2024-10-03"
 timezone: America/Sao_Paulo

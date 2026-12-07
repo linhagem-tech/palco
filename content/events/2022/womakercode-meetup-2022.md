@@ -2,6 +2,7 @@
 name: WomakerCode Meetup (2022)
 slug: womakercode-meetup-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-13"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Sorocaba CSS (2024)
 slug: sorocaba-css-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-26"
 endDate: null
 timezone: America/Sao_Paulo

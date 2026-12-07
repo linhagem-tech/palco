@@ -2,6 +2,7 @@
 name: CBSOFT'26 - Congresso Brasileiro de Software (2026)
 slug: cbsoft-26-congresso-brasileiro-de-software-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-08"
 endDate: "2026-09-11"
 timezone: America/Sao_Paulo

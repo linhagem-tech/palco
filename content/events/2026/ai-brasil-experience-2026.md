@@ -2,6 +2,7 @@
 name: AI Brasil Experience 2026
 slug: ai-brasil-experience-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-28"
 endDate: "2026-10-29"
 timezone: America/Sao_Paulo

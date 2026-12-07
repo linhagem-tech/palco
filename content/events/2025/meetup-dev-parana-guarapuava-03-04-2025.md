@@ -2,6 +2,7 @@
 name: Meetup Dev Paraná – Guarapuava - 03/04/2025
 slug: meetup-dev-parana-guarapuava-03-04-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-03"
 endDate: null
 timezone: America/Sao_Paulo

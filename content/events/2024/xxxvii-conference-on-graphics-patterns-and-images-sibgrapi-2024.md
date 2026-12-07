@@ -2,6 +2,7 @@
 name: XXXVII Conference on Graphics, Patterns and Images (SIBGRAPI 2024)
 slug: xxxvii-conference-on-graphics-patterns-and-images-sibgrapi-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-01"
 endDate: "2024-10-03"
 timezone: America/Sao_Paulo

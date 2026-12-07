@@ -2,6 +2,7 @@
 name: Maratona Feministech (2022)
 slug: maratona-feministech-2022
 status: confirmed
+kind: meetup
 startDate: "2022-11-20"
 endDate: null
 timezone: America/Sao_Paulo

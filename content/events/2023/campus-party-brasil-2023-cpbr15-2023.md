@@ -2,6 +2,7 @@
 name: Campus Party Brasil 2023 – CPBR15
 slug: campus-party-brasil-2023-cpbr15-2023
 status: confirmed
+kind: conference
 startDate: "2023-07-25"
 endDate: "2023-07-30"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Big Data Brazil Experience 2023
 slug: big-data-brazil-experience-2023
 status: confirmed
+kind: meetup
 startDate: "2023-10-21"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Tech Made in Brazil #01 - Magalu Cloud (2026)"
 slug: tech-made-in-brazil-01-magalu-cloud-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-29"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: RevDev São Paulo by Revolut (2024)
 slug: revdev-sao-paulo-by-revolut-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-28"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Conecta PTHI 2026
 slug: conecta-pthi-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-03T09:00:00-03:00"
 endDate: "2026-12-04T18:00:00-03:00"
 timezone: America/Sao_Paulo

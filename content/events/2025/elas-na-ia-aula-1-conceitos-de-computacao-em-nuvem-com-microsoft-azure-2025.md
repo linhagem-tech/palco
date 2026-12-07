@@ -2,6 +2,7 @@
 name: "Elas na IA: Aula 1: Conceitos de Computação em Nuvem com Microsoft Azure (2025)"
 slug: elas-na-ia-aula-1-conceitos-de-computacao-em-nuvem-com-microsoft-azure-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-21"
 endDate: null
 timezone: America/Sao_Paulo

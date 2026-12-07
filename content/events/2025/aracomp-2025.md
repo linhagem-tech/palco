@@ -2,6 +2,7 @@
 name: Aracomp 2025
 slug: aracomp-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-16"
 endDate: "2025-10-17"
 timezone: America/Sao_Paulo

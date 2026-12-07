@@ -2,6 +2,7 @@
 name: Talk and Cheers 3° Edição - 10 anos de WTM SJC
 slug: talk-and-cheers-3-edicao-10-anos-de-wtm-sjc-2026
 status: confirmed
+kind: meetup
 startDate: "2026-07-21T19:00:00-03:00"
 endDate: "2026-07-21T20:30:00-03:00"
 timezone: America/Sao_Paulo

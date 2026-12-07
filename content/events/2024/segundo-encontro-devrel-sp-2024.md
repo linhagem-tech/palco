@@ -2,6 +2,7 @@
 name: Segundo Encontro DevRel SP (2024)
 slug: segundo-encontro-devrel-sp-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-25"
 endDate: null
 timezone: America/Sao_Paulo

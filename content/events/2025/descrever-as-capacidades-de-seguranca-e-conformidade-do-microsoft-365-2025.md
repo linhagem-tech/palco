@@ -2,6 +2,7 @@
 name: Descrever as capacidades de segurança e conformidade do Microsoft 365 (2025)
 slug: descrever-as-capacidades-de-seguranca-e-conformidade-do-microsoft-365-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-22"
 endDate: null
 timezone: America/Sao_Paulo

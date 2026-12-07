@@ -2,6 +2,7 @@
 name: Hacking Na Web Day - Belo Horizonte - 2025
 slug: hacking-na-web-day-belo-horizonte-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-07"
 endDate: null
 timezone: America/Sao_Paulo

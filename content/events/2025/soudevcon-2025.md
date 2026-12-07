@@ -2,6 +2,7 @@
 name: SouDevCon 2025
 slug: soudevcon-2025
 status: confirmed
+kind: conference
 startDate: "2025-08-04"
 endDate: "2025-08-09"
 timezone: America/Sao_Paulo

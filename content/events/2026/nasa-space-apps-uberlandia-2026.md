@@ -2,6 +2,7 @@
 name: Nasa Space Apps Uberlândia
 slug: nasa-space-apps-uberlandia-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-10T19:00:00-03:00"
 endDate: "2026-11-10T21:00:00-03:00"
 timezone: America/Sao_Paulo

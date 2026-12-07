@@ -2,6 +2,7 @@
 name: Recrutamento e Carreira na Era das IAs.
 slug: recrutamento-e-carreira-na-era-das-ias-2026
 status: confirmed
+kind: conference
 startDate: "2026-07-16T20:15:00-03:00"
 endDate: "2026-07-16T22:00:00-03:00"
 timezone: America/Sao_Paulo

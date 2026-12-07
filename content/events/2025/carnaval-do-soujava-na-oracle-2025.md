@@ -2,6 +2,7 @@
 name: Carnaval do SouJava na Oracle (2025)
 slug: carnaval-do-soujava-na-oracle-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-25"
 endDate: null
 timezone: America/Sao_Paulo

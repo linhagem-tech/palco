@@ -2,6 +2,7 @@
 name: Sustentabilidade e Tecnologia - Caminhos para um Green Future
 slug: sustentabilidade-e-tecnologia-caminhos-para-um-green-future-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-15T09:53:39-03:00"
 endDate: "2026-05-15T10:53:39-03:00"
 timezone: America/Fortaleza

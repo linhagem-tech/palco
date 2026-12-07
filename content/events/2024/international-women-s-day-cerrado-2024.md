@@ -2,6 +2,7 @@
 name: International Women's Day Cerrado 2024
 slug: international-women-s-day-cerrado-2024
 status: confirmed
+kind: meetup
 startDate: "2024-04-27"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: WVC 2024 - XIX Workshop de Visão Computacional
 slug: wvc-2024-xix-workshop-de-visao-computacional-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-06"
 endDate: "2024-11-08"
 timezone: America/Sao_Paulo

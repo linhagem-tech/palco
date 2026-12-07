@@ -2,6 +2,7 @@
 name: Meetup Automação RPA - BotCity (2024)
 slug: meetup-automacao-rpa-botcity-2024
 status: confirmed
+kind: meetup
 startDate: "2024-07-18"
 endDate: null
 timezone: America/Sao_Paulo

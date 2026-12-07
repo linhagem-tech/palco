@@ -2,6 +2,7 @@
 name: "Microsoft Reactor - Escola Livre de IA: Machine Learning na era da IA (2025)"
 slug: microsoft-reactor-escola-livre-de-ia-machine-learning-na-era-da-ia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-27"
 endDate: null
 timezone: America/Sao_Paulo

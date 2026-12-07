@@ -2,6 +2,7 @@
 name: "FIAP & PM3 - Liderança e Tecnologia: habilidades estratégicas para 2025"
 slug: fiap-pm3-lideranca-e-tecnologia-habilidades-estrategicas-para-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-18"
 endDate: null
 timezone: America/Sao_Paulo

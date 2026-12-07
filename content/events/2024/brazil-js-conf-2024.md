@@ -2,6 +2,7 @@
 name: Brazil JS Conf 2024
 slug: brazil-js-conf-2024
 status: confirmed
+kind: conference
 startDate: "2024-04-25"
 endDate: "2024-04-26"
 timezone: America/Sao_Paulo

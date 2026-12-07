@@ -2,6 +2,7 @@
 name: IA Conference São Paulo 2024
 slug: ia-conference-sao-paulo-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-21"
 endDate: null
 timezone: America/Sao_Paulo

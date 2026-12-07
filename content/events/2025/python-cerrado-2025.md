@@ -2,6 +2,7 @@
 name: Python Cerrado 2025
 slug: python-cerrado-2025
 status: confirmed
+kind: conference
 startDate: "2025-08-01"
 endDate: "2025-08-02"
 timezone: America/Sao_Paulo

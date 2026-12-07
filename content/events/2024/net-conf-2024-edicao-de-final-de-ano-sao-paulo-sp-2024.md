@@ -2,6 +2,7 @@
 name: .NET Conf 2024 - Edição de Final de Ano - São Paulo-SP
 slug: net-conf-2024-edicao-de-final-de-ano-sao-paulo-sp-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-13"
 endDate: null
 timezone: America/Sao_Paulo

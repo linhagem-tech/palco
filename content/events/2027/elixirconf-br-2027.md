@@ -2,6 +2,7 @@
 name: ElixirConf® BR 2027
 slug: elixirconf-br-2027
 status: confirmed
+kind: conference
 startDate: "2027-05-20"
 endDate: "2027-05-21"
 timezone: America/Sao_Paulo

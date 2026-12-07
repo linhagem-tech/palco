@@ -2,6 +2,7 @@
 name: Universon TOTVS 2023
 slug: universon-totvs-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-28"
 endDate: "2023-06-29"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: RocketSeat Start 2025 - O guia para o seu novo ano na programação
 slug: rocketseat-start-2025-o-guia-para-o-seu-novo-ano-na-programacao-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-03"
 endDate: null
 timezone: America/Sao_Paulo

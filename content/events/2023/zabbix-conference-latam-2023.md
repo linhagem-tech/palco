@@ -2,6 +2,7 @@
 name: Zabbix Conference LatAm 2023
 slug: zabbix-conference-latam-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-01"
 endDate: "2023-06-04"
 timezone: America/Sao_Paulo

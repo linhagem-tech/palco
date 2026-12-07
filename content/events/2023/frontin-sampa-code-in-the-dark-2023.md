@@ -2,6 +2,7 @@
 name: FrontIn Sampa + Code In The Dark (2023)
 slug: frontin-sampa-code-in-the-dark-2023
 status: confirmed
+kind: meetup
 startDate: "2023-07-29"
 endDate: null
 timezone: America/Sao_Paulo

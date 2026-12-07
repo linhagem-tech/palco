@@ -2,6 +2,7 @@
 name: "FIAP Meetup - AI in Healthcare: maximizar eficiência e inovação na saúde com IA (2025)"
 slug: fiap-meetup-ai-in-healthcare-maximizar-eficiencia-e-inovacao-na-saude-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-20"
 endDate: null
 timezone: America/Sao_Paulo

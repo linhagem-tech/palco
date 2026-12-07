@@ -2,6 +2,7 @@
 name: Código Aberto - Magalu Cloud (2026)
 slug: codigo-aberto-magalu-cloud-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-02"
 endDate: null
 timezone: America/Sao_Paulo

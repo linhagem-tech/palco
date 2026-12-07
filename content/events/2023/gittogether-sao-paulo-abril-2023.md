@@ -2,6 +2,7 @@
 name: GitTogether São Paulo - Abril (2023)
 slug: gittogether-sao-paulo-abril-2023
 status: confirmed
+kind: meetup
 startDate: "2023-04-28"
 endDate: null
 timezone: America/Sao_Paulo

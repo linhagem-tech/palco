@@ -2,6 +2,7 @@
 name: IA Conference Brasil 2026
 slug: ia-conference-brasil-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-24"
 endDate: "2026-09-24"
 timezone: America/Sao_Paulo

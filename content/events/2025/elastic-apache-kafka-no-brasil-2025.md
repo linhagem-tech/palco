@@ -2,6 +2,7 @@
 name: Elastic & Apache Kafka® no Brasil (2025)
 slug: elastic-apache-kafka-no-brasil-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-13"
 endDate: null
 timezone: America/Sao_Paulo

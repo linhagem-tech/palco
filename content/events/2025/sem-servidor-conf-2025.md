@@ -2,6 +2,7 @@
 name: Sem Servidor Conf 2025
 slug: sem-servidor-conf-2025
 status: confirmed
+kind: conference
 startDate: "2025-03-28"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: AWS Student Community Day Itajaí
 slug: aws-student-community-day-itajai-2026
 status: confirmed
+kind: meetup
 startDate: "2026-12-12"
 endDate: "2026-12-12"
 timezone: America/Sao_Paulo

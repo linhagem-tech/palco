@@ -2,6 +2,7 @@
 name: XXXVI Congresso de Iniciação Científica do Inatel (INCITEL)
 slug: xxxvi-congresso-de-iniciacao-cientifica-do-inatel-incitel-2024
 status: confirmed
+kind: conference
 startDate: "2024-06-05"
 endDate: "2024-06-07"
 timezone: America/Sao_Paulo

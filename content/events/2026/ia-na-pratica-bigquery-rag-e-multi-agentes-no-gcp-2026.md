@@ -2,6 +2,7 @@
 name: "IA na Prática: BigQuery, RAG e Multi-Agentes no GCP"
 slug: ia-na-pratica-bigquery-rag-e-multi-agentes-no-gcp-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-26T19:00:00-03:00"
 endDate: "2026-08-26T22:00:00-03:00"
 timezone: America/Sao_Paulo

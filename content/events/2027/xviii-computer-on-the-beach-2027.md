@@ -2,6 +2,7 @@
 name: XVIII Computer on the Beach 2027
 slug: xviii-computer-on-the-beach-2027
 status: confirmed
+kind: conference
 startDate: "2027-04-13"
 endDate: "2027-04-17"
 timezone: America/Sao_Paulo

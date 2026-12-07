@@ -2,6 +2,7 @@
 name: Sysadminas -  Sec4U! Uma jornada em busca da sua flag (2022)
 slug: sysadminas-sec4u-uma-jornada-em-busca-da-sua-flag-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-20"
 endDate: null
 timezone: America/Sao_Paulo

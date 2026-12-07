@@ -2,6 +2,7 @@
 name: Python Sul - 2024
 slug: python-sul-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-13"
 endDate: "2024-09-15"
 timezone: America/Sao_Paulo

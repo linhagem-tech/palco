@@ -2,6 +2,7 @@
 name: Build With AI Hands on UniAri
 slug: build-with-ai-hands-on-uniari-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-23T08:30:00-03:00"
 endDate: "2026-05-23T11:30:00-03:00"
 timezone: America/Fortaleza

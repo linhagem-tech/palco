@@ -2,6 +2,7 @@
 name: Google I/O Extended + Build with AI 2026
 slug: google-i-o-extended-build-with-ai-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-27T09:00:00-03:00"
 endDate: "2026-06-27T16:00:00-03:00"
 timezone: America/Sao_Paulo

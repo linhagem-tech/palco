@@ -2,6 +2,7 @@
 name: Flutter + IA Weekly Meetup 01
 slug: flutter-ia-weekly-meetup-01-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-14T20:00:30-03:00"
 endDate: "2026-05-14T22:00:30-03:00"
 timezone: America/Sao_Paulo

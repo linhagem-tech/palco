@@ -2,6 +2,7 @@
 name: Product Camp - PCamp (2026)
 slug: product-camp-pcamp-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-08T08:00:00-03:00"
 endDate: "2026-12-09T19:00:00-03:00"
 timezone: America/Sao_Paulo

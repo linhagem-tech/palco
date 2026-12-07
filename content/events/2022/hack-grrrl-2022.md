@@ -2,6 +2,7 @@
 name: Hack GRRRL (2022)
 slug: hack-grrrl-2022
 status: confirmed
+kind: conference
 startDate: "2022-12-09"
 endDate: "2022-12-11"
 timezone: America/Sao_Paulo

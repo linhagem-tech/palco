@@ -2,6 +2,7 @@
 name: GopherCon Brasil 2023
 slug: gophercon-brasil-2023
 status: confirmed
+kind: conference
 startDate: "2023-09-22"
 endDate: "2023-09-23"
 timezone: America/Sao_Paulo

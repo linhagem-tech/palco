@@ -2,6 +2,7 @@
 name: Python Brasil (2024)
 slug: python-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-16"
 endDate: "2024-10-21"
 timezone: America/Sao_Paulo

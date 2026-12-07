@@ -2,6 +2,7 @@
 name: Select Experience 2026 (Codecon)
 slug: select-experience-2026-codecon-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-14"
 endDate: "2026-11-14"
 timezone: America/Sao_Paulo

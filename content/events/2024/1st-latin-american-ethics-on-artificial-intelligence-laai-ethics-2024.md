@@ -2,6 +2,7 @@
 name: 1st Latin American Ethics on Artificial Intelligence (LAAI-Ethics)
 slug: 1st-latin-american-ethics-on-artificial-intelligence-laai-ethics-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-27"
 endDate: "2024-11-29"
 timezone: America/Sao_Paulo

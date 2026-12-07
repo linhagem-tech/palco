@@ -2,6 +2,7 @@
 name: "Workshop Prático: Construindo Aplicações Web com Event Sourcing [Segunda Turma]"
 slug: workshop-pratico-construindo-aplicacoes-web-com-event-sourcing-segunda-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-30T19:00:00-03:00"
 endDate: "2026-11-30T21:30:00-03:00"
 timezone: America/Sao_Paulo

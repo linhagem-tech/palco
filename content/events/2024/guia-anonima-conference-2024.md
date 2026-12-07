@@ -2,6 +2,7 @@
 name: Guia Anonima Conference (2024)
 slug: guia-anonima-conference-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-27"
 endDate: null
 timezone: America/Sao_Paulo

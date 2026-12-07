@@ -2,6 +2,7 @@
 name: "Azure Talks - Containers Weekend: Testcontainers, Hangfire, Azure... (2025)"
 slug: azure-talks-containers-weekend-testcontainers-hangfire-azure-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-17"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Flutter Roadmap 2026: O que vem por aí?"
 slug: flutter-roadmap-2026-o-que-vem-por-ai-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-07T09:00:00-03:00"
 endDate: "2026-03-07T10:00:00-03:00"
 timezone: America/Fortaleza

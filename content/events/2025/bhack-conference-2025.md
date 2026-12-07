@@ -2,6 +2,7 @@
 name: BHack Conference 2025
 slug: bhack-conference-2025
 status: confirmed
+kind: conference
 startDate: "2025-12-06"
 endDate: "2025-12-07"
 timezone: America/Sao_Paulo

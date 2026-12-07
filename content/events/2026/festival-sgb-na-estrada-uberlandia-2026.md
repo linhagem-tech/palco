@@ -2,6 +2,7 @@
 name: Festival SGB Na Estrada Uberlândia (2026)
 slug: festival-sgb-na-estrada-uberlandia-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-20"
 endDate: null
 timezone: America/Sao_Paulo

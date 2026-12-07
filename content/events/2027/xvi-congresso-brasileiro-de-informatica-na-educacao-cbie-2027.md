@@ -2,6 +2,7 @@
 name: XVI Congresso Brasileiro de Informática na Educação (CBIE 2027)
 slug: xvi-congresso-brasileiro-de-informatica-na-educacao-cbie-2027
 status: confirmed
+kind: conference
 startDate: "2027-11-08"
 endDate: "2027-11-12"
 timezone: America/Sao_Paulo

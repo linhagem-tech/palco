@@ -2,6 +2,7 @@
 name: BSides Brasília 2025
 slug: bsides-brasilia-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-01"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: DevFest Sudeste 2022
 slug: devfest-sudeste-2022
 status: confirmed
+kind: conference
 startDate: "2022-12-10"
 endDate: null
 timezone: America/Sao_Paulo

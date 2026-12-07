@@ -2,6 +2,7 @@
 name: GitTogether São Paulo - Março/2024
 slug: gittogether-sao-paulo-marco-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-02"
 endDate: null
 timezone: America/Sao_Paulo

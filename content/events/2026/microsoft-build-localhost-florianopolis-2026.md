@@ -2,6 +2,7 @@
 name: Microsoft Build //localhost:florianópolis (2026)
 slug: microsoft-build-localhost-florianopolis-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-20"
 endDate: null
 timezone: America/Sao_Paulo

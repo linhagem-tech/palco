@@ -2,6 +2,7 @@
 name: DevFest Santos 2026
 slug: devfest-santos-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-05T09:00:00-03:00"
 endDate: "2026-12-05T18:00:00-03:00"
 timezone: America/Sao_Paulo

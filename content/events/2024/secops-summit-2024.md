@@ -2,6 +2,7 @@
 name: SecOps Summit (2024)
 slug: secops-summit-2024
 status: confirmed
+kind: conference
 startDate: "2024-03-07"
 endDate: "2024-03-09"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Digital Product Week 2024
 slug: digital-product-week-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-28"
 endDate: "2024-10-30"
 timezone: America/Sao_Paulo

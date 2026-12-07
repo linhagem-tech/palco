@@ -2,6 +2,7 @@
 name: Blockchain Rio Festival (2024)
 slug: blockchain-rio-festival-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-24"
 endDate: null
 timezone: America/Sao_Paulo

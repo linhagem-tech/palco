@@ -2,6 +2,7 @@
 name: Mulheres e Inteligência Artificial (2025)
 slug: mulheres-e-inteligencia-artificial-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-15"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Workshop Seu primeiro site no ar
 slug: workshop-seu-primeiro-site-no-ar-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-25T19:00:56-03:00"
 endDate: "2026-06-25T22:00:00-03:00"
 timezone: America/Sao_Paulo

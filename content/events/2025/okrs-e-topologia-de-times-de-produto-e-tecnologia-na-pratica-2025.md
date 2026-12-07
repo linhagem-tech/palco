@@ -2,6 +2,7 @@
 name: OKRs e Topologia de Times de Produto e Tecnologia na Prática (2025)
 slug: okrs-e-topologia-de-times-de-produto-e-tecnologia-na-pratica-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-04"
 endDate: null
 timezone: America/Sao_Paulo

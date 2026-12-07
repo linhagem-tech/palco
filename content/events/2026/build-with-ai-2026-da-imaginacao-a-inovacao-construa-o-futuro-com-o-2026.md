@@ -2,6 +2,7 @@
 name: "Build with AI’ 2026 - Da imaginação à inovação: construa o futuro com o Gemini."
 slug: build-with-ai-2026-da-imaginacao-a-inovacao-construa-o-futuro-com-o-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-02T19:44:41-03:00"
 endDate: "2026-06-09T20:44:41-03:00"
 timezone: America/Maceio

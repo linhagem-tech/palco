@@ -2,6 +2,7 @@
 name: React Conf Brasil 22
 slug: react-conf-brasil-22-2022
 status: confirmed
+kind: conference
 startDate: "2022-12-03"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Estudos e Carreira. O que mudou e como se adaptar?
 slug: estudos-e-carreira-o-que-mudou-e-como-se-adaptar-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-26T19:00:56-03:00"
 endDate: "2026-05-26T21:30:56-03:00"
 timezone: America/Sao_Paulo

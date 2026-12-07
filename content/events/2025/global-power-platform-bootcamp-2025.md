@@ -2,6 +2,7 @@
 name: Global Power Platform Bootcamp 2025
 slug: global-power-platform-bootcamp-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-20"
 endDate: null
 timezone: America/Sao_Paulo

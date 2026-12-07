@@ -2,6 +2,7 @@
 name: Congresso da Cidadania Digital 2025
 slug: congresso-da-cidadania-digital-2025
 status: confirmed
+kind: conference
 startDate: "2025-09-24"
 endDate: "2025-09-25"
 timezone: America/Sao_Paulo

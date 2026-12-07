@@ -2,6 +2,7 @@
 name: Meetup BotCity | Desenvolvendo automações inteligentes com visão computacional (2024)
 slug: meetup-botcity-desenvolvendo-automacoes-inteligentes-com-visao-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-29"
 endDate: null
 timezone: America/Sao_Paulo

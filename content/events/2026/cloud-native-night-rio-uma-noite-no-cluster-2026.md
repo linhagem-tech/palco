@@ -2,6 +2,7 @@
 name: Cloud Native Night Rio! Uma noite no cluster!
 slug: cloud-native-night-rio-uma-noite-no-cluster-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-18T18:00:38-03:00"
 endDate: "2026-11-18T22:00:38-03:00"
 timezone: America/Sao_Paulo

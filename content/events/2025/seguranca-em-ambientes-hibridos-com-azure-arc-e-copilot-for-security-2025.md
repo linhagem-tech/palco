@@ -2,6 +2,7 @@
 name: Segurança em Ambientes Híbridos com Azure Arc e Copilot for Security (2025)
 slug: seguranca-em-ambientes-hibridos-com-azure-arc-e-copilot-for-security-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-21"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Agile Trends Nordeste (2026)
 slug: agile-trends-nordeste-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-02"
 endDate: null
 timezone: America/Sao_Paulo

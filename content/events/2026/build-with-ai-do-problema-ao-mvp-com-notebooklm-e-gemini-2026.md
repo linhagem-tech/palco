@@ -2,6 +2,7 @@
 name: Build with AI - Do problema ao MVP com NotebookLM e Gemini
 slug: build-with-ai-do-problema-ao-mvp-com-notebooklm-e-gemini-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-28T09:00:00-03:00"
 endDate: "2026-03-28T11:00:00-03:00"
 timezone: America/Sao_Paulo

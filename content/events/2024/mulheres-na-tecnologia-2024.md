@@ -2,6 +2,7 @@
 name: Mulheres na Tecnologia (2024)
 slug: mulheres-na-tecnologia-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-09"
 endDate: null
 timezone: America/Sao_Paulo

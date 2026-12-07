@@ -2,6 +2,7 @@
 name: DevOpsDays Brasília (2024)
 slug: devopsdays-brasilia-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-23"
 endDate: null
 timezone: America/Sao_Paulo

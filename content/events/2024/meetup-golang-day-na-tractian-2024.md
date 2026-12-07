@@ -2,6 +2,7 @@
 name: Meetup Golang Day na Tractian (2024)
 slug: meetup-golang-day-na-tractian-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-19"
 endDate: null
 timezone: America/Sao_Paulo

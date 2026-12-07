@@ -2,6 +2,7 @@
 name: "Beer for Devs: Agro é TECH (2024)"
 slug: beer-for-devs-agro-e-tech-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-12"
 endDate: null
 timezone: America/Sao_Paulo

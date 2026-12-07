@@ -2,6 +2,7 @@
 name: "GDGirls day #1"
 slug: gdgirls-day-1-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-14T14:00:00-03:00"
 endDate: "2026-03-14T16:30:00-03:00"
 timezone: America/Sao_Paulo

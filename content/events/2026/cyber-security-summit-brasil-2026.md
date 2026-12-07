@@ -2,6 +2,7 @@
 name: Cyber Security Summit Brasil 2026
 slug: cyber-security-summit-brasil-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-05"
 endDate: "2026-10-06"
 timezone: America/Sao_Paulo

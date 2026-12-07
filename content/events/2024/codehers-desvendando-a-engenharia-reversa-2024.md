@@ -2,6 +2,7 @@
 name: CodeHERs - Desvendando a Engenharia Reversa (2024)
 slug: codehers-desvendando-a-engenharia-reversa-2024
 status: confirmed
+kind: conference
 startDate: "2024-07-06"
 endDate: "2024-07-14"
 timezone: America/Sao_Paulo

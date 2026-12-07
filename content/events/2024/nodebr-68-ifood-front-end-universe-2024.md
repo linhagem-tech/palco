@@ -2,6 +2,7 @@
 name: NodeBR 68 - IFood - Front-End Universe (2024)
 slug: nodebr-68-ifood-front-end-universe-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-01"
 endDate: null
 timezone: America/Sao_Paulo

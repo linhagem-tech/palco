@@ -2,6 +2,7 @@
 name: "Escola Livre de IA​: IA Generativa e Agentes de IA Generativa​ (2025)"
 slug: escola-livre-de-ia-ia-generativa-e-agentes-de-ia-generativa-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-12"
 endDate: null
 timezone: America/Sao_Paulo

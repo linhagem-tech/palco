@@ -2,6 +2,7 @@
 name: Analise de Dados com Inteligência Artificial
 slug: analise-de-dados-com-inteligencia-artificial-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-13T08:00:00-04:00"
 endDate: "2026-08-13T17:00:00-04:00"
 timezone: America/Porto_Velho

@@ -2,6 +2,7 @@
 name: "Build with AI: Construindo Aplicações com a IDE Antigravity"
 slug: build-with-ai-construindo-aplicacoes-com-a-ide-antigravity-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-16T14:00:00-03:00"
 endDate: "2026-05-16T16:00:00-03:00"
 timezone: America/Maceio

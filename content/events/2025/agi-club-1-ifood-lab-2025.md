@@ -2,6 +2,7 @@
 name: "AGI Club #1 - Ifood Lab (2025)"
 slug: agi-club-1-ifood-lab-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-19"
 endDate: null
 timezone: America/Sao_Paulo

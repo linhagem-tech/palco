@@ -2,6 +2,7 @@
 name: "Conecta Tech/Nortejs - Web Dev Essencial: Da Requisição ao Resultado (2026)"
 slug: conecta-tech-nortejs-web-dev-essencial-da-requisicao-ao-resultado-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-12"
 endDate: null
 timezone: America/Sao_Paulo

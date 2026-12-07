@@ -2,6 +2,7 @@
 name: Encontro de final de ano Java Girls JUG - SP (2024)
 slug: encontro-de-final-de-ano-java-girls-jug-sp-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-14"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Do While 2022
 slug: do-while-2022
 status: confirmed
+kind: meetup
 startDate: "2022-12-01"
 endDate: null
 timezone: America/Sao_Paulo

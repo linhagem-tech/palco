@@ -2,6 +2,7 @@
 name: Build With AI Hands on IFCE - Maracanaú
 slug: build-with-ai-hands-on-ifce-maracanau-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-20T09:00:00-03:00"
 endDate: "2026-06-20T12:30:00-03:00"
 timezone: America/Fortaleza

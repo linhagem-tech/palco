@@ -2,6 +2,7 @@
 name: CodeCon Select Experience 2025
 slug: codecon-select-experience-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-01"
 endDate: null
 timezone: America/Sao_Paulo

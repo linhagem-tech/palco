@@ -2,6 +2,7 @@
 name: DEVPIRA Festival 2024
 slug: devpira-festival-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-07"
 endDate: null
 timezone: America/Sao_Paulo

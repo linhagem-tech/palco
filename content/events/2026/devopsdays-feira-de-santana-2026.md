@@ -2,6 +2,7 @@
 name: DevOpsDays Feira de Santana 2026
 slug: devopsdays-feira-de-santana-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-05"
 endDate: "2026-09-05"
 timezone: America/Sao_Paulo

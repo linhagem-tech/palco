@@ -2,6 +2,7 @@
 name: XII Escola Regional de Computação do Ceará, Maranhão e Piauí (ERCEMAPI 2024)
 slug: xii-escola-regional-de-computacao-do-ceara-maranhao-e-piaui-ercemapi-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-11"
 endDate: "2024-09-13"
 timezone: America/Sao_Paulo

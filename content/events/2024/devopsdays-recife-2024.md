@@ -2,6 +2,7 @@
 name: DevOpsDays Recife 2024
 slug: devopsdays-recife-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-14"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: TechVerso Fadergs & GDG (2024)
 slug: techverso-fadergs-gdg-2024
 status: confirmed
+kind: meetup
 startDate: "2024-04-02"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: PHPSP Pub (2025)
 slug: phpsp-pub-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-09"
 endDate: null
 timezone: America/Sao_Paulo

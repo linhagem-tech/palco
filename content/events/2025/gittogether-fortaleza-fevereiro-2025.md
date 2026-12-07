@@ -2,6 +2,7 @@
 name: GitTogether Fortaleza - Fevereiro (2025)
 slug: gittogether-fortaleza-fevereiro-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-15"
 endDate: null
 timezone: America/Sao_Paulo

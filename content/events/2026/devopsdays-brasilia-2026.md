@@ -2,6 +2,7 @@
 name: DevOpsDays Brasília 2026
 slug: devopsdays-brasilia-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-14"
 endDate: "2026-11-14"
 timezone: America/Sao_Paulo

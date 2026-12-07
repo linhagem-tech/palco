@@ -2,6 +2,7 @@
 name: Gambiconf (2023)
 slug: gambiconf-2023
 status: confirmed
+kind: conference
 startDate: "2023-11-25"
 endDate: "2023-11-26"
 timezone: America/Sao_Paulo

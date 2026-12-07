@@ -2,6 +2,7 @@
 name: "Café e Inteligência Artificial na Prática: Experiências do Cotidiano"
 slug: cafe-e-inteligencia-artificial-na-pratica-experiencias-do-cotidiano-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-25T18:30:00-03:00"
 endDate: "2026-08-25T19:30:00-03:00"
 timezone: America/Sao_Paulo

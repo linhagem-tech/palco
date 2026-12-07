@@ -2,6 +2,7 @@
 name: DevFest Americana (2024)
 slug: devfest-americana-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-23"
 endDate: null
 timezone: America/Sao_Paulo

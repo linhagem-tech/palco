@@ -2,6 +2,7 @@
 name: "Construindo IA em Escala: da Engenharia ao Impacto no Cliente (2026)"
 slug: construindo-ia-em-escala-da-engenharia-ao-impacto-no-cliente-2026
 status: confirmed
+kind: meetup
 startDate: "2026-12-03T11:30:00Z"
 endDate: null
 timezone: America/Sao_Paulo

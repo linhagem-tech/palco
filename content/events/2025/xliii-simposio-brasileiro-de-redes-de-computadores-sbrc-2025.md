@@ -2,6 +2,7 @@
 name: XLIII Simpósio Brasileiro de Redes de Computadores - SBRC 2025
 slug: xliii-simposio-brasileiro-de-redes-de-computadores-sbrc-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-19"
 endDate: "2025-05-23"
 timezone: America/Sao_Paulo

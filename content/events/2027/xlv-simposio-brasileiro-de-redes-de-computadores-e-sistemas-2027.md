@@ -2,6 +2,7 @@
 name: XLV Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC 2027)
 slug: xlv-simposio-brasileiro-de-redes-de-computadores-e-sistemas-2027
 status: confirmed
+kind: conference
 startDate: "2027-05-17"
 endDate: "2027-05-21"
 timezone: America/Sao_Paulo

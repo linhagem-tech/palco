@@ -2,6 +2,7 @@
 name: "Meetup: Egde Computing no frontend: Construindo aplicações web ultra rápidas e escaláveis (2025)"
 slug: meetup-egde-computing-no-frontend-construindo-aplicacoes-web-ultra-2025
 status: confirmed
+kind: meetup
 startDate: "2025-07-15"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Explorando o Futuro da Tecnologia: Imaginação e Inovação"
 slug: explorando-o-futuro-da-tecnologia-imaginacao-e-inovacao-2026
 status: confirmed
+kind: meetup
 startDate: "2026-02-25T15:00:00-03:00"
 endDate: "2026-02-25T16:30:00-03:00"
 timezone: America/Sao_Paulo

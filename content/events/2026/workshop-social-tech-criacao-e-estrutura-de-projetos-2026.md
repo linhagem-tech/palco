@@ -2,6 +2,7 @@
 name: "Workshop Social Tech: Criação e Estrutura de Projetos"
 slug: workshop-social-tech-criacao-e-estrutura-de-projetos-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-15T09:00:09-03:00"
 endDate: "2026-08-15T12:00:09-03:00"
 timezone: America/Bahia

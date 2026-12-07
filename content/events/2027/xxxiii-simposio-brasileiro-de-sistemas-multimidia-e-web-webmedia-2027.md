@@ -2,6 +2,7 @@
 name: XXXIII Simpósio Brasileiro de Sistemas Multimídia e Web (WebMedia 2027)
 slug: xxxiii-simposio-brasileiro-de-sistemas-multimidia-e-web-webmedia-2027
 status: confirmed
+kind: conference
 startDate: "2027-10-26"
 endDate: "2027-10-29"
 timezone: America/Sao_Paulo

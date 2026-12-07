@@ -2,6 +2,7 @@
 name: WorkShop Online - Ferramenta gratuitas do Gemini
 slug: workshop-online-ferramenta-gratuitas-do-gemini-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-04T20:00:00-03:00"
 endDate: "2026-12-04T21:00:00-03:00"
 timezone: America/Sao_Paulo

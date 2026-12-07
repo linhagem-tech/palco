@@ -2,6 +2,7 @@
 name: "Webinar: Engenharia de Dados e Negócios (2024)"
 slug: webinar-engenharia-de-dados-e-negocios-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-23"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Técnicas de criação rápida para GitHub Copilot que todo dev deve conhecer (2024)
 slug: tecnicas-de-criacao-rapida-para-github-copilot-que-todo-dev-deve-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-03"
 endDate: null
 timezone: America/Sao_Paulo

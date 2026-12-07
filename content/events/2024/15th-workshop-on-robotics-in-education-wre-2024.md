@@ -2,6 +2,7 @@
 name: 15th Workshop on Robotics in Education (WRE 2024)
 slug: 15th-workshop-on-robotics-in-education-wre-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-13"
 endDate: "2024-11-15"
 timezone: America/Sao_Paulo

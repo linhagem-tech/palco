@@ -2,6 +2,7 @@
 name: Imersão Roga DX 2024
 slug: imersao-roga-dx-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-06"
 endDate: "2024-12-08"
 timezone: America/Sao_Paulo

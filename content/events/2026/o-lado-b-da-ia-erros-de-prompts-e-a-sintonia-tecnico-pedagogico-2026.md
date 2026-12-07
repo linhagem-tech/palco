@@ -2,6 +2,7 @@
 name: "O Lado B da IA: Erros de Prompts e a Sintonia Técnico-Pedagógico."
 slug: o-lado-b-da-ia-erros-de-prompts-e-a-sintonia-tecnico-pedagogico-2026
 status: confirmed
+kind: meetup
 startDate: "2026-02-10T21:00:58-03:00"
 endDate: "2026-02-10T21:01:05-03:00"
 timezone: America/Maceio

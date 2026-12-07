@@ -2,6 +2,7 @@
 name: Meetup Nubank - Projetando arquiteturas de software escaláveis e robustas (2023)
 slug: meetup-nubank-projetando-arquiteturas-de-software-escalaveis-e-robustas-2023
 status: confirmed
+kind: meetup
 startDate: "2023-10-26"
 endDate: null
 timezone: America/Sao_Paulo

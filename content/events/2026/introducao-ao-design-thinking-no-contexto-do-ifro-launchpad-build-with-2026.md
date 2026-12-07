@@ -2,6 +2,7 @@
 name: Introdução ao Design Thinking no contexto do IFRO Launchpad – Build With AI
 slug: introducao-ao-design-thinking-no-contexto-do-ifro-launchpad-build-with-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-05T08:00:45-04:00"
 endDate: "2026-03-05T17:30:45-04:00"
 timezone: America/Porto_Velho

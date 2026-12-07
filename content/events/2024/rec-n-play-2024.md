@@ -2,6 +2,7 @@
 name: REC'n'Play 2024
 slug: rec-n-play-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-06"
 endDate: "2024-11-09"
 timezone: America/Sao_Paulo

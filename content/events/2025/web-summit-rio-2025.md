@@ -2,6 +2,7 @@
 name: Web Summit Rio 2025
 slug: web-summit-rio-2025
 status: confirmed
+kind: conference
 startDate: "2025-04-27"
 endDate: "2025-04-30"
 timezone: America/Sao_Paulo

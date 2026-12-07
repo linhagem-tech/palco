@@ -2,6 +2,7 @@
 name: Elas por Elas (2022)
 slug: elas-por-elas-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-08"
 endDate: null
 timezone: America/Sao_Paulo

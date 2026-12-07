@@ -2,6 +2,7 @@
 name: Visualização de dados - Análise Exploratória (Parte 2) - Clube do livro
 slug: visualizacao-de-dados-analise-exploratoria-parte-2-clube-do-livro-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-11"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Campus Party Brasília 2022 – CPBSB4
 slug: campus-party-brasilia-2022-cpbsb4-2022
 status: confirmed
+kind: conference
 startDate: "2022-03-23"
 endDate: "2022-03-27"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Black in Tech Experience no Insper! (2024)
 slug: black-in-tech-experience-no-insper-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-06"
 endDate: null
 timezone: America/Sao_Paulo

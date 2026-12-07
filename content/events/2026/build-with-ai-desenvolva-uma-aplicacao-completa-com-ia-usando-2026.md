@@ -2,6 +2,7 @@
 name: "Build With AI: Desenvolva uma aplicação completa com IA usando Antigravity"
 slug: build-with-ai-desenvolva-uma-aplicacao-completa-com-ia-usando-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-26T19:20:00-03:00"
 endDate: "2026-06-26T22:30:00-03:00"
 timezone: America/Sao_Paulo

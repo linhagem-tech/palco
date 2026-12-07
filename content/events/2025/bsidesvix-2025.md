@@ -2,6 +2,7 @@
 name: BSidesVix 2025
 slug: bsidesvix-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-14"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Workshop sobre Técnicas de Conectividade para Dispositivos Móveis
 slug: workshop-sobre-tecnicas-de-conectividade-para-dispositivos-moveis-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-16T08:00:07-03:00"
 endDate: "2026-05-16T17:00:07-03:00"
 timezone: America/Sao_Paulo

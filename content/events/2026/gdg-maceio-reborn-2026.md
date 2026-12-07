@@ -2,6 +2,7 @@
 name: GDG Maceió Reborn
 slug: gdg-maceio-reborn-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-16T19:30:00-03:00"
 endDate: "2026-06-16T21:00:00-03:00"
 timezone: America/Maceio

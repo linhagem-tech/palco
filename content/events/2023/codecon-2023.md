@@ -2,6 +2,7 @@
 name: CodeCon (2023)
 slug: codecon-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-22"
 endDate: "2023-06-23"
 timezone: America/Sao_Paulo

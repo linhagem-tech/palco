@@ -2,6 +2,7 @@
 name: 0b11 Maratona de Programação Layers (2026)
 slug: 0b11-maratona-de-programacao-layers-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-17"
 endDate: null
 timezone: America/Sao_Paulo

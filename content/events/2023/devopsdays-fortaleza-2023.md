@@ -2,6 +2,7 @@
 name: DevOpsDays Fortaleza (2023)
 slug: devopsdays-fortaleza-2023
 status: confirmed
+kind: conference
 startDate: "2023-09-02"
 endDate: null
 timezone: America/Sao_Paulo

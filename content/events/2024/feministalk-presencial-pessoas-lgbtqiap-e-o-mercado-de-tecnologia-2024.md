@@ -2,6 +2,7 @@
 name: Feministalk Presencial - Pessoas LGBTQIAP+ e o mercado de tecnologia (2024)
 slug: feministalk-presencial-pessoas-lgbtqiap-e-o-mercado-de-tecnologia-2024
 status: confirmed
+kind: meetup
 startDate: "2024-06-22"
 endDate: null
 timezone: America/Sao_Paulo

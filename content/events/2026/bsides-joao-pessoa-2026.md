@@ -2,6 +2,7 @@
 name: BSides João Pessoa 2026
 slug: bsides-joao-pessoa-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-19"
 endDate: "2026-09-19"
 timezone: America/Sao_Paulo

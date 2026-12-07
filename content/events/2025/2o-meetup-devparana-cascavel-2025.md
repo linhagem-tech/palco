@@ -2,6 +2,7 @@
 name: 2o Meetup DevParaná Cascavel (2025)
 slug: 2o-meetup-devparana-cascavel-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-10"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Maratona de Inovação - Games (2024)
 slug: maratona-de-inovacao-games-2024
 status: confirmed
+kind: conference
 startDate: "2024-08-01"
 endDate: "2024-08-03"
 timezone: America/Sao_Paulo

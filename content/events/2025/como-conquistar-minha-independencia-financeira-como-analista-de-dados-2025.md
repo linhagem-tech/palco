@@ -2,6 +2,7 @@
 name: Como conquistar minha independência financeira como Analista de Dados? (2025)
 slug: como-conquistar-minha-independencia-financeira-como-analista-de-dados-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-11"
 endDate: null
 timezone: America/Sao_Paulo

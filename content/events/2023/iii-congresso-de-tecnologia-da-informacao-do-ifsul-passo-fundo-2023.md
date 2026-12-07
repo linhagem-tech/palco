@@ -2,6 +2,7 @@
 name: III Congresso de Tecnologia da Informação do IFSul Passo Fundo (2023)
 slug: iii-congresso-de-tecnologia-da-informacao-do-ifsul-passo-fundo-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-01"
 endDate: "2023-06-03"
 timezone: America/Sao_Paulo

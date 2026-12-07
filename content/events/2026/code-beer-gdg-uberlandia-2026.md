@@ -2,6 +2,7 @@
 name: Code Beer | GDG Uberlândia
 slug: code-beer-gdg-uberlandia-2026
 status: confirmed
+kind: conference
 startDate: "2026-12-02T19:00:00-03:00"
 endDate: "2026-12-02T22:00:00-03:00"
 timezone: America/Sao_Paulo

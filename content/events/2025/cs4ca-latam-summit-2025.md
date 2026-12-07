@@ -2,6 +2,7 @@
 name: CS4CA LatAm Summit (2025)
 slug: cs4ca-latam-summit-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-28"
 endDate: "2025-10-29"
 timezone: America/Sao_Paulo

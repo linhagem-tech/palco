@@ -2,6 +2,7 @@
 name: SIRENA Conference - 2025
 slug: sirena-conference-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-29"
 endDate: null
 timezone: America/Sao_Paulo

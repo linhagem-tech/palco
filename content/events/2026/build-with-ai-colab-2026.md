@@ -2,6 +2,7 @@
 name: Build With AI COLAB
 slug: build-with-ai-colab-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-16T00:00:00-03:00"
 endDate: "2026-05-16T17:00:00-03:00"
 timezone: America/Sao_Paulo

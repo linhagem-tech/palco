@@ -2,6 +2,7 @@
 name: Caravana Cloud and Data (2023)
 slug: caravana-cloud-and-data-2023
 status: confirmed
+kind: meetup
 startDate: "2023-05-27"
 endDate: null
 timezone: America/Sao_Paulo

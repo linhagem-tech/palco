@@ -2,6 +2,7 @@
 name: DEVPIRA .NET Wknd (2024)
 slug: devpira-net-wknd-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-02"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Python Brasil 2026
 slug: python-brasil-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-14"
 endDate: null
 timezone: America/Sao_Paulo

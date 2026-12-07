@@ -2,6 +2,7 @@
 name: + Tech Sul e Sudeste Pará - Marabá
 slug: tech-sul-e-sudeste-para-maraba-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-26T18:30:00-03:00"
 endDate: "2026-06-26T22:00:00-03:00"
 timezone: America/Sao_Paulo

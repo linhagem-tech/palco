@@ -2,6 +2,7 @@
 name: O último GDGolo do ano!
 slug: o-ultimo-gdgolo-do-ano-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-19T18:30:00-03:00"
 endDate: "2026-11-19T23:30:00-03:00"
 timezone: America/Sao_Paulo

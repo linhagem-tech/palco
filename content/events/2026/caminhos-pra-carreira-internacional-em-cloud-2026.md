@@ -2,6 +2,7 @@
 name: Caminhos pra carreira internacional em Cloud (2026)
 slug: caminhos-pra-carreira-internacional-em-cloud-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-22"
 endDate: null
 timezone: America/Sao_Paulo

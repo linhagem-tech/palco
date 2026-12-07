@@ -2,6 +2,7 @@
 name: Caminhos para uma Carreira em Cloud para Mulheres (2025)
 slug: caminhos-para-uma-carreira-em-cloud-para-mulheres-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-13"
 endDate: null
 timezone: America/Sao_Paulo

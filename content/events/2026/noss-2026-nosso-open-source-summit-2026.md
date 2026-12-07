@@ -2,6 +2,7 @@
 name: NOSS 2026 - Nosso Open Source Summit
 slug: noss-2026-nosso-open-source-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-30"
 endDate: null
 timezone: America/Sao_Paulo

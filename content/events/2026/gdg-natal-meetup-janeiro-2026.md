@@ -2,6 +2,7 @@
 name: GDG Natal — Meetup JANEIRO/2026
 slug: gdg-natal-meetup-janeiro-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-31T15:13:45-03:00"
 endDate: "2026-01-31T16:13:45-03:00"
 timezone: America/Fortaleza

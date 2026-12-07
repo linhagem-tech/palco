@@ -2,6 +2,7 @@
 name: XXVII Ibero-American Conference on Software Engineering (CIbSE 2024)
 slug: xxvii-ibero-american-conference-on-software-engineering-cibse-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-06"
 endDate: "2024-05-10"
 timezone: America/Sao_Paulo

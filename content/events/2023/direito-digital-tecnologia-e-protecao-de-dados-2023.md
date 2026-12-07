@@ -2,6 +2,7 @@
 name: Direito Digital, Tecnologia e Proteção de Dados (2023)
 slug: direito-digital-tecnologia-e-protecao-de-dados-2023
 status: confirmed
+kind: conference
 startDate: "2023-06-15"
 endDate: "2023-06-16"
 timezone: America/Sao_Paulo

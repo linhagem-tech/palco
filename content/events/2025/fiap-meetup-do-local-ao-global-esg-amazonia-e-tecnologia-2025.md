@@ -2,6 +2,7 @@
 name: "FIAP Meetup - Do local ao Global ESG: Amazônia e tecnologia (2025)"
 slug: fiap-meetup-do-local-ao-global-esg-amazonia-e-tecnologia-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-28"
 endDate: null
 timezone: America/Sao_Paulo

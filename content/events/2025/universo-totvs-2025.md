@@ -2,6 +2,7 @@
 name: UNIVERSO TOTVS 2025
 slug: universo-totvs-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-17"
 endDate: "2025-06-18"
 timezone: America/Sao_Paulo

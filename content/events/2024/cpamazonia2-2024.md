@@ -2,6 +2,7 @@
 name: CPAmazônia2 2024
 slug: cpamazonia2-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-09"
 endDate: "2024-10-13"
 timezone: America/Sao_Paulo

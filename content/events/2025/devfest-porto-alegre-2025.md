@@ -2,6 +2,7 @@
 name: DevFest Porto Alegre 2025
 slug: devfest-porto-alegre-2025
 status: confirmed
+kind: conference
 startDate: "2025-12-06"
 endDate: null
 timezone: America/Sao_Paulo

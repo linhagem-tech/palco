@@ -2,6 +2,7 @@
 name: Tosconf[6] (2026)
 slug: tosconf-6-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-28"
 endDate: null
 timezone: America/Sao_Paulo

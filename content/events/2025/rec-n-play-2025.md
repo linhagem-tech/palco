@@ -2,6 +2,7 @@
 name: REC'n Play 2025
 slug: rec-n-play-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-15"
 endDate: "2025-10-18"
 timezone: America/Sao_Paulo

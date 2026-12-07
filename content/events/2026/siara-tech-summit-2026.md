@@ -2,6 +2,7 @@
 name: Siará Tech Summit 2026
 slug: siara-tech-summit-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-07"
 endDate: null
 timezone: America/Sao_Paulo

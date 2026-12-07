@@ -2,6 +2,7 @@
 name: MVP Conf 2025 Brasil
 slug: mvp-conf-2025-brasil-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-24"
 endDate: "2025-10-25"
 timezone: America/Sao_Paulo

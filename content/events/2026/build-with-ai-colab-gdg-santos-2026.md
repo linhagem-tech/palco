@@ -2,6 +2,7 @@
 name: Build with AI Colab GDG Santos
 slug: build-with-ai-colab-gdg-santos-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-23T13:00:00-03:00"
 endDate: "2026-05-23T17:30:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: The Developers Life Weekend 2025
 slug: the-developers-life-weekend-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-07"
 endDate: "2025-11-08"
 timezone: America/Sao_Paulo

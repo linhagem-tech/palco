@@ -2,6 +2,7 @@
 name: Hackers to Hackers Conference (2024)
 slug: hackers-to-hackers-conference-2024
 status: confirmed
+kind: conference
 startDate: "2024-12-14"
 endDate: "2024-12-15"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: WordCamp Brasil 2026
 slug: wordcamp-brasil-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-30"
 endDate: "2026-10-31"
 timezone: America/Sao_Paulo

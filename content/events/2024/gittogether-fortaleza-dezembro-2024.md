@@ -2,6 +2,7 @@
 name: GitTogether Fortaleza - Dezembro (2024)
 slug: gittogether-fortaleza-dezembro-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-07"
 endDate: null
 timezone: America/Sao_Paulo

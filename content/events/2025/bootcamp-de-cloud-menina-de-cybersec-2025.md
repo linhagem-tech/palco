@@ -2,6 +2,7 @@
 name: Bootcamp de Cloud - Menina de Cybersec
 slug: bootcamp-de-cloud-menina-de-cybersec-2025
 status: confirmed
+kind: conference
 startDate: "2025-06-23T22:00:00+00:00"
 endDate: "2025-06-24T02:00:00+00:00"
 timezone: America/Sao_Paulo

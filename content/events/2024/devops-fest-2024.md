@@ -2,6 +2,7 @@
 name: DevOps Fest 2024
 slug: devops-fest-2024
 status: confirmed
+kind: conference
 startDate: "2024-03-11"
 endDate: "2024-03-14"
 timezone: America/Sao_Paulo

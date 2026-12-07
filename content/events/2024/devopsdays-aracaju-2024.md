@@ -2,6 +2,7 @@
 name: DevOpsDays Aracaju 2024
 slug: devopsdays-aracaju-2024
 status: confirmed
+kind: conference
 startDate: "2024-04-20"
 endDate: null
 timezone: America/Sao_Paulo

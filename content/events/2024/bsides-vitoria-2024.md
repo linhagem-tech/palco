@@ -2,6 +2,7 @@
 name: BSides - Vitória (2024)
 slug: bsides-vitoria-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-18"
 endDate: null
 timezone: America/Sao_Paulo

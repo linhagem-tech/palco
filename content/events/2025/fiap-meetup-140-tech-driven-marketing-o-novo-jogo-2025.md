@@ -2,6 +2,7 @@
 name: "FIAP Meetup #140 - Tech-Driven Marketing: o novo jogo. (2025)"
 slug: fiap-meetup-140-tech-driven-marketing-o-novo-jogo-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-06"
 endDate: null
 timezone: America/Sao_Paulo

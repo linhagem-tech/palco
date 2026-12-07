@@ -2,6 +2,7 @@
 name: CyberSecFest SP (2025)
 slug: cybersecfest-sp-2025
 status: confirmed
+kind: meetup
 startDate: "2025-08-21"
 endDate: null
 timezone: America/Sao_Paulo

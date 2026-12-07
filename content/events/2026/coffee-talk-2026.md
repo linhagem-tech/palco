@@ -2,6 +2,7 @@
 name: Coffee & Talk
 slug: coffee-talk-2026
 status: confirmed
+kind: meetup
 startDate: "2026-10-23T08:00:00-03:00"
 endDate: "2026-10-23T10:00:00-03:00"
 timezone: America/Sao_Paulo

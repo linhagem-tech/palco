@@ -2,6 +2,7 @@
 name: DEVPIRA Festival 2025
 slug: devpira-festival-2025
 status: confirmed
+kind: conference
 startDate: "2025-12-06"
 endDate: null
 timezone: America/Sao_Paulo

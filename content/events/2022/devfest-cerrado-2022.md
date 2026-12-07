@@ -2,6 +2,7 @@
 name: DevFest Cerrado (2022)
 slug: devfest-cerrado-2022
 status: confirmed
+kind: conference
 startDate: "2022-11-26"
 endDate: null
 timezone: America/Sao_Paulo

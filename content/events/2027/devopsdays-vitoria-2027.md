@@ -2,6 +2,7 @@
 name: DevOpsDays Vitória 2027
 slug: devopsdays-vitoria-2027
 status: confirmed
+kind: conference
 startDate: "2027-01-23T09:00:00-03:00"
 endDate: "2027-01-23T18:00:00-03:00"
 timezone: America/Sao_Paulo

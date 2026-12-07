@@ -2,6 +2,7 @@
 name: Hacking Na Web Day - Rio de Janeiro - 2025
 slug: hacking-na-web-day-rio-de-janeiro-2025
 status: confirmed
+kind: meetup
 startDate: "2025-09-13"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Google I/O Extended Agreste 2024
 slug: google-i-o-extended-agreste-2024
 status: confirmed
+kind: meetup
 startDate: "2024-08-17"
 endDate: null
 timezone: America/Sao_Paulo

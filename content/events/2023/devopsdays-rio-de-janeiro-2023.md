@@ -2,6 +2,7 @@
 name: DevOpsDays Rio de Janeiro (2023)
 slug: devopsdays-rio-de-janeiro-2023
 status: confirmed
+kind: conference
 startDate: "2023-08-19"
 endDate: null
 timezone: America/Sao_Paulo

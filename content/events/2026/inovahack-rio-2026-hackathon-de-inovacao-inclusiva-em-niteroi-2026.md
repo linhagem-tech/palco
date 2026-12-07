@@ -2,6 +2,7 @@
 name: InovaHack Rio 2026 · Hackathon de Inovação Inclusiva em Niterói
 slug: inovahack-rio-2026-hackathon-de-inovacao-inclusiva-em-niteroi-2026
 status: confirmed
+kind: hackathon
 startDate: "2026-12-11T09:00:00-03:00"
 endDate: "2026-12-13T20:00:00-03:00"
 timezone: America/Sao_Paulo

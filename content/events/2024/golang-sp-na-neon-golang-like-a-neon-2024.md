@@ -2,6 +2,7 @@
 name: Golang SP na Neon - Golang like a neon! (2024)
 slug: golang-sp-na-neon-golang-like-a-neon-2024
 status: confirmed
+kind: meetup
 startDate: "2024-03-14"
 endDate: null
 timezone: America/Sao_Paulo

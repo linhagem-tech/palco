@@ -2,6 +2,7 @@
 name: Dos Dados à Decisão. Desenvolvendo um Sistema de Recomendação
 slug: dos-dados-a-decisao-desenvolvendo-um-sistema-de-recomendacao-2026
 status: confirmed
+kind: meetup
 startDate: "2026-11-07T08:30:56-03:00"
 endDate: "2026-11-07T12:30:56-03:00"
 timezone: America/Sao_Paulo

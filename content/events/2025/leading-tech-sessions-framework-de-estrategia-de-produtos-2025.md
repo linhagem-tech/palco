@@ -2,6 +2,7 @@
 name: "Leading Tech Sessions: Framework de Estratégia de Produtos (2025)"
 slug: leading-tech-sessions-framework-de-estrategia-de-produtos-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-13"
 endDate: null
 timezone: America/Sao_Paulo

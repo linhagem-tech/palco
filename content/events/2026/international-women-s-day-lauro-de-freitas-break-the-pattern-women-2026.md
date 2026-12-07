@@ -2,6 +2,7 @@
 name: International Women’s Day Lauro de Freitas – Break the Pattern | Women Techmakers
 slug: international-women-s-day-lauro-de-freitas-break-the-pattern-women-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-28T08:30:00-03:00"
 endDate: "2026-03-28T12:30:00-03:00"
 timezone: America/Bahia

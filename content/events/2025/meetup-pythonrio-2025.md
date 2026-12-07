@@ -2,6 +2,7 @@
 name: Meetup - PythOnRio (2025)
 slug: meetup-pythonrio-2025
 status: confirmed
+kind: meetup
 startDate: "2025-12-10"
 endDate: null
 timezone: America/Sao_Paulo

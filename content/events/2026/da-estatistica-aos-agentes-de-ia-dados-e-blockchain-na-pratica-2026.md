@@ -2,6 +2,7 @@
 name: "Da Estatística aos Agentes de IA: Dados e Blockchain na Prática"
 slug: da-estatistica-aos-agentes-de-ia-dados-e-blockchain-na-pratica-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-04T19:00:00-03:00"
 endDate: "2026-11-04T22:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Talk@School'25
 slug: talk-school-25-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-14T15:44:36-03:00"
 endDate: "2025-06-14T16:44:39-03:00"
 timezone: America/Maceio

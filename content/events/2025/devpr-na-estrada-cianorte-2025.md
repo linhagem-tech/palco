@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Cianorte (2025)"
 slug: devpr-na-estrada-cianorte-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-12"
 endDate: null
 timezone: America/Sao_Paulo

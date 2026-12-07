@@ -2,6 +2,7 @@
 name: IWD Santos 2025
 slug: iwd-santos-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-05"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: GDG Lauro de Freitas - Virtual Office Hours
 slug: gdg-lauro-de-freitas-virtual-office-hours-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-03T20:00:58-03:00"
 endDate: "2026-03-03T21:30:58-03:00"
 timezone: America/Bahia

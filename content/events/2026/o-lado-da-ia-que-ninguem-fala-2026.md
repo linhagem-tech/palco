@@ -2,6 +2,7 @@
 name: O Lado da IA que Ninguém Fala!
 slug: o-lado-da-ia-que-ninguem-fala-2026
 status: confirmed
+kind: conference
 startDate: "2026-03-12T19:00:00-03:00"
 endDate: "2026-03-12T21:30:00-03:00"
 timezone: America/Sao_Paulo

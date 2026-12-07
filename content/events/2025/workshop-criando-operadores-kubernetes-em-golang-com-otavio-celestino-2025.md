@@ -2,6 +2,7 @@
 name: "Workshop: Criando Operadores Kubernetes em GoLang com Otávio Celestino (2025)"
 slug: workshop-criando-operadores-kubernetes-em-golang-com-otavio-celestino-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-01"
 endDate: null
 timezone: America/Sao_Paulo

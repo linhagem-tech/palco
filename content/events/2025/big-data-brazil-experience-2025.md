@@ -2,6 +2,7 @@
 name: Big Data Brazil Experience 2025
 slug: big-data-brazil-experience-2025
 status: confirmed
+kind: meetup
 startDate: "2025-11-22"
 endDate: null
 timezone: America/Sao_Paulo

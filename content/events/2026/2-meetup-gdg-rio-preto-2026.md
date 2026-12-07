@@ -2,6 +2,7 @@
 name: 2º Meetup GDG Rio Preto 2026
 slug: 2-meetup-gdg-rio-preto-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-28T09:00:00-03:00"
 endDate: "2026-03-28T12:00:00-03:00"
 timezone: America/Sao_Paulo

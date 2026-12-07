@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Foz do Iguaçu (2025)"
 slug: devpr-na-estrada-foz-do-iguacu-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-11"
 endDate: null
 timezone: America/Sao_Paulo

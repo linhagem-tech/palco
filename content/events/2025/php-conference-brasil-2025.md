@@ -2,6 +2,7 @@
 name: PHP Conference Brasil 2025
 slug: php-conference-brasil-2025
 status: confirmed
+kind: conference
 startDate: "2025-12-01"
 endDate: "2025-12-06"
 timezone: America/Sao_Paulo

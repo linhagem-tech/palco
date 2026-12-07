@@ -2,6 +2,7 @@
 name: "FIAP Meetup - UX e produto na era da IA: expandindo possibilidades (2024)"
 slug: fiap-meetup-ux-e-produto-na-era-da-ia-expandindo-possibilidades-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-09"
 endDate: null
 timezone: America/Sao_Paulo

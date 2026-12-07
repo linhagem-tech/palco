@@ -2,6 +2,7 @@
 name: Build with AI Colab GDG Americana & Caragua
 slug: build-with-ai-colab-gdg-americana-caragua-2026
 status: confirmed
+kind: meetup
 startDate: "2026-04-25T13:00:00-03:00"
 endDate: "2026-04-25T17:30:00-03:00"
 timezone: America/Sao_Paulo

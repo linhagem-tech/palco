@@ -2,6 +2,7 @@
 name: Python Norte 2025
 slug: python-norte-2025
 status: confirmed
+kind: conference
 startDate: "2025-07-04"
 endDate: null
 timezone: America/Sao_Paulo

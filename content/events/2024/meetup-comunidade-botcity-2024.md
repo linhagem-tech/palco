@@ -2,6 +2,7 @@
 name: Meetup Comunidade BotCity (2024)
 slug: meetup-comunidade-botcity-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-19"
 endDate: null
 timezone: America/Sao_Paulo

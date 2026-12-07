@@ -2,6 +2,7 @@
 name: Guia prático para mudar de carreira e ingressar na área de dados (2025)
 slug: guia-pratico-para-mudar-de-carreira-e-ingressar-na-area-de-dados-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-19"
 endDate: null
 timezone: America/Sao_Paulo

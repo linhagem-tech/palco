@@ -2,6 +2,7 @@
 name: Codecon Summit 27
 slug: codecon-summit-27-2027
 status: confirmed
+kind: conference
 startDate: "2027-07-23T12:00:00Z"
 endDate: "2027-07-24T22:00:00Z"
 timezone: America/Sao_Paulo

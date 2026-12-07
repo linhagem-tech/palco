@@ -2,6 +2,7 @@
 name: LatAm Cyber Summit & CS4CA LATAM (Cyber Security for Critical Assets)
 slug: latam-cyber-summit-cs4ca-latam-cyber-security-for-critical-assets-2024
 status: confirmed
+kind: conference
 startDate: "2024-10-29"
 endDate: "2024-10-30"
 timezone: America/Sao_Paulo

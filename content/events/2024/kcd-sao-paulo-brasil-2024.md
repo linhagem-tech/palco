@@ -2,6 +2,7 @@
 name: KCD São Paulo - Brasil 2024
 slug: kcd-sao-paulo-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-02-24"
 endDate: null
 timezone: America/Sao_Paulo

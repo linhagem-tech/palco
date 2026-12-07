@@ -2,6 +2,7 @@
 name: Esquenta IWD SJC | Evento Online Exclusivo para Mulheres
 slug: esquenta-iwd-sjc-evento-online-exclusivo-para-mulheres-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-11T19:30:00-03:00"
 endDate: "2026-03-11T20:30:00-03:00"
 timezone: America/Sao_Paulo

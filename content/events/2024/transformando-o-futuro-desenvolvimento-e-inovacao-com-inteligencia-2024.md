@@ -2,6 +2,7 @@
 name: "Transformando o Futuro: Desenvolvimento e Inovação com Inteligência Artificial (2024)"
 slug: transformando-o-futuro-desenvolvimento-e-inovacao-com-inteligencia-2024
 status: confirmed
+kind: meetup
 startDate: "2024-10-29"
 endDate: null
 timezone: America/Sao_Paulo

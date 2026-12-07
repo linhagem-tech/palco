@@ -2,6 +2,7 @@
 name: "FIAP Meetup - IA na Hiperautomação: fundamentos, estratégias e aplicações (2025)"
 slug: fiap-meetup-ia-na-hiperautomacao-fundamentos-estrategias-e-aplicacoes-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-03"
 endDate: null
 timezone: America/Sao_Paulo

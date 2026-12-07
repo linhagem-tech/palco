@@ -2,6 +2,7 @@
 name: "Roda de Conversa Online: Nuvem, Carreira e Certificações AWS (2026)"
 slug: roda-de-conversa-online-nuvem-carreira-e-certificacoes-aws-2026
 status: confirmed
+kind: meetup
 startDate: "2026-12-12"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: XLII Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC 2024)
 slug: xlii-simposio-brasileiro-de-redes-de-computadores-e-sistemas-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-20"
 endDate: "2024-05-24"
 timezone: America/Sao_Paulo

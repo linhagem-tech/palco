@@ -2,6 +2,7 @@
 name: XXVII Escola Regional de Alto Desempenho da Região Sul (ERAD-RS 2027)
 slug: xxvii-escola-regional-de-alto-desempenho-da-regiao-sul-erad-rs-2027
 status: confirmed
+kind: conference
 startDate: "2027-05-12"
 endDate: "2027-05-14"
 timezone: America/Sao_Paulo

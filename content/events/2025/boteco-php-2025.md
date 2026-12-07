@@ -2,6 +2,7 @@
 name: Boteco PHP
 slug: boteco-php-2025
 status: confirmed
+kind: conference
 startDate: "2025-03-15T20:00:00+00:00"
 endDate: "2025-03-16T00:00:00+00:00"
 timezone: America/Sao_Paulo

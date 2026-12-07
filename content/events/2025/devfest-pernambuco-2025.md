@@ -2,6 +2,7 @@
 name: DEVFEST Pernambuco (2025)
 slug: devfest-pernambuco-2025
 status: confirmed
+kind: conference
 startDate: "2025-12-26"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: DevOps Days Recife (2022)
 slug: devops-days-recife-2022
 status: confirmed
+kind: meetup
 startDate: "2022-12-10"
 endDate: null
 timezone: America/Sao_Paulo

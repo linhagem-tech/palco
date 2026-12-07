@@ -2,6 +2,7 @@
 name: CryptoRave 2024
 slug: cryptorave-2024
 status: confirmed
+kind: conference
 startDate: "2024-05-10"
 endDate: "2024-05-11"
 timezone: America/Sao_Paulo

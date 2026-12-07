@@ -2,6 +2,7 @@
 name: "GDG São João no 19º ENGRENE: IA, Flutter e Gestão de Software"
 slug: gdg-sao-joao-no-19-engrene-ia-flutter-e-gestao-de-software-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-08T20:00:00-03:00"
 endDate: "2026-09-08T22:00:00-03:00"
 timezone: America/Sao_Paulo

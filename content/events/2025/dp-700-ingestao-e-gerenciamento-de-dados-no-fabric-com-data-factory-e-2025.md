@@ -2,6 +2,7 @@
 name: "DP-700: Ingestão e gerenciamento de dados no Fabric com Data Factory e Notebooks (2025)"
 slug: dp-700-ingestao-e-gerenciamento-de-dados-no-fabric-com-data-factory-e-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-08"
 endDate: null
 timezone: America/Sao_Paulo

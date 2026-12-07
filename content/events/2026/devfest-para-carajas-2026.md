@@ -2,6 +2,7 @@
 name: Devfest Pará -  Carajás
 slug: devfest-para-carajas-2026
 status: confirmed
+kind: conference
 startDate: "2026-10-29T09:30:47-03:00"
 endDate: "2026-10-29T21:30:47-03:00"
 timezone: America/Belem

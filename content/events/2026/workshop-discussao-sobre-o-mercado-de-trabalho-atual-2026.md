@@ -2,6 +2,7 @@
 name: "Workshop: Discussão sobre o Mercado de Trabalho Atual"
 slug: workshop-discussao-sobre-o-mercado-de-trabalho-atual-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-30T19:00:00-03:00"
 endDate: "2026-03-30T20:00:00-03:00"
 timezone: America/Sao_Paulo

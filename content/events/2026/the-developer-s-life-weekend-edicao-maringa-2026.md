@@ -2,6 +2,7 @@
 name: The Developer's Life Weekend - Edição Maringá
 slug: the-developer-s-life-weekend-edicao-maringa-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-29T19:00:11-03:00"
 endDate: "2026-05-30T18:00:11-03:00"
 timezone: America/Sao_Paulo

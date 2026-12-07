@@ -2,6 +2,7 @@
 name: MeteorJS Meetup Brasil (2022)
 slug: meteorjs-meetup-brasil-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-20"
 endDate: null
 timezone: America/Sao_Paulo

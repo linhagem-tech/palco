@@ -2,6 +2,7 @@
 name: "Front Feelings: Acessibilidade & IA no Front (2025)"
 slug: front-feelings-acessibilidade-ia-no-front-2025
 status: confirmed
+kind: meetup
 startDate: "2025-10-09"
 endDate: null
 timezone: America/Sao_Paulo

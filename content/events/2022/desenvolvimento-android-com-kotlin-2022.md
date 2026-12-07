@@ -2,6 +2,7 @@
 name: Desenvolvimento Android com Kotlin (2022)
 slug: desenvolvimento-android-com-kotlin-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-22"
 endDate: null
 timezone: America/Sao_Paulo

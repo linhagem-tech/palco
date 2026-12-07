@@ -2,6 +2,7 @@
 name: PHP Velho Oeste 2025
 slug: php-velho-oeste-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-30"
 endDate: "2025-05-31"
 timezone: America/Sao_Paulo

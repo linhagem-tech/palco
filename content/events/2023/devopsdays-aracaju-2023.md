@@ -2,6 +2,7 @@
 name: DevOpsDays Aracaju (2023)
 slug: devopsdays-aracaju-2023
 status: confirmed
+kind: conference
 startDate: "2023-05-06"
 endDate: null
 timezone: America/Sao_Paulo

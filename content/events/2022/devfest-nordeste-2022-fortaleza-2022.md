@@ -2,6 +2,7 @@
 name: DevFest Nordeste 2022 - Fortaleza
 slug: devfest-nordeste-2022-fortaleza-2022
 status: confirmed
+kind: conference
 startDate: "2022-12-13"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "DevPR na Estrada: Campo Mourão (2025)"
 slug: devpr-na-estrada-campo-mourao-2025
 status: confirmed
+kind: meetup
 startDate: "2025-03-14"
 endDate: null
 timezone: America/Sao_Paulo

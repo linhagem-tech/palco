@@ -2,6 +2,7 @@
 name: "Thasfin #16 | Fcamara | Elastic | Orange Juice (2024)"
 slug: thasfin-16-fcamara-elastic-orange-juice-2024
 status: confirmed
+kind: meetup
 startDate: "2024-04-19"
 endDate: null
 timezone: America/Sao_Paulo

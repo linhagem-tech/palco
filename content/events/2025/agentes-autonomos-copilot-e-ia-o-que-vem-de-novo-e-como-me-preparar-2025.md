@@ -2,6 +2,7 @@
 name: "Agentes Autônomos, Copilot e IA: o que vem de novo e como me preparar? (2025)"
 slug: agentes-autonomos-copilot-e-ia-o-que-vem-de-novo-e-como-me-preparar-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-21"
 endDate: null
 timezone: America/Sao_Paulo

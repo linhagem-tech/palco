@@ -2,6 +2,7 @@
 name: O Melhor do Microsoft Build (2025)
 slug: o-melhor-do-microsoft-build-2025
 status: confirmed
+kind: meetup
 startDate: "2025-06-17"
 endDate: null
 timezone: America/Sao_Paulo

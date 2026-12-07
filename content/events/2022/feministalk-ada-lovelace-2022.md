@@ -2,6 +2,7 @@
 name: Feministalk Ada Lovelace (2022)
 slug: feministalk-ada-lovelace-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-18"
 endDate: null
 timezone: America/Sao_Paulo

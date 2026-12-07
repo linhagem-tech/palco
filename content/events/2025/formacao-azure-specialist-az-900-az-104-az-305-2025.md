@@ -2,6 +2,7 @@
 name: Formação Azure Specialist AZ-900 AZ-104 AZ-305 (2025)
 slug: formacao-azure-specialist-az-900-az-104-az-305-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-24"
 endDate: "2025-05-25"
 timezone: America/Sao_Paulo

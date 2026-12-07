@@ -2,6 +2,7 @@
 name: XConf América Latina 2024
 slug: xconf-america-latina-2024
 status: confirmed
+kind: meetup
 startDate: "2024-11-09"
 endDate: null
 timezone: America/Sao_Paulo

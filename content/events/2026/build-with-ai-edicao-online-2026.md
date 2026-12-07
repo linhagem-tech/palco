@@ -2,6 +2,7 @@
 name: Build with AI – [ Edição Online ]
 slug: build-with-ai-edicao-online-2026
 status: confirmed
+kind: meetup
 startDate: "2026-03-21T13:00:00-03:00"
 endDate: "2026-03-21T16:00:00-03:00"
 timezone: America/Sao_Paulo

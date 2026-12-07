@@ -2,6 +2,7 @@
 name: BxSec 2024
 slug: bxsec-2024
 status: confirmed
+kind: meetup
 startDate: "2024-08-24"
 endDate: null
 timezone: America/Sao_Paulo

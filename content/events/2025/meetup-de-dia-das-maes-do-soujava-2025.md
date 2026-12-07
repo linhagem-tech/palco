@@ -2,6 +2,7 @@
 name: Meetup de Dia das Mães do SouJava (2025)
 slug: meetup-de-dia-das-maes-do-soujava-2025
 status: confirmed
+kind: meetup
 startDate: "2025-05-21"
 endDate: null
 timezone: America/Sao_Paulo

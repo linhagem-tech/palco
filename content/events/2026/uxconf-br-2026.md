@@ -2,6 +2,7 @@
 name: UXConf BR 2026
 slug: uxconf-br-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-25"
 endDate: "2026-09-26"
 timezone: America/Sao_Paulo

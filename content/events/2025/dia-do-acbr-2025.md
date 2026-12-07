@@ -2,6 +2,7 @@
 name: Dia do ACBr (2025)
 slug: dia-do-acbr-2025
 status: confirmed
+kind: conference
 startDate: "2025-11-06"
 endDate: "2025-11-07"
 timezone: America/Sao_Paulo

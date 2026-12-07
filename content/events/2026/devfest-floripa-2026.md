@@ -2,6 +2,7 @@
 name: DevFest Floripa 2026
 slug: devfest-floripa-2026
 status: confirmed
+kind: conference
 startDate: "2026-11-14T13:00:00-03:00"
 endDate: "2026-11-14T18:30:00-03:00"
 timezone: America/Sao_Paulo

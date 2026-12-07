@@ -2,6 +2,7 @@
 name: Qiskit Fall Fest Brasil 2024
 slug: qiskit-fall-fest-brasil-2024
 status: confirmed
+kind: conference
 startDate: "2024-11-17"
 endDate: "2024-11-21"
 timezone: America/Sao_Paulo

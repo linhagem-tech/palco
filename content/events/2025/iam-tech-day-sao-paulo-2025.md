@@ -2,6 +2,7 @@
 name: IAM Tech Day São Paulo 2025
 slug: iam-tech-day-sao-paulo-2025
 status: confirmed
+kind: conference
 startDate: "2025-04-10"
 endDate: "2025-04-11"
 timezone: America/Sao_Paulo

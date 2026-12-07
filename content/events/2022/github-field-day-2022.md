@@ -2,6 +2,7 @@
 name: GitHub Field day (2022)
 slug: github-field-day-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-29"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "FIAP & PM3 - Dados e Gamificação: estratégias para gerar valor nos negócios (2025)"
 slug: fiap-pm3-dados-e-gamificacao-estrategias-para-gerar-valor-nos-negocios-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-19"
 endDate: null
 timezone: America/Sao_Paulo

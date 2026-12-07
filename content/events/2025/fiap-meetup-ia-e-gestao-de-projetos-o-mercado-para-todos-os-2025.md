@@ -2,6 +2,7 @@
 name: "FIAP Meetup - IA E Gestão de projetos: o mercado para todos os profissionais (2025)"
 slug: fiap-meetup-ia-e-gestao-de-projetos-o-mercado-para-todos-os-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-22"
 endDate: null
 timezone: America/Sao_Paulo

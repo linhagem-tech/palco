@@ -2,6 +2,7 @@
 name: Accenture (2022)
 slug: accenture-2022
 status: confirmed
+kind: meetup
 startDate: "2022-10-26"
 endDate: null
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Meetup Codecon - #12 - Joinville (2025)"
 slug: meetup-codecon-12-joinville-2025
 status: confirmed
+kind: meetup
 startDate: "2025-01-23"
 endDate: null
 timezone: America/Sao_Paulo

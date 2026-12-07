@@ -2,6 +2,7 @@
 name: SBBD 2026 — Simpósio Brasileiro de Banco de Dados
 slug: sbbd-2026-simposio-brasileiro-de-banco-de-dados-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-08"
 endDate: "2026-09-11"
 timezone: America/Sao_Paulo

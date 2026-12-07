@@ -2,6 +2,7 @@
 name: CodeCon (2022)
 slug: codecon-2022
 status: confirmed
+kind: conference
 startDate: "2022-09-22"
 endDate: "2022-09-25"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: "Estratégia de proteção de Inovações na Era Digital: Direitos Autorais e Patentes"
 slug: estrategia-de-protecao-de-inovacoes-na-era-digital-direitos-autorais-e-2026
 status: confirmed
+kind: conference
 startDate: "2026-06-10T19:00:16-03:00"
 endDate: "2026-06-10T21:00:16-03:00"
 timezone: America/Sao_Paulo

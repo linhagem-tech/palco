@@ -2,6 +2,7 @@
 name: Clube do Livro Java Efetivo (2024)
 slug: clube-do-livro-java-efetivo-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-19"
 endDate: null
 timezone: America/Sao_Paulo

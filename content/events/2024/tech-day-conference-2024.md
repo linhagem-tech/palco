@@ -2,6 +2,7 @@
 name: Tech Day Conference (2024)
 slug: tech-day-conference-2024
 status: confirmed
+kind: conference
 startDate: "2024-06-29"
 endDate: null
 timezone: America/Sao_Paulo

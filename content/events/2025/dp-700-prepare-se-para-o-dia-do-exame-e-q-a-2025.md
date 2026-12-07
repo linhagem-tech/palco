@@ -2,6 +2,7 @@
 name: "DP-700: Prepare-se para o dia do exame e Q&A (2025)"
 slug: dp-700-prepare-se-para-o-dia-do-exame-e-q-a-2025
 status: confirmed
+kind: meetup
 startDate: "2025-04-23"
 endDate: null
 timezone: America/Sao_Paulo

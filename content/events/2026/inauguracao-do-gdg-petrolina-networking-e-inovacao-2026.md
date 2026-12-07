@@ -2,6 +2,7 @@
 name: "Inauguração do GDG Petrolina: Networking e Inovação"
 slug: inauguracao-do-gdg-petrolina-networking-e-inovacao-2026
 status: confirmed
+kind: conference
 startDate: "2026-08-11T19:00:30-03:00"
 endDate: "2026-08-11T22:00:30-03:00"
 timezone: America/Sao_Paulo

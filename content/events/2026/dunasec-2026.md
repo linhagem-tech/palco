@@ -2,6 +2,7 @@
 name: DunaSec 2026
 slug: dunasec-2026
 status: confirmed
+kind: meetup
 startDate: "2026-05-30"
 endDate: null
 timezone: America/Sao_Paulo

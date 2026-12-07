@@ -2,6 +2,7 @@
 name: Jornada CriaJogos Arapiraca (2024)
 slug: jornada-criajogos-arapiraca-2024
 status: confirmed
+kind: conference
 startDate: "2024-09-23"
 endDate: "2024-09-27"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: Google I/O Extended + Build with AI 2026 - Natal
 slug: google-i-o-extended-build-with-ai-2026-natal-2026
 status: confirmed
+kind: meetup
 startDate: "2026-06-05T01:00:00-03:00"
 endDate: "2026-06-06T18:00:00-03:00"
 timezone: America/Fortaleza

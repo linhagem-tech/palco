@@ -2,6 +2,7 @@
 name: Day of Data Vitória 2026
 slug: day-of-data-vitoria-2026
 status: confirmed
+kind: conference
 startDate: "2026-09-19"
 endDate: "2026-09-19"
 timezone: America/Sao_Paulo

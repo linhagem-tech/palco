@@ -2,6 +2,7 @@
 name: BB Digital Week (2025)
 slug: bb-digital-week-2025
 status: confirmed
+kind: conference
 startDate: "2025-10-28"
 endDate: "2025-10-30"
 timezone: America/Sao_Paulo

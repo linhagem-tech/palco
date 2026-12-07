@@ -2,6 +2,7 @@
 name: "GDG BH Meet #2"
 slug: gdg-bh-meet-2-2026
 status: confirmed
+kind: meetup
 startDate: "2026-01-31T08:30:00-03:00"
 endDate: "2026-01-31T12:00:00-03:00"
 timezone: America/Sao_Paulo

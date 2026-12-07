@@ -2,6 +2,7 @@
 name: Do Legado ao Moderno & O Padrão Gringo & O WordPress não é lento.
 slug: do-legado-ao-moderno-o-padrao-gringo-o-wordpress-nao-e-lento-2026
 status: confirmed
+kind: conference
 startDate: "2026-05-28T19:00:00-03:00"
 endDate: "2026-05-28T22:00:00-03:00"
 timezone: America/Sao_Paulo

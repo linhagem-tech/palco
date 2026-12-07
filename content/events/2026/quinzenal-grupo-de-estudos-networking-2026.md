@@ -2,6 +2,7 @@
 name: "[Quinzenal] Grupo de Estudos & Networking"
 slug: quinzenal-grupo-de-estudos-networking-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-14T19:00:00-03:00"
 endDate: "2026-08-14T20:00:00-03:00"
 timezone: America/Sao_Paulo

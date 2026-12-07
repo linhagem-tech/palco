@@ -2,6 +2,7 @@
 name: GDG Londrina | Meetup Agosto/2026
 slug: gdg-londrina-meetup-agosto-2026
 status: confirmed
+kind: meetup
 startDate: "2026-08-29T09:00:44-03:00"
 endDate: "2026-08-29T12:00:44-03:00"
 timezone: America/Sao_Paulo

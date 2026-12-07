@@ -2,6 +2,7 @@
 name: Impacta Tech Summit (2025)
 slug: impacta-tech-summit-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-14"
 endDate: "2025-05-19"
 timezone: America/Sao_Paulo

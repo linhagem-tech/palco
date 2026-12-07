@@ -2,6 +2,7 @@
 name: "A sair com Devs | Conexões reais fora do código #0001"
 slug: a-sair-com-devs-conexoes-reais-fora-do-codigo-0001-2026
 status: confirmed
+kind: conference
 startDate: "2026-04-17T18:00:00-03:00"
 endDate: "2026-04-17T21:00:00-03:00"
 timezone: America/Sao_Paulo

@@ -2,6 +2,7 @@
 name: SQL Saturday Joinville 2025
 slug: sql-saturday-joinville-2025
 status: confirmed
+kind: conference
 startDate: "2025-04-05"
 endDate: null
 timezone: America/Sao_Paulo

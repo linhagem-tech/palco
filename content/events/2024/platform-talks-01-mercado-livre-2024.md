@@ -2,6 +2,7 @@
 name: "Platform Talks #01 - Mercado Livre (2024)"
 slug: platform-talks-01-mercado-livre-2024
 status: confirmed
+kind: meetup
 startDate: "2024-12-05"
 endDate: null
 timezone: America/Sao_Paulo

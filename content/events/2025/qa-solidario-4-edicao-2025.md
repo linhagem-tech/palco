@@ -2,6 +2,7 @@
 name: "QA Solidário: 4ª edição (2025)"
 slug: qa-solidario-4-edicao-2025
 status: confirmed
+kind: conference
 startDate: "2025-05-12"
 endDate: "2025-05-16"
 timezone: America/Sao_Paulo

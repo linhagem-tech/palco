@@ -2,6 +2,7 @@
 name: "DP-700: Implementar e gerenciar soluções analíticas no Microsoft Fabric (2025)"
 slug: dp-700-implementar-e-gerenciar-solucoes-analiticas-no-microsoft-fabric-2025
 status: confirmed
+kind: meetup
 startDate: "2025-02-17"
 endDate: null
 timezone: America/Sao_Paulo

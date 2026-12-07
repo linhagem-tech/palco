@@ -2,6 +2,7 @@
 name: PyCaxias (2024)
 slug: pycaxias-2024
 status: confirmed
+kind: meetup
 startDate: "2024-07-06"
 endDate: null
 timezone: America/Sao_Paulo

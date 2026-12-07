@@ -2,6 +2,7 @@
 name: DevFest Recife 2026
 slug: devfest-recife-2026
 status: tbd
+kind: conference
 startDate: "2026-12-05"
 endDate: "2026-12-05"
 timezone: America/Sao_Paulo
