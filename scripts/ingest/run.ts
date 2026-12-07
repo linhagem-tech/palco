@@ -25,6 +25,7 @@ import { frontinAdapter } from './adapters/frontin'
 import { guildAdapter } from './adapters/guild'
 import { gdgAdapter } from './adapters/gdg'
 import { campuspartyAdapter } from './adapters/campusparty'
+import { sbcAdapter } from './adapters/sbc'
 import { sessionizeAdapter } from './adapters/sessionize'
 import { symplaAdapter } from './adapters/sympla'
 import { findOfficialLink, type LinkFinderStats } from './link-finder'
@@ -47,6 +48,7 @@ export const ADAPTERS: readonly SourceAdapter[] = [
   frontinAdapter as SourceAdapter,
   guildAdapter as SourceAdapter,
   gdgAdapter as SourceAdapter,
+  sbcAdapter as SourceAdapter,
 ]
 
 export interface SourceReport {
