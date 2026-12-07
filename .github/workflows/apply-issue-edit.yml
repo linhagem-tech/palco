@@ -185,10 +185,35 @@ jobs:
           SLUG: ${{ steps.apply.outputs.slug }}
           FIELD: ${{ steps.apply.outputs.field }}
         run: |
+          set +e
           url=$(gh pr create \
             --base main \
             --head "$BRANCH" \
             --title "content: atualiza ${FIELD} de ${SLUG}" \
-            --body-file "$RUNNER_TEMP/pr-body.md")
-          echo "Pull request: ${url}" >> "$GITHUB_STEP_SUMMARY"
-          echo "::notice::PR aberto: ${url}"
+            --body-file "$RUNNER_TEMP/pr-body.md" 2> "$RUNNER_TEMP/pr-error.txt")
+          status=$?
+          set -e
+
+          if [ "$status" -eq 0 ]; then
+            echo "Pull request: ${url}" >> "$GITHUB_STEP_SUMMARY"
+            echo "::notice::PR aberto: ${url}"
+            exit 0
+          fi
+
+          # See the sibling workflow: the org may forbid GITHUB_TOKEN from
+          # opening a pull request, and the branch is already pushed.
+          compare="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1"
+          {
+            echo 'A correção foi validada e está no branch, mas o GitHub não permite que o token do Actions abra o pull request.'
+            echo
+            echo "Abra pelo link: ${compare}"
+            echo
+            echo '```'
+            cat "$RUNNER_TEMP/pr-error.txt" || true
+            echo '```'
+            echo
+            echo 'O corpo sugerido para o PR está em anexo nesta execução:'
+            echo "${RUN_URL}"
+          } > "$RUNNER_TEMP/pr-comment.md"
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/pr-comment.md"
+          echo "::warning::PR não aberto pelo Actions; compare no comentário da issue #${ISSUE_NUMBER}"
