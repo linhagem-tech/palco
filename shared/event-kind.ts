@@ -82,14 +82,21 @@ function instantOf(value: string | null | undefined): number | undefined {
   return Number.isNaN(parsed) ? undefined : parsed
 }
 
-/** Whole days the event covers; 0 when it starts and ends on its own day. */
+/**
+ * Whole days the event covers; 0 when it starts and ends on its own day.
+ *
+ * Measured as elapsed time, not as a difference of calendar-day indexes. A
+ * meetup written as `19:00`-`21:30` in São Paulo lands on `22:00Z`-`00:30Z`, so
+ * its two instants fall on two different UTC days while the event itself lasts
+ * two and a half hours: the index difference said "more than one day" and the
+ * classifier put twenty-four community evenings on the conference calendar.
+ */
 function daysSpanned(signals: EventKindSignals): number | undefined {
   const start = instantOf(signals.startDate)
   const end = instantOf(signals.endDate)
   if (start === undefined || end === undefined) return undefined
-  const startDay = Math.floor(start / 86_400_000)
-  const endDay = Math.floor(end / 86_400_000)
-  return Math.max(0, endDay - startDay)
+  if (end <= start) return 0
+  return Math.floor((end - start) / 86_400_000)
 }
 
 function hasCallForPapers(signals: EventKindSignals): boolean {
