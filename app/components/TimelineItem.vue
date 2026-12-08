@@ -36,6 +36,7 @@ const props = withDefaults(
   {
     date: null,
     endDate: null,
+    timezone: undefined,
     active: false,
   },
 )
