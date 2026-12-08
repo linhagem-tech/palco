@@ -17,6 +17,7 @@
     </span>
 
     <span class="flex flex-wrap items-center gap-1.5 sm:justify-end">
+      <EventTag v-if="kindTag" :label="kindTag" />
       <EventTag v-if="cfpTag" :label="cfpTag" tone="accent" />
       <EventBadge
         v-for="badge in badges"
@@ -34,8 +35,11 @@
  *
  * The CFP is the same accent tag the card carries, not a badge: it is the one
  * fact a reader can act on, and it keeps its wording and its deadline here too.
+ * The kind is the same muted tag the card carries, first in the cluster because
+ * it classifies the whole row; the badges after it stay status.
  */
 import type { EventFormat, TechEvent } from '~/types/event'
+import { kindTagLabel } from '#shared/event-kind'
 import { useNow } from '~/composables/useNow'
 import {
   formatDateRange,
@@ -69,6 +73,9 @@ const metaLabel = computed(() => {
   if (place) return place
   return event.format === 'online' ? 'Online' : 'Local a definir'
 })
+
+/** Classifies the row the way a category does, and stays muted for it. */
+const kindTag = computed(() => kindTagLabel(props.event.kind))
 
 /** The tag says what the reader can do and until when; an open call without a
  * closing date still names the action. */

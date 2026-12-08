@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import {
   deriveEventKind,
   kindConflictsWithSignals,
+  kindTagLabel,
   type EventKindSignals,
 } from '../shared/event-kind'
 
@@ -97,5 +98,18 @@ describe('kindConflictsWithSignals', () => {
       startDate: '2027-09-22T14:00:00-03:00',
       endDate: '2027-09-22T21:00:00-03:00',
     })).toBeNull()
+  })
+})
+
+describe('kindTagLabel', () => {
+  it('names the kind in the singular, as the tag on a card reads it', () => {
+    expect(kindTagLabel('conference')).toBe('Conferência')
+    expect(kindTagLabel('meetup')).toBe('Meetup')
+    expect(kindTagLabel('hackathon')).toBe('Hackathon')
+  })
+
+  it('has no tag for a record without a kind', () => {
+    expect(kindTagLabel(undefined)).toBeNull()
+    expect(kindTagLabel(null)).toBeNull()
   })
 })

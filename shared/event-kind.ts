@@ -187,6 +187,20 @@ export const KIND_PAGES = {
   },
 } as const satisfies Record<EventKind, Record<string, string>>
 
+/**
+ * The kind as one reader-facing tag: `Conferência`, `Meetup`, `Hackathon`.
+ *
+ * The tag classifies a single event, so it uses the singular from `KIND_PAGES`
+ * and only raises the first letter: the page table keeps its words in sentence
+ * case for prose, and a card tag that read `conferência` would start a line in
+ * the middle of a sentence.
+ */
+export function kindTagLabel(kind: EventKind | null | undefined): string | null {
+  if (!kind) return null
+  const { singular } = KIND_PAGES[kind]
+  return singular.charAt(0).toUpperCase() + singular.slice(1)
+}
+
 /** `conferencias` -> `conference`, or null when the slug is not a kind. */
 export function kindFromSlug(slug: string): EventKind | null {
   const normalized = slug.trim().toLowerCase()

@@ -46,7 +46,10 @@
         <EventTag :label="cfpTag" tone="accent" />
       </p>
 
-      <ul v-if="categoryTags.length" class="flex list-none flex-wrap gap-1">
+      <ul v-if="kindTag || categoryTags.length" class="flex list-none flex-wrap gap-1">
+        <li v-if="kindTag">
+          <EventTag :label="kindTag" />
+        </li>
         <li v-for="tag in categoryTags" :key="tag">
           <EventTag :label="tag" />
         </li>
@@ -77,9 +80,11 @@
  * Flat editorial card (DESIGN.md §2). The whole card is one link.
  *
  * The card is read top to bottom as one record: banner, seal, name, date,
- * place, the open CFP, categories, summary. There is no badge shape inside it:
- * a card is not a status board, and the only chip it carries is the CFP tag,
- * because that is the single fact the reader can act on.
+ * place, the open CFP, the kind and the categories, summary. There is no badge
+ * shape inside it: a card is not a status board, and the only accent chip it
+ * carries is the CFP tag, because that is the single fact the reader can act
+ * on. The kind is a muted classification tag beside the categories, never a
+ * colour of its own.
  *
  * With a banner the card is a picture card. Without one it is a text card: no
  * empty banner, an accent rule, and one extra fact at the foot. Both cards lead
@@ -89,6 +94,7 @@
 import { ArrowRightIcon } from '@heroicons/vue/16/solid'
 import type { TechEvent } from '~/types/event'
 import { getCategoryLabel, normalizeCategory } from '#shared/taxonomy'
+import { kindTagLabel } from '#shared/event-kind'
 import { useNow } from '~/composables/useNow'
 import {
   formatDateRange,
@@ -172,6 +178,10 @@ const placeLabel = computed(() => {
 })
 
 const CATEGORY_LIMIT = 3
+
+/** The form of the event, muted: it classifies the record the way a category
+ * does, and the reader can compare a column by it. Absent, the tag is absent. */
+const kindTag = computed(() => kindTagLabel(props.event.kind))
 
 const categoryTags = computed(() => {
   const labels: string[] = []
