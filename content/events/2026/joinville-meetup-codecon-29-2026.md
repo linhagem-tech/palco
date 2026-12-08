@@ -2,7 +2,7 @@
 name: "Joinville - Meetup Codecon - #29"
 slug: joinville-meetup-codecon-29-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-12-10T22:00:00Z"
 endDate: "2026-12-11T00:30:00Z"
 timezone: America/Sao_Paulo

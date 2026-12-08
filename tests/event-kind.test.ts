@@ -90,4 +90,12 @@ describe('kindConflictsWithSignals', () => {
       endDate: '2026-05-23',
     })).toContain('conferência')
   })
+
+  it('does not flag talks in the name of a conference as a conflicting meetup signal', () => {
+    expect(kindConflictsWithSignals('conference', {
+      name: 'Data Literacy Talks Summit',
+      startDate: '2027-09-22T14:00:00-03:00',
+      endDate: '2027-09-22T21:00:00-03:00',
+    })).toBeNull()
+  })
 })

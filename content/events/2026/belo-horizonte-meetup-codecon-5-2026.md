@@ -2,7 +2,7 @@
 name: "Belo Horizonte - Meetup Codecon - #5"
 slug: belo-horizonte-meetup-codecon-5-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-12-09T22:00:00Z"
 endDate: "2026-12-10T00:30:00Z"
 timezone: America/Sao_Paulo

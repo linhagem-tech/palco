@@ -2,7 +2,7 @@
 name: "São Paulo - Meetup Codecon - #17"
 slug: sao-paulo-meetup-codecon-17-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-12-08T22:00:00Z"
 endDate: "2026-12-09T00:30:00Z"
 timezone: America/Sao_Paulo

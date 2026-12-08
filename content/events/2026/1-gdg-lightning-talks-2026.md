@@ -2,7 +2,7 @@
 name: 1º GDG Lightning Talks
 slug: 1-gdg-lightning-talks-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-05-14T19:00:00-03:00"
 endDate: "2026-05-14T21:00:00-03:00"
 timezone: America/Sao_Paulo

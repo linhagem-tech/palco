@@ -2,7 +2,7 @@
 name: "Elixir Carajás Meetup #006"
 slug: elixir-carajas-meetup-006-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-01-22T22:30:00+00:00"
 endDate: "2026-01-23T00:00:00+00:00"
 timezone: America/Belem

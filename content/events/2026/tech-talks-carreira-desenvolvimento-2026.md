@@ -2,7 +2,7 @@
 name: "Tech Talks: Carreira & Desenvolvimento"
 slug: tech-talks-carreira-desenvolvimento-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-09-07T19:00:00-03:00"
 endDate: "2026-09-07T21:00:00-03:00"
 timezone: America/Sao_Paulo

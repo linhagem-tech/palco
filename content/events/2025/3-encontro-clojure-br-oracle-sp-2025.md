@@ -2,7 +2,7 @@
 name: "#3 Encontro Clojure BR - Oracle/SP"
 slug: 3-encontro-clojure-br-oracle-sp-2025
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2025-08-22T21:00:00+00:00"
 endDate: "2025-08-23T00:00:00+00:00"
 timezone: America/Sao_Paulo

@@ -144,14 +144,13 @@ export function deriveEventKind(signals: EventKindSignals): KindDerivation {
 /** True when a curator wrote a kind that the signals contradict outright. */
 export function kindConflictsWithSignals(kind: EventKind, signals: EventKindSignals): string | null {
   const name = normalized(signals.name ?? '')
-  const days = daysSpanned(signals)
-  const multiDay = days !== undefined && days >= 1
 
   if (kind === 'hackathon' && !HACKATHON.test(name) && !HACKATHON_BRANDS.test(name)) {
     return 'kind diz hackathon e o nome não diz'
   }
-  if (kind === 'conference' && !multiDay && !hasCallForPapers(signals) && MEETUP.test(name)) {
-    return 'kind diz conferência e o nome diz encontro de um dia'
+  const inferred = deriveEventKind(signals)
+  if (kind === 'conference' && inferred.kind === 'meetup' && inferred.confident) {
+    return 'kind diz conferência, mas nome e sinais indicam meetup'
   }
   return null
 }

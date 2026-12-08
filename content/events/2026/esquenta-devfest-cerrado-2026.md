@@ -2,7 +2,7 @@
 name: Esquenta DevFest Cerrado 2026
 slug: esquenta-devfest-cerrado-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-11-25T18:00:00-03:00"
 endDate: "2026-11-25T21:00:00-03:00"
 timezone: America/Sao_Paulo

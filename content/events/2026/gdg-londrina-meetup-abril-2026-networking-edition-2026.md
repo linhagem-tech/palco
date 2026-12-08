@@ -2,7 +2,7 @@
 name: GDG Londrina Meetup Abril/2026 - Networking Edition
 slug: gdg-londrina-meetup-abril-2026-networking-edition-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-04-28T19:00:00-03:00"
 endDate: "2026-04-28T22:00:00-03:00"
 timezone: America/Sao_Paulo
