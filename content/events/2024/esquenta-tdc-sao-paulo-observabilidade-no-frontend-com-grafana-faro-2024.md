@@ -2,7 +2,7 @@
 name: Esquenta TDC São Paulo - Observabilidade no frontend com Grafana Faro (2024)
 slug: esquenta-tdc-sao-paulo-observabilidade-no-frontend-com-grafana-faro-2024
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2024-08-06"
 endDate: null
 timezone: America/Sao_Paulo

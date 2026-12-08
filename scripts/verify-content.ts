@@ -94,6 +94,7 @@ async function main(): Promise<number> {
       verdict: result.decision,
       url: result.url,
       status: result.status,
+      badge: result.badge ?? null,
       note: result.note,
     })
 

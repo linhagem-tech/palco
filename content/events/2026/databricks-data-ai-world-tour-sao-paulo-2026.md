@@ -17,8 +17,6 @@ price: null
 links:
   - title: Site oficial
     url: https://www.databricks.com/br/resources/webinar/data-ai-world-tour-sao-paulo
-  - title: Página no divulga.dev
-    url: https://www.divulga.dev/eventos/databricks-data-ai-world-tour-sao-paulo
 tickets: null
 c4p: null
 categories:
@@ -29,11 +27,12 @@ sources:
   - provider: divulga.dev
     url: https://www.divulga.dev/?quando=passados
     fetchedAt: "2026-12-02T06:00:32.324Z"
+  - provider: divulga.dev
+    url: https://www.divulga.dev/eventos/databricks-data-ai-world-tour-sao-paulo
+    fetchedAt: "2026-12-02T06:00:32.324Z"
 verifiedAt: "2026-12-02"
 ---
 
 Databricks Data + AI World Tour São Paulo acontece em 16 de setembro de 2026, em São Paulo, SP. O formato é presencial.
 
 Datas, local e inscrições são confirmados apenas na página oficial do evento.
-
-Texto escrito pela curadoria a partir de divulga.dev, conferido em 2 de dezembro de 2026.

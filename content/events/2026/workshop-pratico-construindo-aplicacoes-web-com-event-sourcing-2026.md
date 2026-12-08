@@ -2,7 +2,7 @@
 name: "Workshop Prático: Construindo Aplicações Web com Event Sourcing"
 slug: workshop-pratico-construindo-aplicacoes-web-com-event-sourcing-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-11-24T19:00:00-03:00"
 endDate: "2026-11-24T21:30:00-03:00"
 timezone: America/Sao_Paulo

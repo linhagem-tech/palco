@@ -127,7 +127,7 @@ function zoneOffset(atMs: number, timezone: string): number {
  * date must not make the event past at 09:00 in São Paulo on the 12th, which is
  * what parsing it as `12:00Z` did. Datetimes keep their own offset.
  */
-function dayEdge(value: string | null | undefined, timezone: string, edge: 'start' | 'end'): number | undefined {
+export function eventDateEdge(value: string | null | undefined, timezone: string, edge: 'start' | 'end'): number | undefined {
   if (!value) return undefined
   if (!isDateOnly(value)) return parseEventDate(value)?.getTime()
 
@@ -142,15 +142,15 @@ function dayEdge(value: string | null | undefined, timezone: string, edge: 'star
 }
 
 function startOf(event: EventTiming): number | undefined {
-  return dayEdge(event.startDate, event.timezone ?? DEFAULT_TIMEZONE, 'start')
+  return eventDateEdge(event.startDate, event.timezone ?? DEFAULT_TIMEZONE, 'start')
 }
 
 function endOf(event: EventTiming): number | undefined {
   const timezone = event.timezone ?? DEFAULT_TIMEZONE
-  return dayEdge(event.endDate ?? event.startDate, timezone, 'end')
+  return eventDateEdge(event.endDate ?? event.startDate, timezone, 'end')
 }
 
-function isDateOnly(value?: string | null): boolean {
+export function isDateOnly(value?: string | null): boolean {
   return Boolean(value && DATE_ONLY.test(value.trim()))
 }
 
@@ -209,8 +209,8 @@ function isWindowActive(
   now: Date,
   timezone: string,
 ): boolean {
-  const start = dayEdge(window?.startDate, timezone, 'start')
-  const end = dayEdge(window?.endDate ?? window?.startDate, timezone, 'end')
+  const start = eventDateEdge(window?.startDate, timezone, 'start')
+  const end = eventDateEdge(window?.endDate ?? window?.startDate, timezone, 'end')
   if (start === undefined || end === undefined) return false
   const at = now.getTime()
   return at >= start && at <= end
@@ -242,8 +242,8 @@ export function getTicketStatus(event: EventTiming, now: Date = new Date()): Tic
   if (!tickets) return priceFrom === undefined ? 'none' : 'tbd'
 
   const timezone = event.timezone ?? DEFAULT_TIMEZONE
-  const start = dayEdge(tickets?.startDate, timezone, 'start')
-  const end = dayEdge(tickets?.endDate, timezone, 'end')
+  const start = eventDateEdge(tickets?.startDate, timezone, 'start')
+  const end = eventDateEdge(tickets?.endDate, timezone, 'end')
   const at = now.getTime()
 
   if (start !== undefined && at < start) return 'upcoming'
@@ -257,6 +257,14 @@ export function getTicketStatus(event: EventTiming, now: Date = new Date()): Tic
   return tickets?.available === false ? 'sold_out' : 'available'
 }
 
+function formatCurrencyAmount(amount: number, currency: string): string {
+  return new Intl.NumberFormat(LOCALE, {
+    style: 'currency',
+    currency,
+    maximumFractionDigits: 0,
+  }).format(amount).replace(/\u00a0/g, ' ')
+}
+
 /**
  * The price as a reader should see it. Prices live under `tickets.price` when
  * they belong to a sales window and at the top level when they do not, so both
@@ -268,15 +276,7 @@ export function formatPrice(event: EventTiming): string {
   if (!price) return 'Consulte o valor'
   if (typeof price.from === 'number') {
     const currency = price.currency?.trim() || 'BRL'
-    const formatted = new Intl.NumberFormat(LOCALE, {
-      style: 'currency',
-      currency,
-      maximumFractionDigits: 0,
-    })
-      .format(price.from)
-      // pt-BR currency output uses a no-break space; keep it a normal one so the
-      // label wraps normally and compares literally.
-      .replace(/\u00a0/g, ' ')
+    const formatted = formatCurrencyAmount(price.from, currency)
     return `A partir de ${formatted}`
   }
   return price.note?.trim() || 'Consulte o valor'
@@ -326,6 +326,37 @@ function dayMonthYearParts(value: string, timezone: string) {
     month: part('month'),
     year: part('year'),
   }
+}
+
+export function formatEventDateTime(value?: string | null, timezone: string = DEFAULT_TIMEZONE): string {
+  const parsed = value ? parseEventDate(value) : undefined
+  if (!parsed) return ''
+  const zone = isDateOnly(value) ? 'UTC' : safeZone(timezone)
+  const date = new Intl.DateTimeFormat(LOCALE, { day: 'numeric', month: 'long', year: 'numeric', timeZone: zone }).format(parsed)
+  if (isDateOnly(value)) return date
+  const time = new Intl.DateTimeFormat(LOCALE, { hour: '2-digit', minute: '2-digit', timeZone: zone }).format(parsed)
+  return `${date} às ${time}`
+}
+
+export type StageWindowState = 'upcoming' | 'active' | 'closed' | 'unknown'
+
+export function getStageWindowState(
+  stage: EventTimingWindow | null | undefined,
+  now: Date = new Date(),
+  timezone: string = DEFAULT_TIMEZONE,
+): StageWindowState {
+  const start = eventDateEdge(stage?.startDate, timezone, 'start')
+  const end = eventDateEdge(stage?.endDate ?? stage?.startDate, timezone, 'end')
+  if (start === undefined && end === undefined) return 'unknown'
+  if (start !== undefined && now.getTime() < start) return 'upcoming'
+  if (end !== undefined && now.getTime() > end) return 'closed'
+  return 'active'
+}
+
+export function formatPrize(prize?: { amount: number, currency: string, qualifier?: string } | null): string {
+  if (!prize) return ''
+  const amount = formatCurrencyAmount(prize.amount, prize.currency)
+  return `${prize.qualifier ? `${prize.qualifier} ` : ''}${amount}`
 }
 
 /** `11 a 13 de junho de 2025`, `22 de março de 2025`, `Data a definir`. */

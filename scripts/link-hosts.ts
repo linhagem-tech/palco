@@ -6,14 +6,15 @@
  * and carry no side effects.
  */
 
+import { isAggregatorUrl } from '../shared/link-hosts'
+export { AGGREGATOR_HOSTS, isAggregatorUrl } from '../shared/link-hosts'
+
 export const SOCIAL_HOSTS = [
   'instagram.com', 'linkedin.com', 'facebook.com', 'fb.com', 'twitter.com', 'x.com',
   'youtube.com', 'youtu.be', 't.me', 'wa.me', 'whatsapp.com', 'discord.gg', 'discord.com',
   'bsky.app', 'mastodon.social', 'threads.net', 'tiktok.com', 'twitch.tv', 'linktr.ee',
   'linktr.ee', 'linkin.bio', 'beacons.ai', 'bio.link',
 ]
-
-export const AGGREGATOR_HOSTS = ['divulga.dev', 'raw.githubusercontent.com', 'agenda-tech-brasil']
 
 /** A live happens on the video page, so that page is the event's own link. */
 export const LIVE_HOSTS = ['youtube.com', 'youtu.be', 'twitch.tv']
@@ -57,10 +58,6 @@ export function isSocialUrl(url: string): boolean {
 
 export function isLiveUrl(url: string): boolean {
   return matches(hostOf(url), LIVE_HOSTS)
-}
-
-export function isAggregatorUrl(url: string): boolean {
-  return matches(hostOf(url), AGGREGATOR_HOSTS)
 }
 
 export function isAssetUrl(url: string): boolean {

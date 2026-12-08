@@ -23,6 +23,7 @@ import {
   type EventFrontmatter,
   type EventFrontmatterInput,
 } from '../../shared/event-schema'
+import { isAggregatorUrl, isDivulgaProvider } from '../../shared/link-hosts'
 import { type CanonicalCategory, normalizeCategory } from '../../shared/taxonomy'
 import {
   findDuplicateOf,
@@ -230,7 +231,10 @@ export function buildFrontmatterInput(
     venue: candidate.venue ?? null,
     ...(candidate.isFree === undefined ? {} : { isFree: candidate.isFree }),
     price: candidate.price ?? null,
-    links: candidate.links ?? [],
+    // A candidate keeps the aggregator page it was read from, because the link
+    // finder reads it to reach the organiser's own site (`link-finder.ts`). That
+    // page is evidence for the curator, never a public `links[]` destination.
+    links: (candidate.links ?? []).filter(link => !isAggregatorUrl(link.url)),
     tickets: candidate.tickets
       ? {
           ...candidate.tickets,
@@ -296,11 +300,19 @@ export function renderBody(frontmatter: EventFrontmatter, now: Date = new Date()
     paragraphs.push('Datas, local e inscrições são confirmados apenas na página oficial do evento.')
   }
 
+  // `sources[]` keeps the aggregator for the curator; the reader is credited
+  // with the providers that actually publish the facts. `divulga.dev` is the one
+  // list the operator asked to keep invisible; other community lists still get
+  // their credit. When only divulga.dev remains there is nobody to name, and
+  // inventing "fontes oficiais" would make the body claim a source the file does
+  // not have.
   const providers = [...new Set(frontmatter.sources?.map(source => source.provider) ?? [])]
-  const provenance = providers.length > 0 ? providers.join(', ') : 'fontes oficiais'
+    .filter(provider => !isDivulgaProvider(provider))
   const verified = frontmatter.verifiedAt ? humanDatePtBr(frontmatter.verifiedAt) : 'data recente'
   paragraphs.push(
-    `Texto escrito pela curadoria a partir de ${provenance}, conferido em ${verified}.`,
+    providers.length > 0
+      ? `Texto escrito pela curadoria a partir de ${providers.join(', ')}, conferido em ${verified}.`
+      : `Texto escrito pela curadoria, conferido em ${verified}.`,
   )
 
   return `${paragraphs.join('\n\n')}\n`
@@ -324,6 +336,7 @@ function frontmatterToYaml(frontmatter: EventFrontmatter): string {
     'name',
     'slug',
     'status',
+    'kind',
     'startDate',
     'endDate',
     'timezone',
@@ -338,6 +351,8 @@ function frontmatterToYaml(frontmatter: EventFrontmatter): string {
     'links',
     'tickets',
     'c4p',
+    'stages',
+    'prize',
     'categories',
     'image',
     'submitter',

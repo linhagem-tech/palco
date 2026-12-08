@@ -14,11 +14,13 @@ const SITE_URL = 'https://palco.dev.br'
 const KINDS = {
   cidade: 'city',
   tema: 'category',
+  tipo: 'type',
 } as const
 
 /**
- * `/ics/cidade/<slug>.ics` and `/ics/tema/<categoria>.ics`: the agenda cut to
- * one city or one canonical category, rendered by the same builder as
+ * `/ics/cidade/<slug>.ics`, `/ics/tema/<categoria>.ics` and
+ * `/ics/tipo/<conferencias|meetups|hackathons>.ics`: the agenda cut to one city,
+ * one canonical category or one event form, rendered by the same builder as
  * `/calendar.ics` so the two cannot disagree about dates, TZID handling or
  * folding.
  *
@@ -42,7 +44,7 @@ export default defineEventHandler(async (event) => {
   const now = new Date()
 
   const rows = await queryCollection(event, 'events')
-    .select('path', 'name', 'startDate', 'endDate', 'allDay', 'city', 'state', 'venue', 'format', 'status', 'categories')
+    .select('path', 'name', 'startDate', 'endDate', 'allDay', 'city', 'state', 'venue', 'format', 'status', 'categories', 'kind')
     .all()
 
   const feed = selectFeedEvents(rows, { now })

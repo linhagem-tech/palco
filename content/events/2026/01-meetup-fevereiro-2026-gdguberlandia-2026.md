@@ -2,7 +2,7 @@
 name: "#01 Meetup - Fevereiro 2026: GDGUberlândia"
 slug: 01-meetup-fevereiro-2026-gdguberlandia-2026
 status: confirmed
-kind: conference
+kind: meetup
 startDate: "2026-02-24T19:00:00-03:00"
 endDate: "2026-02-24T21:30:00-03:00"
 timezone: America/Sao_Paulo

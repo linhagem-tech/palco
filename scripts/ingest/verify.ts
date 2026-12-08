@@ -51,6 +51,13 @@ export interface VerificationResult {
   contradicted: { field: string, provider: string, official: string }[]
   /** Official facts the caller should adopt when the decision is `corrigido`. */
   official?: Pick<CandidateEvent, 'startDate' | 'endDate' | 'city'>
+  /**
+   * Whether the organiser page carries the palco.dev selo (the JSON-LD block the
+   * `/selo` page generates). A badge is proof the organiser controls the page and
+   * a promise the structured data will stay current; its absence is a curation
+   * nudge, never an error.
+   */
+  badge?: 'found' | 'absent' | null
   note: string
 }
 
@@ -316,6 +323,7 @@ export async function verifyCandidate(
     status: null,
     confirmed: [],
     contradicted: [],
+    badge: null,
     note: '',
   }
 
@@ -347,6 +355,7 @@ export async function verifyCandidate(
   }
 
   const html = await response.text()
+  const badge = /palco\.dev\.br/i.test(html) ? 'found' : 'absent'
   const host = hostOf(url)
   const facts = extractFacts(html, {
     name: candidate.name,
@@ -359,6 +368,7 @@ export async function verifyCandidate(
     return {
       ...base,
       status: response.status,
+      badge,
       note: host ? `${read} em ${host}` : read,
     }
   }
@@ -369,7 +379,7 @@ export async function verifyCandidate(
   const providerEnd = isoDay(candidate.endDate) ?? providerStart
 
   if (!officialStart || !providerStart) {
-    return { ...base, status: response.status, note: 'data do provedor ilegível' }
+    return { ...base, status: response.status, badge, note: 'data do provedor ilegível' }
   }
 
   const insideRange = providerStart >= officialStart && providerStart <= (officialEnd ?? officialStart)
@@ -379,6 +389,7 @@ export async function verifyCandidate(
       decision: 'corrigido',
       url,
       status: response.status,
+      badge,
       confirmed: [],
       contradicted: [{
         field: 'startDate',
@@ -399,6 +410,7 @@ export async function verifyCandidate(
       decision: 'descartado',
       url,
       status: response.status,
+      badge,
       confirmed: ['startDate'],
       contradicted: [{ field: 'city', provider: candidate.city ?? '', official: facts.city }],
       note: `a página oficial é de ${facts.city}, não de ${candidate.city}`,
@@ -413,6 +425,7 @@ export async function verifyCandidate(
     decision: 'confirmado',
     url,
     status: response.status,
+    badge,
     confirmed,
     contradicted: [],
     note: `confirmado por ${facts.source} em ${url}`,

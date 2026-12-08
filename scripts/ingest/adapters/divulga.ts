@@ -8,6 +8,10 @@
  * cleanly, is the format chip (`Presencial|Online|Híbrido`) and the `Grátis`
  * chip — so this adapter exists as a cross-check for exactly those two facts and
  * not as a primary discovery feed (`docs/research/import-plan.md`, source 5).
+ * Its page URL and facts remain curator provenance; the aggregator page is not
+ * emitted as a public `links[]` destination. The candidate still carries it,
+ * because `runIngest --find-links` reads it to reach the organiser's own site,
+ * and `normalize.ts` is what keeps it out of the published `links[]`.
  *
  * Read today from `GET https://www.divulga.dev/`:
  *
@@ -54,6 +58,7 @@ import {
   type AdapterOptions,
   type AdapterResult,
   type CandidateEvent,
+  type CandidateSource,
   type FilteredRecord,
   clock,
   http,
@@ -348,6 +353,18 @@ export function toDivulgaCandidate(
   }
   if (row.tagsTruncated) notes.push('a fonte mostra só parte das tags; "+N" indica as omitidas')
 
+  // Provenance without duplication and without a claim we did not make: the
+  // first entry is the listing this run actually fetched, the second is the
+  // aggregator's page for this very event, which the same read identified. Both
+  // stay in `sources[]` so a curator can re-check the facts after the file is
+  // written; neither is a reader-facing link.
+  const sources: CandidateSource[] = [
+    { provider: PROVIDER, url: context.sourceUrl, fetchedAt: context.fetchedAt },
+  ]
+  if (row.detailUrl !== context.sourceUrl) {
+    sources.push({ provider: PROVIDER, url: row.detailUrl, fetchedAt: context.fetchedAt })
+  }
+
   return {
     externalId: row.externalId,
     name: row.name,
@@ -363,8 +380,10 @@ export function toDivulgaCandidate(
     // Their tech tags are free-form spellings; `normalize.ts` infers the slugs.
     categories: [],
     signals: [row.name, ...row.tags],
+    // Kept for link discovery only: the finder reads this aggregator page to
+    // look for the organiser's own site, and the public frontmatter drops it.
     links: [{ title: 'Página no divulga.dev', url: row.detailUrl }],
-    sources: [{ provider: PROVIDER, url: context.sourceUrl, fetchedAt: context.fetchedAt }],
+    sources,
     notes,
   }
 }

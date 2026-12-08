@@ -229,6 +229,30 @@ describe('frontmatter and file rendering', () => {
     expect(eventFrontmatterStrictSchema.safeParse(parsed!.data).success).toBe(true)
   })
 
+  it('round-trips kind, stages, and prize through the canonical serializer', () => {
+    const frontmatter = eventFrontmatterStrictSchema.parse({
+      name: 'Hack Brasil 2026',
+      slug: 'hack-brasil-2026',
+      status: 'confirmed',
+      kind: 'hackathon',
+      startDate: '2026-11-04T19:00:00-03:00',
+      endDate: '2026-12-12T18:00:00-03:00',
+      timezone: 'America/Sao_Paulo',
+      format: 'hybrid',
+      city: 'São Paulo',
+      categories: ['community'],
+      stages: [
+        { kind: 'submissions', startDate: '2026-11-04', endDate: '2026-12-10' },
+        { kind: 'final', startDate: '2026-12-12T08:00:00-03:00', location: 'FMUSP' },
+      ],
+      prize: { amount: 2_000_000, currency: 'BRL', qualifier: 'mais de' },
+    })
+    const parsed = parseMarkdownFrontmatter(renderEventFile(frontmatter, 'Hack Brasil.'))!
+    expect(parsed.data.kind).toBe('hackathon')
+    expect(parsed.data.stages).toEqual(frontmatter.stages)
+    expect(parsed.data.prize).toEqual(frontmatter.prize)
+  })
+
   it('quotes date-shaped scalars at any nesting depth', () => {
     const quoted = quoteIsoScalars('startDate: 2026-12-12\nc4p:\n  endDate: 2026-08-31\n')
     expect(quoted).toBe('startDate: "2026-12-12"\nc4p:\n  endDate: "2026-08-31"\n')

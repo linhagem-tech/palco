@@ -17,8 +17,6 @@ price: null
 links:
   - title: Página do evento
     url: https://sqlsaturday.com/2026-03-28-sqlsaturday1142/
-  - title: Página no divulga.dev
-    url: https://www.divulga.dev/eventos/sql-saturday-guarulhos
 tickets: null
 c4p: null
 categories:
@@ -30,6 +28,9 @@ sources:
     fetchedAt: "2026-12-02T06:00:32.324Z"
   - provider: divulga.dev
     url: https://www.divulga.dev/?quando=passados
+    fetchedAt: "2026-12-02T06:00:32.324Z"
+  - provider: divulga.dev
+    url: https://www.divulga.dev/eventos/sql-saturday-guarulhos
     fetchedAt: "2026-12-02T06:00:32.324Z"
 verifiedAt: "2026-12-02"
 ---

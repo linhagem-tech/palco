@@ -82,14 +82,21 @@ function instantOf(value: string | null | undefined): number | undefined {
   return Number.isNaN(parsed) ? undefined : parsed
 }
 
-/** Whole days the event covers; 0 when it starts and ends on its own day. */
+/**
+ * Whole days the event covers; 0 when it starts and ends on its own day.
+ *
+ * Measured as elapsed time, not as a difference of calendar-day indexes. A
+ * meetup written as `19:00`-`21:30` in São Paulo lands on `22:00Z`-`00:30Z`, so
+ * its two instants fall on two different UTC days while the event itself lasts
+ * two and a half hours: the index difference said "more than one day" and the
+ * classifier put twenty-four community evenings on the conference calendar.
+ */
 function daysSpanned(signals: EventKindSignals): number | undefined {
   const start = instantOf(signals.startDate)
   const end = instantOf(signals.endDate)
   if (start === undefined || end === undefined) return undefined
-  const startDay = Math.floor(start / 86_400_000)
-  const endDay = Math.floor(end / 86_400_000)
-  return Math.max(0, endDay - startDay)
+  if (end <= start) return 0
+  return Math.floor((end - start) / 86_400_000)
 }
 
 function hasCallForPapers(signals: EventKindSignals): boolean {
@@ -137,14 +144,68 @@ export function deriveEventKind(signals: EventKindSignals): KindDerivation {
 /** True when a curator wrote a kind that the signals contradict outright. */
 export function kindConflictsWithSignals(kind: EventKind, signals: EventKindSignals): string | null {
   const name = normalized(signals.name ?? '')
-  const days = daysSpanned(signals)
-  const multiDay = days !== undefined && days >= 1
 
   if (kind === 'hackathon' && !HACKATHON.test(name) && !HACKATHON_BRANDS.test(name)) {
     return 'kind diz hackathon e o nome não diz'
   }
-  if (kind === 'conference' && !multiDay && !hasCallForPapers(signals) && MEETUP.test(name)) {
-    return 'kind diz conferência e o nome diz encontro de um dia'
+  const inferred = deriveEventKind(signals)
+  if (kind === 'conference' && inferred.kind === 'meetup' && inferred.confident) {
+    return 'kind diz conferência, mas nome e sinais indicam meetup'
+  }
+  return null
+}
+
+/**
+ * The three calendars: slug for the URL and the feed, label for the reader.
+ * One table so the page, the `.ics` and the RSS cannot disagree about which
+ * word means which kind.
+ */
+export const KIND_PAGES = {
+  conference: {
+    slug: 'conferencias',
+    label: 'Conferências',
+    singular: 'conferência',
+    title: 'Conferências de tecnologia no Brasil',
+    description: 'Congressos, simpósios e conferências de tecnologia no Brasil: datas, local, ingressos e prazos de submissão.',
+    feed: 'Conferências',
+  },
+  meetup: {
+    slug: 'meetups',
+    label: 'Meetups',
+    singular: 'meetup',
+    title: 'Meetups de tecnologia no Brasil',
+    description: 'Encontros de comunidade, user groups e meetups de tecnologia no Brasil, com data, local e inscrição.',
+    feed: 'Meetups',
+  },
+  hackathon: {
+    slug: 'hackathons',
+    label: 'Hackathons',
+    singular: 'hackathon',
+    title: 'Hackathons de tecnologia no Brasil',
+    description: 'Hackathons, datathons e maratonas de programação no Brasil, com prazo de inscrição, prêmio e formato.',
+    feed: 'Hackathons',
+  },
+} as const satisfies Record<EventKind, Record<string, string>>
+
+/**
+ * The kind as one reader-facing tag: `Conferência`, `Meetup`, `Hackathon`.
+ *
+ * The tag classifies a single event, so it uses the singular from `KIND_PAGES`
+ * and only raises the first letter: the page table keeps its words in sentence
+ * case for prose, and a card tag that read `conferência` would start a line in
+ * the middle of a sentence.
+ */
+export function kindTagLabel(kind: EventKind | null | undefined): string | null {
+  if (!kind) return null
+  const { singular } = KIND_PAGES[kind]
+  return singular.charAt(0).toUpperCase() + singular.slice(1)
+}
+
+/** `conferencias` -> `conference`, or null when the slug is not a kind. */
+export function kindFromSlug(slug: string): EventKind | null {
+  const normalized = slug.trim().toLowerCase()
+  for (const [kind, page] of Object.entries(KIND_PAGES) as [EventKind, typeof KIND_PAGES[EventKind]][]) {
+    if (page.slug === normalized) return kind
   }
   return null
 }

@@ -47,8 +47,9 @@ Contrast: ≥ 4.5:1 for body text, ≥ 3:1 for large text and UI boundaries, mea
 ## 2. Component decisions
 
 - **Status badge** — one component, one shape, one size. Icon + text label, never colour alone. Vocabulary is fixed: `Gratuito`, `CFP aberto`, `Ingressos à venda`, `Adiado`, `Cancelado`, `Evento passado`. There is no `Anunciado` badge: an event with no confirmed date says `Com datas a confirmar` in the date line and nothing else. The event card carries no badge slot at all; the CFP is a tag on its own row, and the card's states live in the date and place lines.
+- **Tag** — two tones, both `EventTag`. Muted classifies and never competes with the facts: the event's kind (`Conferência`, `Meetup`, `Hackathon`) and its categories, the kind first. Accent is the action tone and is reserved for the open CFP with its deadline. Grid card and list row carry the same tags. Kind is a word, not a colour: no per-kind card colour, background or border variant.
 - **Card** — flat, editorial, not a floating panel: 1–1.5 px `--border` edge, radius 2–4 px concentric with inner padding (inner = outer − padding − border), zero heavy drop shadows. Hover changes border colour and accent, not elevation.
-- **List row** — dense single line: date block, title, city, status badge. Whole row is the link target; hover tint on `--surface-raised`.
+- **List row** — dense single line: date block, title, city, then the kind tag, the CFP tag and the status badges in that order. Whole row is the link target; hover tint on `--surface-raised`.
 - **Event timeline** — sticky within the event page column, offset below the header, never overlapping content on narrow widths.
 - **Button** — min 40×40 px desktop, 44×44 px touch; 2–4 px radius; primary is filled accent, secondary is border-only. Disabled is dimmed **and** `aria-disabled`, never colour-only.
 - **Form control** — visible `<label for>` on every input; matching `type` / `inputmode`; errors wired with `aria-invalid="true"` + `aria-describedby`; on submit, focus moves to the first invalid field.
