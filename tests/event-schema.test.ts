@@ -211,6 +211,45 @@ describe('eventFrontmatterStrictSchema edge cases', () => {
     expect(errors.some(error => error.startsWith('endDate:'))).toBe(true)
   })
 
+  it('accepts a date-only end on the start\'s own calendar date, whatever the offset', () => {
+    // The start is 23:30 on 12/12 in UTC−12, so its instant is on 12/13Z: read
+    // as an instant against the end of 12/12, a valid event would be rejected.
+    // A date-only end covers the whole event date, not the whole UTC date.
+    expect(strictErrors({
+      ...base,
+      status: 'confirmed',
+      startDate: '2026-12-12T23:30:00-12:00',
+      endDate: '2026-12-12',
+    })).toEqual([])
+  })
+
+  it('rejects a date-only end written on an earlier calendar date', () => {
+    // The end names a calendar date; 12/12 is genuinely before the 12/13 start
+    // as written, so the file is a source error rather than a timezone quirk.
+    const errors = strictErrors({
+      ...base,
+      status: 'confirmed',
+      startDate: '2026-12-13T00:30:00-12:00',
+      endDate: '2026-12-12',
+    })
+    expect(errors.some(error => error.startsWith('endDate:'))).toBe(true)
+  })
+
+  it('keeps instant comparison when the end carries a time', () => {
+    expect(strictErrors({
+      ...base,
+      status: 'confirmed',
+      startDate: '2026-12-12T23:30:00-12:00',
+      endDate: '2026-12-12T23:45:00-12:00',
+    })).toEqual([])
+    expect(strictErrors({
+      ...base,
+      status: 'confirmed',
+      startDate: '2026-12-12T23:30:00-12:00',
+      endDate: '2026-12-12T23:15:00-12:00',
+    }).some(error => error.startsWith('endDate:'))).toBe(true)
+  })
+
   it('rejects TBD sentinels anywhere in the tree', () => {
     const errors = strictErrors({
       ...base,

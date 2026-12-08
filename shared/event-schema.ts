@@ -213,14 +213,50 @@ function time(value: string | null | undefined): number | undefined {
   return Number.isNaN(parsed.getTime()) ? undefined : parsed.getTime()
 }
 
+const DATE_ONLY = /^\d{4}-\d{2}-\d{2}$/
+
+/** The calendar date a value was written on, before any offset is applied. */
+const WRITTEN_DATE = /^(\d{4}-\d{2}-\d{2})(?:$|T)/
+
+/**
+ * A date-only end date means the whole event calendar date, not midnight UTC and
+ * not 23:59:59.999Z either.
+ *
+ * `new Date('2026-12-12')` is 00:00Z, which made a stage that starts at 08:00 in
+ * São Paulo that same day look like it ended before it began. Reading the end as
+ * the last instant of the day in UTC fixes that and breaks the other edge: a
+ * start at 23:30 on 12/12 in UTC−12 has its instant on 12/13Z, after the end it
+ * belongs to. A date-only end names a calendar date, so a date-only end is
+ * compared as a written date; an end with a time keeps the instant comparison.
+ * `eventDateEdge` already reads the end this way for the UI.
+ */
 function checkOrder(
   ctx: z.RefinementCtx,
   start: string | null | undefined,
   end: string | null | undefined,
   path: (string | number)[],
 ) {
+  if (!start || !end) return
+  const trimmedEnd = end.trim()
+
+  if (DATE_ONLY.test(trimmedEnd)) {
+    const startDate = WRITTEN_DATE.exec(start.trim())?.[1]
+    // ISO calendar dates sort as strings. Equal dates are always in order: the
+    // start may sit anywhere inside the day the end covers.
+    if (startDate !== undefined) {
+      if (trimmedEnd < startDate) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: [...path, 'endDate'],
+          message: 'endDate must not be earlier than startDate',
+        })
+      }
+      return
+    }
+  }
+
   const from = time(start)
-  const to = time(end)
+  const to = time(trimmedEnd)
   if (from === undefined || to === undefined) return
   if (to < from) {
     ctx.addIssue({
