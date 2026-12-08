@@ -39,8 +39,21 @@ A issue template "New Event" continua disponível para quem preferir propor o ev
 
    ```bash
    npm ci
+   npm run typecheck && npm run lint && npm run test && npm run validate:events
    npm run generate
    ```
+
+   Se a mudança aparece na tela, gere a evidência visual do antes/depois — o
+   `before` é o site no ar, o `after` é o seu `dist/`:
+
+   ```bash
+   npm run review:shots -- --label minha-feature
+   ```
+
+   Isso escreve `reports/review/minha-feature/REPORT.md` com a tabela de antes e
+   depois, os screenshots e os erros de console por página. O template de PR pede
+   essa evidência, mais a seção "o que não foi verificado" — um PR que não diz o
+   que ficou por testar custa mais caro depois do que um review mais longo agora.
 
 5. Commit suas mudanças com uma mensagem clara e descritiva:
 
@@ -54,7 +67,8 @@ A issue template "New Event" continua disponível para quem preferir propor o ev
    git push origin minha-feature
    ```
 
-7. Abra um Pull Request no repositório original e descreva suas mudanças.
+7. Abra um Pull Request no repositório original e descreva suas mudanças. O
+   template pede o problema, a evidência e o que você não verificou.
 
 ### O que a CI verifica
 

@@ -18,7 +18,8 @@
     "meta": "jiti scripts/build-meta.ts",
     "verify:content": "jiti scripts/verify-content.ts",
     "review": "jiti scripts/review-report.ts",
-    "predev": "jiti scripts/og-image.ts"
+    "predev": "jiti scripts/og-image.ts",
+    "review:shots": "jiti scripts/review-shots.ts"
   },
   "dependencies": {
     "@heroicons/vue": "^2.2.0",
@@ -41,6 +42,7 @@
     "better-sqlite3": "^13.2.0",
     "eslint": "^10.16.0",
     "fontkitten": "^1.0.3",
+    "playwright": "^1.65.2",
     "typescript": "^5.8.0",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.3.14",

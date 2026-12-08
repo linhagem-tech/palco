@@ -58,3 +58,24 @@ jobs:
 
       - name: Generate static site
         run: npm run generate
+
+      # Evidence for whoever reviews: before (the deployed site) and after (this
+      # build), captured by a real browser at 1280 and 375, with console errors,
+      # failed requests and horizontal overflow recorded per page. Deliberately
+      # not a gate -- a flaky headless browser must not block a content change --
+      # so it uploads the report and moves on.
+      - name: Install the browser
+        continue-on-error: true
+        run: npx playwright install --with-deps chromium
+
+      - name: Capture before and after
+        continue-on-error: true
+        run: npm run review:shots -- --label "run-${{ github.run_number }}"
+
+      - name: Upload the review shots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-shots
+          path: reports/review/
+          retention-days: 14
