@@ -59,6 +59,7 @@ Contrast: ≥ 4.5:1 for body text, ≥ 3:1 for large text and UI boundaries, mea
 ## 3. Layout & navigation
 
 - **Page shells** — header, content column, footer. Content max-width 1120 px, single centered column for prose pages, two-column only on the event page (body + sticky timeline).
+- **Primary navigation** — five entries, one of them a disclosure: `Eventos` opens the three calendars, and the wordmark is the way home. The seal, a single year and the submit link never sit in the header — each has one home in the body or the footer, and a header that lists every page is an index, not a hierarchy.
 - **Collection views** — grid and list are two presentations of the same data; the choice lives in the URL so it is shareable and survives reload.
 - **Month breaks** — grouped collections insert an explicit month header (pixel type, ≥ 16 px) at each calendar boundary; the header is sticky under the site header while its group is on screen.
 - **Breakpoints** — design at 375 px and 1280 px. Everything between is fluid; no layout is designed only for 768 px.
