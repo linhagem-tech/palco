@@ -22,8 +22,9 @@ Obrigatório. Escolha o que se aplica e apague o resto. "Rodei os testes" não �
 evidência de interface; screenshot não é evidência de regra de negócio.
 -->
 
-- **Antes/depois visual:** <!-- cole as imagens ou aponte reports/review/<label>/REPORT.md -->
-  - `npm run review:shots -- --label <label>` gera a varredura completa em `reports/review/<label>/`
+- **Antes/depois visual:** <!-- cole as imagens ou aponte para o artefato `review-shots` do run de Checks -->
+  - `npm run review:shots -- --label <label>` gera a varredura em `reports/review/<label>/`
+  - A varredura padrão cobre a agenda, as três formas, o selo e Hack Brasil. Para outra rota, acrescente `--route /rota/` (pode repetir).
 - **Comandos e saída:**
 
   ```

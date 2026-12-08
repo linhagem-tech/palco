@@ -48,6 +48,8 @@ A issue template "New Event" continua disponível para quem preferir propor o ev
 
    ```bash
    npm run review:shots -- --label minha-feature
+   # Para uma rota nova que não esteja na varredura padrão:
+   npm run review:shots -- --label minha-feature --route /minha-rota/
    ```
 
    Isso escreve `reports/review/minha-feature/REPORT.md` com a tabela de antes e

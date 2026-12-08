@@ -12,8 +12,9 @@
  *
  * - **after** — `dist/` served from this machine, so it is the branch's build.
  * - **before** — the deployed site, which is main, so it is what a reader sees
- *   today. A route that does not exist yet answers 404 there, and that failure
- *   is the evidence: the screenshot of a 404 is what proves the route is new.
+ *   today. A route that does not exist yet answers 404 there, and that response
+ *   is evidence: it proves the route is new. The before-side home page must still
+ *   be reachable, or the comparison has no baseline.
  *
  * Every run also records the console errors and the failed requests of the page.
  * A screenshot shows what rendered; it never shows a hydration mismatch or a
@@ -23,29 +24,26 @@
  *   npm run review:shots -- --label pr-27
  *   npm run review:shots -- --label pr-27 --before https://palco.dev.br
  *
- * Exits non-zero when an `after` capture fails, or when a page logs a console
- * error, so a CI job can gate on it. `before` failures only get recorded: the
- * whole point of a new route is that the old site does not have it.
+ * Exits non-zero when an `after` page or request fails, the before-side baseline
+ * is unreachable, or capture aborts. `before` 404s on individual new routes are
+ * recorded, not failed: the old site is expected not to have them.
  */
 
 import { createServer } from 'node:http'
-import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
-import { extname, join, resolve, dirname } from 'node:path'
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'
+import { extname, join, resolve, dirname, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = join(ROOT, 'dist')
 
-/** The capture list: the routes a reader is being asked to judge. */
-const ROUTES = [
-  { path: '/', name: 'agenda' },
-  { path: '/conferencias/', name: 'conferencias' },
-  { path: '/meetups/', name: 'meetups' },
-  { path: '/hackathons/', name: 'hackathons' },
-  { path: '/selo/', name: 'selo' },
-  { path: '/events/2026/hack-brasil-2026/', name: 'hack-brasil-2026' },
+/** Stable representatives; other top-level prerendered pages are discovered from dist/. */
+const BASE_ROUTES: Route[] = [
+  { path: '/' },
+  { path: '/events/2026/hack-brasil-2026/' },
 ]
+const NON_PAGE_DIRS = new Set(['_nuxt', 'assets', 'events'])
 
 const VIEWPORTS = [
   { name: 'desktop', width: 1280, height: 900 },
@@ -70,10 +68,15 @@ const MIME: Record<string, string> = {
   '.txt': 'text/plain; charset=utf-8',
 }
 
+interface Route {
+  path: string
+}
+
 interface Args {
   label: string
   before: string
   outDir: string
+  routes: Route[]
 }
 
 function parseArgs(argv: string[]): Args {
@@ -82,8 +85,43 @@ function parseArgs(argv: string[]): Args {
     return at === -1 ? undefined : argv[at + 1]
   }
   const label = get('--label') ?? new Date().toISOString().slice(0, 10)
+  if (!/^[a-z0-9][a-z0-9._-]{0,63}$/i.test(label) || label === '.' || label === '..') {
+    throw new Error('--label must be a simple name, not a path')
+  }
   const before = (get('--before') ?? 'https://palco.dev.br').replace(/\/$/, '')
-  return { label, before, outDir: join(ROOT, 'reports', 'review', label) }
+  const routes: Route[] = []
+  for (let index = 0; index < argv.length; index++) {
+    if (argv[index] !== '--route') continue
+    const path = argv[index + 1]
+    if (!path || !path.startsWith('/') || path.startsWith('//') || /[?#]/.test(path)) {
+      throw new Error('--route must be an absolute site path, e.g. /about/')
+    }
+    if (!routes.some(route => route.path === path)) {
+      routes.push({ path })
+    }
+    index++
+  }
+  return { label, before, outDir: join(ROOT, 'reports', 'review', label), routes }
+}
+
+/**
+ * Include every static top-level page added by this branch, so a new route is
+ * captured without requiring the author to remember to edit this script. Deep
+ * dynamic pages still need an explicit `--route`, with one stable representative
+ * kept in BASE_ROUTES.
+ */
+function discoverRoutes(extra: Route[]): Route[] {
+  const routes = [...BASE_ROUTES]
+  for (const entry of readdirSync(DIST, { withFileTypes: true })) {
+    if (!entry.isDirectory() || NON_PAGE_DIRS.has(entry.name)) continue
+    if (existsSync(join(DIST, entry.name, 'index.html'))) {
+      routes.push({ path: `/${entry.name}/` })
+    }
+  }
+  for (const route of extra) {
+    if (!routes.some(existing => existing.path === route.path)) routes.push(route)
+  }
+  return routes
 }
 
 /**
@@ -91,10 +129,26 @@ function parseArgs(argv: string[]): Args {
  * A missing path answers 404 with the site's own page when it exists, because a
  * screenshot of the real thing is better evidence than a blank response.
  */
-function serveStatic(port: number): Promise<() => void> {
+function serveStatic(): Promise<{ base: string, stop: () => void }> {
   const server = createServer((req, res) => {
-    const path = decodeURIComponent((req.url ?? '/').split('?')[0] ?? '/')
-    const candidates = [join(DIST, path), join(DIST, path, 'index.html'), join(DIST, `${path}.html`)]
+    let path: string
+    try {
+      path = decodeURIComponent((req.url ?? '/').split('?')[0] ?? '/')
+    }
+    catch {
+      res.writeHead(400, { 'content-type': 'text/plain' })
+      res.end('bad path')
+      return
+    }
+
+    const normalized = resolve(DIST, `.${path}`)
+    if (normalized !== DIST && !normalized.startsWith(`${DIST}${sep}`)) {
+      res.writeHead(404, { 'content-type': 'text/plain' })
+      res.end('not found')
+      return
+    }
+
+    const candidates = [normalized, join(normalized, 'index.html'), `${normalized}.html`]
     const file = candidates.find(candidate => existsSync(candidate) && statSync(candidate).isFile())
       ?? join(DIST, '404.html')
 
@@ -109,9 +163,19 @@ function serveStatic(port: number): Promise<() => void> {
     res.end(readFileSync(file))
   })
 
-  return new Promise((done) => {
-    server.listen(port, '127.0.0.1', () => {
-      done(() => server.close())
+  return new Promise((done, reject) => {
+    server.once('error', reject)
+    server.listen(0, '127.0.0.1', () => {
+      server.removeListener('error', reject)
+      const address = server.address()
+      if (!address || typeof address === 'string') {
+        reject(new Error('static server did not bind a TCP port'))
+        return
+      }
+      done({
+        base: `http://127.0.0.1:${address.port}`,
+        stop: () => server.close(),
+      })
     })
   })
 }
@@ -145,6 +209,9 @@ async function capture(
   })
   page.on('response', (response) => {
     if (response.status() >= 400) failedRequests.push(`${response.status()} ${response.url()}`)
+  })
+  page.on('requestfailed', (request) => {
+    failedRequests.push(`${request.failure()?.errorText ?? 'request failed'} ${request.url()}`)
   })
 
   let status: number | null = null
@@ -187,7 +254,7 @@ function renderReport(args: Args, shots: Shot[], failures: string[]): string {
     `# Review shots — ${args.label}`,
     '',
     `Taken ${new Date().toISOString()} by \`npm run review:shots\`.`,
-    `**before** is ${args.before} (main, deployed). **after** is \`dist/\` from this branch, served locally.`,
+    `**before** is the deployed site at ${args.before}. **after** is \`dist/\` from this branch, served locally.`,
     '',
     '## Before and after',
     '',
@@ -195,7 +262,7 @@ function renderReport(args: Args, shots: Shot[], failures: string[]): string {
     '| --- | --- | --- | --- |',
   ]
 
-  for (const route of ROUTES) {
+  for (const route of args.routes) {
     for (const viewport of VIEWPORTS) {
       lines.push(`| \`${route.path}\` | ${viewport.name} | ${cell(find('before', route.path, viewport.name))} | ${cell(find('after', route.path, viewport.name))} |`)
     }
@@ -203,7 +270,7 @@ function renderReport(args: Args, shots: Shot[], failures: string[]): string {
 
   lines.push('', '## Screenshots', '')
   for (const shot of shots) {
-    lines.push(`### ${shot.side} · \`${shot.route}\` · ${shot.viewport} — ${shot.status ?? 'sem resposta'}`, '')
+    lines.push(`### ${shot.side} · \`${shot.route}\` · ${shot.viewport} — ${shot.status ?? 'sem resposta'} · ${shot.title || 'sem título'}`, '')
     lines.push(`![${shot.side} ${shot.route} ${shot.viewport}](${relative(args.outDir, shot.file)})`, '')
   }
 
@@ -241,40 +308,56 @@ function renderReport(args: Args, shots: Shot[], failures: string[]): string {
 
 async function main(): Promise<void> {
   const args = parseArgs(process.argv.slice(2))
-  if (!existsSync(DIST)) {
-    console.error('dist/ is missing: run `npm run generate` first.')
-    process.exit(2)
-  }
   mkdirSync(args.outDir, { recursive: true })
-
-  const port = 4174
-  const stop = await serveStatic(port)
-  const browser = await chromium.launch()
   const shots: Shot[] = []
   const failures: string[] = []
 
+  if (!existsSync(DIST)) {
+    failures.push('dist/ is missing: run `npm run generate` first')
+    writeFileSync(join(args.outDir, 'REPORT.md'), renderReport(args, shots, failures))
+    process.exit(2)
+  }
+  args.routes = discoverRoutes(args.routes)
+
+  let stop: (() => void) | undefined
+  let browser: Awaited<ReturnType<typeof chromium.launch>> | undefined
   try {
-    for (const route of ROUTES) {
+    const server = await serveStatic()
+    stop = server.stop
+    browser = await chromium.launch()
+    for (const route of args.routes) {
       for (const viewport of VIEWPORTS) {
-        const after = await capture(browser, `http://127.0.0.1:${port}`, route.path, viewport, 'after', args.outDir)
+        const after = await capture(browser, server.base, route.path, viewport, 'after', args.outDir)
         shots.push(after)
         if (after.status === null || after.status >= 400) failures.push(`after ${route.path} (${viewport.name}) answered ${after.status ?? 'nothing'}`)
         if (after.consoleErrors.length) failures.push(`after ${route.path} (${viewport.name}) logged ${after.consoleErrors.length} console error(s)`)
+        if (after.failedRequests.length) failures.push(`after ${route.path} (${viewport.name}) had ${after.failedRequests.length} failed request(s)`)
 
         const before = await capture(browser, args.before, route.path, viewport, 'before', args.outDir)
         shots.push(before)
       }
     }
   }
+  catch (error) {
+    failures.push(`capture aborted: ${(error as Error).message}`)
+  }
   finally {
-    await browser.close()
-    stop()
+    if (browser) await browser.close().catch((error: unknown) => failures.push(`browser close failed: ${String(error)}`))
+    stop?.()
+    // Written even when install, launch or a page capture fails: a broken run
+    // leaves its evidence and reason in the artifact instead of an empty folder.
+    writeFileSync(join(args.outDir, 'REPORT.md'), renderReport(args, shots, failures))
   }
 
-  writeFileSync(join(args.outDir, 'REPORT.md'), renderReport(args, shots, failures))
+  const baseline = shots.find(shot => shot.side === 'before' && shot.route === '/' && shot.viewport === 'desktop')
+  if (!baseline || baseline.status === null || baseline.status >= 400) {
+    failures.push(`before baseline ${args.before}/ did not return a successful response`)
+  }
+
   console.log(`wrote ${shots.length} screenshots and REPORT.md to ${relative(ROOT, args.outDir)}`)
 
   if (failures.length) {
+    writeFileSync(join(args.outDir, 'REPORT.md'), renderReport(args, shots, failures))
     for (const failure of failures) console.error(`- ${failure}`)
     process.exit(1)
   }
