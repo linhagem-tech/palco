@@ -326,6 +326,7 @@ import {
 import type { Component } from 'vue'
 import type { EventFormat, EventStatus, TechEvent } from '~/types/event'
 import { getCategoryLabel, normalizeCategory } from '#shared/taxonomy'
+import { isAggregatorUrl } from '#shared/link-hosts'
 import { LEGACY_DEFAULT_URL, cardSegment, eventCardUrl } from '~~/scripts/og/card'
 import { eventIcsFilename, eventIcsPath, googleCalendarUrl } from '~/utils/calendar-link'
 import {
@@ -451,6 +452,7 @@ const submitterLabel = computed(() => {
 
 const eventLinks = computed(() =>
   (page.value?.links ?? [])
+    .filter(link => !isAggregatorUrl(link.url))
     .map(link => ({
       title: link.title,
       icon: LINK_ICONS[link.icon ?? ''] ?? GlobeAltIcon,
@@ -477,16 +479,16 @@ const calendar = computed(() => {
 const ticketsHref = computed(() => sanitizeExternalUrl(page.value?.tickets?.url))
 const c4pHref = computed(() => sanitizeExternalUrl(page.value?.c4p?.url))
 
-/** Where to send someone who wants the event itself: the official page among
-the curated links, or the record it was ingested from. */
+/** Aggregators are provenance, not event destinations: never promote one as
+ * the event's official page or render it in the public link list. */
 const official = computed(() => {
-  const links = page.value?.links ?? []
+  const links = (page.value?.links ?? []).filter(link => !isAggregatorUrl(link.url))
   const preferred = links.find(link => /site|website|oficial|página|pagina/i.test(link.title))
   const chosen = preferred ?? links[0]
   const fromLink = chosen ? sanitizeExternalUrl(chosen.url) : null
   if (fromLink) return { href: fromLink, label: preferred ? 'Site oficial' : 'Site do evento' }
 
-  const source = page.value?.sources?.[0]
+  const source = page.value?.sources?.find(entry => !isAggregatorUrl(entry.url))
   const fromSource = source ? sanitizeExternalUrl(source.url) : null
   return fromSource ? { href: fromSource, label: 'Página do evento' } : null
 })

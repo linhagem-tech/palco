@@ -209,8 +209,22 @@ describe('toDivulgaCandidate', () => {
     expect(free.country).toBe('BR')
     expect(free.signals).toEqual(['DevOpsDays Salvador 2026', 'CI/CD', 'Cloud', 'DevOps'])
     expect(free.categories).toEqual([])
-    expect(free.links?.[0]?.url).toBe('https://www.divulga.dev/eventos/devopsdays-salvador-2026')
-    expect(free.sources).toEqual([{ provider: 'divulga.dev', url: LISTING_URL, fetchedAt: FETCHED_AT }])
+    // The aggregator page stays on the candidate for link discovery only: the
+    // finder reads it to reach the organiser's own site, and `normalize.ts` is
+    // what keeps it out of the published `links[]`.
+    expect(free.links).toEqual([
+      { title: 'Página no divulga.dev', url: 'https://www.divulga.dev/eventos/devopsdays-salvador-2026' },
+    ])
+    // Provenance names both pages: the listing that was fetched and the
+    // aggregator's page for this very event, so a curator can re-check either.
+    expect(free.sources).toEqual([
+      { provider: 'divulga.dev', url: LISTING_URL, fetchedAt: FETCHED_AT },
+      {
+        provider: 'divulga.dev',
+        url: 'https://www.divulga.dev/eventos/devopsdays-salvador-2026',
+        fetchedAt: FETCHED_AT,
+      },
+    ])
     // No time, no timezone, no image and no price exist on the page.
     expect(free.timezone).toBeUndefined()
     expect(free.image).toBeUndefined()

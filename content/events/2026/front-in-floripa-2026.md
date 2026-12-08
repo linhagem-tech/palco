@@ -20,8 +20,6 @@ price:
 links:
   - title: Site oficial
     url: https://frontin.floripa.br/
-  - title: Página no divulga.dev
-    url: https://www.divulga.dev/eventos/frontin-floripa-2026
 tickets:
   url: null
   available: false
@@ -33,6 +31,9 @@ sources:
   - provider: frontin.floripa.br
     url: https://frontin.floripa.br/
     fetchedAt: "2026-12-02T20:40:00.000Z"
+  - provider: divulga.dev
+    url: https://www.divulga.dev/eventos/frontin-floripa-2026
+    fetchedAt: "2026-12-02T06:00:32.324Z"
   - provider: agenda-tech-brasil
     url: https://raw.githubusercontent.com/agenda-tech-brasil/agenda-tech-brasil/main/src/db/database.json
     fetchedAt: "2026-12-02T06:00:32.324Z"
